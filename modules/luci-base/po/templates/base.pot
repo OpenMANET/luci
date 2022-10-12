@@ -84,8 +84,10 @@ msgstr ""
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:296
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:450
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:276
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:311
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:329
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:395
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:414
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:432
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:446
 msgid "(%d minute window, %d second interval)"
 msgstr ""
 
@@ -1452,9 +1454,11 @@ msgstr ""
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:239
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:249
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:259
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:266
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:276
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:294
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:300
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:310
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:328
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:338
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:350
 msgid "Average:"
 msgstr ""
 
@@ -5222,6 +5226,7 @@ msgid "Inactivity timeout"
 msgstr ""
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:266
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:325
 msgid "Inbound:"
 msgstr ""
 
@@ -6421,6 +6426,14 @@ msgstr ""
 msgid "Max FDB size"
 msgstr ""
 
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:365
+msgid "Max RX MCS Index:"
+msgstr ""
+
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:375
+msgid "Max TX MCS Index:"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:849
 msgid "Max cache TTL"
 msgstr ""
@@ -6511,12 +6524,12 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:213
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:29
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:174
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:325
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:326
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:327
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:331
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:332
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:333
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:428
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:429
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:430
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:434
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:435
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:436
 msgid "Mbit/s"
 msgstr ""
 
@@ -7234,7 +7247,7 @@ msgstr ""
 msgid "Noise Margin"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:273
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:307
 msgid "Noise:"
 msgstr ""
 
@@ -7692,6 +7705,7 @@ msgid "Out"
 msgstr ""
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/bandwidth.js:276
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:335
 msgid "Outbound:"
 msgstr ""
 
@@ -8099,9 +8113,13 @@ msgstr ""
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:242
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:252
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/load.js:262
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:269
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:279
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:297
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:303
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:331
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:341
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:353
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:371
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:381
 msgid "Peak:"
 msgstr ""
 
@@ -8193,7 +8211,7 @@ msgstr ""
 msgid "PersistentKeepAlive setting is invalid"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:291
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:347
 msgid "Phy Rate:"
 msgstr ""
 
@@ -9730,7 +9748,7 @@ msgstr ""
 msgid "Signal Refresh Rate"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:263
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:297
 msgid "Signal:"
 msgstr ""
 
@@ -11025,7 +11043,7 @@ msgid ""
 "This page displays the bandwidth used for all available physical interfaces."
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:343
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:462
 msgid ""
 "This page displays the wireless metrics, for each available radio interfaces."
 msgstr ""
@@ -12098,7 +12116,7 @@ msgstr ""
 
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:17
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:11
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:342
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:461
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:148
 msgid "Wireless"
 msgstr ""
@@ -12309,21 +12327,21 @@ msgstr ""
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:284
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:288
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:289
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:264
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:267
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:270
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:274
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:277
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:280
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:307
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:298
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:301
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:304
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:308
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:309
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:313
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:311
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:314
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:315
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:317
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:318
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:319
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:391
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:392
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:393
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:397
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:398
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:399
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:401
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:402
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/wireless.js:403
 msgid "dBm"
 msgstr ""
 
