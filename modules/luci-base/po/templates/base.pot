@@ -18,7 +18,7 @@ msgstr ""
 msgid "%d Bit"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4557
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4558
 msgid "%d invalid field(s)"
 msgstr ""
 
@@ -121,17 +121,17 @@ msgstr ""
 #: modules/luci-base/htdocs/luci-static/resources/cbi.js:275
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4206
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4892
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:807
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:1045
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:2067
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:808
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:1046
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:2068
 #: modules/luci-compat/luasrc/view/cbi/header.htm:8
 #: protocols/luci-proto-3g/htdocs/luci-static/resources/protocol/3g.js:89
 msgid "-- Please choose --"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/cbi.js:276
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:1046
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:2068
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:1047
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:2069
 #: modules/luci-compat/luasrc/view/cbi/header.htm:9
 msgid "-- custom --"
 msgstr ""
@@ -460,7 +460,7 @@ msgid ""
 "default."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3140
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3141
 msgid "A directory with the same name already exists."
 msgstr ""
 
@@ -1216,22 +1216,22 @@ msgstr ""
 msgid "Apply backup?"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5201
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5202
 msgid "Apply request failed with status <code>%h</code>"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2132
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4918
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5039
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5175
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4919
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5040
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5176
 msgid "Apply unchecked"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5171
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5172
 msgid "Apply, reverting in case of connectivity loss"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5112
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5113
 msgid "Applying configuration changes… %ds"
 msgstr ""
 
@@ -1636,8 +1636,8 @@ msgstr ""
 msgid "Broadcast"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3230
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4667
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3231
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4668
 msgid "Browse…"
 msgstr ""
 
@@ -1706,10 +1706,10 @@ msgid ""
 "Can be useful if ISP has IPv6 nameservers but does not provide IPv6 routing."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3113
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3334
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4676
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5167
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3114
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3335
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4677
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5168
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:14
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:52
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:174
@@ -1829,18 +1829,18 @@ msgctxt "Yet unknown nftables chain hook"
 msgid "Chain hook \"%h\""
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4898
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4899
 msgid "Changes"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5162
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5163
 msgid ""
 "Changes have been made to the existing connection via \"%h\". This could "
 "inhibit access to this device. Any IP change requires <strong>connecting to "
 "the new IP</strong> within %d seconds to retain the changes."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5237
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5238
 msgid "Changes have been reverted."
 msgstr ""
 
@@ -1940,7 +1940,7 @@ msgstr ""
 msgid "Clone"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4915
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4916
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:173
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/sshkeys.js:179
 msgid "Close"
@@ -2010,7 +2010,7 @@ msgstr ""
 msgid "Config File"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4898
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4899
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:456
 msgid "Configuration"
 msgstr ""
@@ -2019,11 +2019,11 @@ msgstr ""
 msgid "Configuration Export"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5087
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5088
 msgid "Configuration changes applied."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5025
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5026
 msgid "Configuration changes have been rolled back!"
 msgstr ""
 
@@ -2112,7 +2112,7 @@ msgstr ""
 msgid "Connections"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5161
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5162
 msgid "Connectivity change"
 msgstr ""
 
@@ -2160,7 +2160,7 @@ msgid ""
 "title=\"Router Advertisement\">RA</abbr> messages."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5061
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5062
 msgid ""
 "Could not regain access to the device after applying the configuration "
 "changes. You might need to reconnect if you modified network related "
@@ -2183,7 +2183,7 @@ msgstr ""
 msgid "Coverage cell density"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3329
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3330
 msgid "Create"
 msgstr ""
 
@@ -2192,7 +2192,7 @@ msgstr ""
 msgid "Create / Assign firewall-zone"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3120
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3121
 msgid "Create Directory"
 msgstr ""
 
@@ -2493,7 +2493,7 @@ msgstr ""
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3098
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3102
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3984
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3298
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3299
 #: modules/luci-compat/luasrc/view/cbi/nsection.htm:11
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:16
@@ -2508,7 +2508,7 @@ msgstr ""
 msgid "Delete key"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3189
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3190
 msgid "Delete request failed: %s"
 msgstr ""
 
@@ -2529,7 +2529,7 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3290
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3291
 msgid "Deselect"
 msgstr ""
 
@@ -2626,7 +2626,7 @@ msgstr ""
 msgid "Device type"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5060
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5061
 msgid "Device unreachable!"
 msgstr ""
 
@@ -2663,15 +2663,15 @@ msgstr ""
 msgid "Dir"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3036
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3037
 msgid "Directory"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3079
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3080
 msgid "Directory name"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3089
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3090
 msgid "Directory name cannot be empty."
 msgstr ""
 
@@ -2779,8 +2779,8 @@ msgstr ""
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3399
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3653
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3667
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4115
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5031
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4116
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5032
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1994
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:360
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:45
@@ -2870,11 +2870,11 @@ msgctxt "nft notrack action"
 msgid "Do not track"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3175
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3176
 msgid "Do you really want to delete \"%s\" ?"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3173
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3174
 msgid "Do you really want to delete the \"%s\" directory recursively?"
 msgstr ""
 
@@ -2910,7 +2910,7 @@ msgstr ""
 msgid "Down"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3294
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3295
 msgid "Download"
 msgstr ""
 
@@ -2918,7 +2918,7 @@ msgstr ""
 msgid "Download backup"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3375
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3376
 msgid "Download failed: %s"
 msgstr ""
 
@@ -3488,7 +3488,7 @@ msgstr ""
 msgid "Erasing..."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3102
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3103
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:93
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:25
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/syslog.js:48
@@ -3706,7 +3706,7 @@ msgstr ""
 msgid "Failed to configure modem"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5019
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5020
 msgid "Failed to confirm apply within %ds, waiting for rollback…"
 msgstr ""
 
@@ -3714,7 +3714,7 @@ msgstr ""
 msgid "Failed to connect"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3102
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3103
 msgid "Failed to create directory: %s"
 msgstr ""
 
@@ -3763,7 +3763,7 @@ msgstr ""
 msgid "Fetching key from URL…"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3044
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3045
 msgid "File"
 msgstr ""
 
@@ -3773,7 +3773,7 @@ msgid ""
 "{servers_file_entry01}, {servers_file_entry02}."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:2981
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:2982
 msgid "File not accessible"
 msgstr ""
 
@@ -3785,7 +3785,7 @@ msgstr ""
 msgid "File with upstream resolvers."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3231
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3232
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:883
 msgid "Filename"
 msgstr ""
@@ -5723,7 +5723,7 @@ msgstr ""
 msgid "Legacy rules detected"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4900
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4901
 msgid "Legend:"
 msgstr ""
 
@@ -5873,7 +5873,7 @@ msgstr ""
 msgid "Loading data…"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3385
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3386
 msgid "Loading directory contents…"
 msgstr ""
 
@@ -6691,7 +6691,7 @@ msgid "NTP server candidates"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2767
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4653
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4654
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:27
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:95
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1230
@@ -6920,7 +6920,7 @@ msgstr ""
 msgid "No control device specified"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3623
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3624
 msgctxt "empty table placeholder"
 msgid "No data"
 msgstr ""
@@ -6943,7 +6943,7 @@ msgstr ""
 msgid "No entries available"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3304
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3305
 msgid "No entries in this directory"
 msgstr ""
 
@@ -7172,7 +7172,7 @@ msgstr ""
 msgid "Number of seconds between sent learning packets"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3107
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3108
 msgid "OK"
 msgstr ""
 
@@ -7354,11 +7354,11 @@ msgstr ""
 msgid "Option \"%s\" must not be empty."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4907
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4908
 msgid "Option changed"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4909
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4910
 msgid "Option removed"
 msgstr ""
 
@@ -7613,7 +7613,7 @@ msgstr ""
 msgid "Overview"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3141
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3142
 msgid "Overwrite existing file \"%s\" ?"
 msgstr ""
 
@@ -8022,7 +8022,7 @@ msgid ""
 "VLAN device."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4636
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4637
 msgid "Please select the file to upload."
 msgstr ""
 
@@ -8912,19 +8912,19 @@ msgstr ""
 msgid "Reverse sort"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4929
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4930
 msgid "Revert"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5035
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5036
 msgid "Revert changes"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5246
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5247
 msgid "Revert request failed with status <code>%h</code>"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5226
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5227
 msgid "Reverting configuration…"
 msgstr ""
 
@@ -9185,7 +9185,7 @@ msgid "Save"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2131
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4917
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4918
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:22
 msgid "Save & Apply"
 msgstr ""
@@ -9236,11 +9236,11 @@ msgstr ""
 msgid "Section %s is empty."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4903
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4904
 msgid "Section added"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4905
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4906
 msgid "Section removed"
 msgstr ""
 
@@ -9252,7 +9252,7 @@ msgstr ""
 msgid "See %s and %s."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3286
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3287
 msgid "Select"
 msgstr ""
 
@@ -9267,15 +9267,15 @@ msgstr ""
 msgid "Select Batman VLAN device…"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:2983
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3182
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3358
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:2984
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3183
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3359
 msgid "Select directory…"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:2983
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3182
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3358
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:2984
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3183
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3359
 msgid "Select file…"
 msgstr ""
 
@@ -9477,7 +9477,7 @@ msgstr ""
 msgid "Signal:"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4654
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4655
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:224
 msgid "Size"
 msgstr ""
@@ -9808,7 +9808,7 @@ msgstr ""
 msgid "Start refresh"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5150
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5151
 msgid "Starting configuration apply…"
 msgstr ""
 
@@ -9968,7 +9968,7 @@ msgstr ""
 msgid "Switch to CIDR list notation"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3028
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3029
 msgid "Symbolic link"
 msgstr ""
 
@@ -10310,7 +10310,7 @@ msgstr ""
 msgid "The default (%s) is zero for both IPv4 and IPv6."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5026
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5027
 msgid ""
 "The device could not be reached within %d seconds after applying the pending "
 "changes, which caused the configuration to be rolled back for safety "
@@ -10611,7 +10611,7 @@ msgstr ""
 msgid "There are no active leases"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:5193
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:5194
 msgid "There are no changes to apply"
 msgstr ""
 
@@ -11178,7 +11178,7 @@ msgstr ""
 msgid "Unnamed key"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4842
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4843
 msgid "Unsaved Changes"
 msgstr ""
 
@@ -11222,7 +11222,7 @@ msgstr ""
 msgid "Up"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4728
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4729
 msgid "Upload"
 msgstr ""
 
@@ -11237,25 +11237,25 @@ msgstr ""
 msgid "Upload archive..."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3236
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3237
 msgid "Upload file"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3211
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3212
 msgid "Upload file…"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4674
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4675
 msgid "Upload has been cancelled"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:3158
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4716
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:3159
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4717
 msgid "Upload request failed: %s"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4635
-#: modules/luci-base/htdocs/luci-static/resources/ui.js:4689
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4636
+#: modules/luci-base/htdocs/luci-static/resources/ui.js:4690
 msgid "Uploading file…"
 msgstr ""
 
