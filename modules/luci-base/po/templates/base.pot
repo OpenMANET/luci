@@ -119,8 +119,8 @@ msgid "-- Additional Field --"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/cbi.js:275
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4193
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4820
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4206
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4833
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:807
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:1045
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:2067
@@ -161,7 +161,7 @@ msgstr ""
 msgid "0 = not using RSSI threshold, 1 = do not change driver default"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2814
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2827
 msgid "0/1"
 msgstr ""
 
@@ -746,11 +746,11 @@ msgstr ""
 msgid "Adaptive transmit load balancing"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2303
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2306
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2316
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2319
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2327
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3988
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2332
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2340
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4001
 #: modules/luci-compat/luasrc/view/cbi/nsection.htm:25
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:189
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:197
@@ -1935,8 +1935,8 @@ msgstr ""
 msgid "Client ID to send when requesting DHCP"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3072
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3076
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3085
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3089
 msgid "Clone"
 msgstr ""
 
@@ -2489,10 +2489,10 @@ msgstr ""
 msgid "Delegate IPv6 prefixes"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2382
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3085
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3089
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3971
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2395
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3098
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3102
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3984
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3298
 #: modules/luci-compat/luasrc/view/cbi/nsection.htm:11
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:162
@@ -2776,9 +2776,9 @@ msgid "Disk space"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:622
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3386
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3640
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3654
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3399
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3653
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3667
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4115
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5031
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1994
@@ -2936,7 +2936,7 @@ msgid ""
 "WireGuard interface."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3017
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3030
 msgid "Drag to reorder"
 msgstr ""
 
@@ -3068,9 +3068,9 @@ msgid ""
 "package manager."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3050
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3053
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3820
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3063
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3066
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3833
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:154
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:160
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:482
@@ -3580,7 +3580,7 @@ msgstr ""
 msgid "Expecting two priority values separated by a colon"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2339
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2352
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:77
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:143
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:149
@@ -3799,8 +3799,8 @@ msgstr ""
 msgid "Filesystem"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2801
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2814
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2827
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:920
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:393
 msgid "Filter"
@@ -4229,8 +4229,8 @@ msgstr ""
 msgid "Go to password configuration..."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2776
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4154
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2789
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4167
 #: modules/luci-compat/luasrc/view/cbi/full_valueheader.htm:4
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:58
 msgid "Go to relevant configuration page"
@@ -6549,7 +6549,7 @@ msgstr ""
 msgid "More Characters"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2707
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2720
 msgid "More…"
 msgstr ""
 
@@ -6690,7 +6690,7 @@ msgstr ""
 msgid "NTP server candidates"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2754
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2767
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4653
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:27
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:95
@@ -6867,7 +6867,7 @@ msgstr ""
 msgid "Next »"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4756
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4769
 msgid "No"
 msgstr ""
 
@@ -7345,12 +7345,12 @@ msgstr ""
 msgid "Operator Name"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2053
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4769
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2066
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4782
 msgid "Option \"%s\" contains an invalid input value."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2068
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2081
 msgid "Option \"%s\" must not be empty."
 msgstr ""
 
@@ -8823,7 +8823,7 @@ msgstr ""
 msgid "Requires wpa-supplicant with WEP support"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2839
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2852
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2154
 #: modules/luci-base/ucode/template/sysauth.ut:39
 #: modules/luci-compat/luasrc/view/cbi/delegator.htm:17
@@ -8836,7 +8836,7 @@ msgstr ""
 msgid "Reset Counters"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2829
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2842
 msgid "Reset filters"
 msgstr ""
 
@@ -9174,7 +9174,7 @@ msgstr ""
 msgid "SWAP"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3659
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3672
 #: modules/luci-base/htdocs/luci-static/resources/luci.js:2149
 #: modules/luci-compat/luasrc/view/cbi/error.htm:17
 #: modules/luci-compat/luasrc/view/cbi/footer.htm:26
@@ -10752,7 +10752,7 @@ msgstr ""
 msgid "This prevents unreachable IPs in subnets not accessible to you."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2350
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2363
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:172
 #: modules/luci-compat/luasrc/view/cbi/tsection.htm:32
 msgid "This section contains no values yet"
@@ -11854,7 +11854,7 @@ msgstr ""
 msgid "Write system log to file"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4756
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4769
 msgid "Yes"
 msgstr ""
 
@@ -12235,12 +12235,12 @@ msgstr ""
 msgid "no override"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:2339
+#: modules/luci-base/htdocs/luci-static/resources/form.js:2352
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:72
 msgid "non-empty value"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:3810
+#: modules/luci-base/htdocs/luci-static/resources/form.js:3823
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:851
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:833
 #: protocols/luci-proto-modemmanager/htdocs/luci-static/resources/protocol/modemmanager.js:166
@@ -12411,7 +12411,7 @@ msgstr ""
 msgid "unlimited"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4193
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4206
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:92
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:154
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:391
