@@ -120,7 +120,7 @@ msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/cbi.js:275
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4206
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4833
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4883
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:807
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:1045
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:2067
@@ -6867,7 +6867,7 @@ msgstr ""
 msgid "Next »"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4769
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4819
 msgid "No"
 msgstr ""
 
@@ -7346,7 +7346,7 @@ msgid "Operator Name"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2066
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4782
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4832
 msgid "Option \"%s\" contains an invalid input value."
 msgstr ""
 
@@ -11854,7 +11854,7 @@ msgstr ""
 msgid "Write system log to file"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4769
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4819
 msgid "Yes"
 msgstr ""
 
