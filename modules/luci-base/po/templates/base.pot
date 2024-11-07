@@ -165,9 +165,12 @@ msgctxt "sstp log level value"
 msgid "0"
 msgstr ""
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1188
+msgid "0 = not using RSSI threshold"
+msgstr ""
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:878
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1082
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1188
 msgid "0 = not using RSSI threshold, 1 = do not change driver default"
 msgstr ""
 
