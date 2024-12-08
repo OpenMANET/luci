@@ -127,7 +127,7 @@ msgid "-- Not set --"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/cbi.js:275
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4213
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4214
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4900
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:808
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:1046
@@ -4435,7 +4435,7 @@ msgid "Go to password configuration..."
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2796
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4174
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4175
 #: modules/luci-compat/luasrc/view/cbi/full_valueheader.htm:4
 #: modules/luci-compat/luasrc/view/cbi/tblsection.htm:58
 msgid "Go to relevant configuration page"
@@ -12818,7 +12818,7 @@ msgstr ""
 msgid "unlimited"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/form.js:4213
+#: modules/luci-base/htdocs/luci-static/resources/form.js:4214
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:632
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:694
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:931
