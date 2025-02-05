@@ -95,16 +95,16 @@ msgstr ""
 msgid "(Max 1h == 3600)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:674
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:680
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:817
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:841
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:700
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:706
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:843
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:867
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:88
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:91
 msgid "(empty)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:913
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:939
 #: modules/luci-compat/luasrc/view/cbi/network_netinfo.htm:23
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:58
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:275
@@ -689,9 +689,9 @@ msgstr ""
 msgid "ATM device number"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:824
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1123
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1127
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:850
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1149
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1153
 msgid "Absent Interface"
 msgstr ""
 
@@ -1268,9 +1268,9 @@ msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:640
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:731
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:753
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:666
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:757
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:779
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:60
 msgid "Any zone"
 msgstr ""
@@ -1515,7 +1515,7 @@ msgstr ""
 msgid "Backup file list"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:353
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:379
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:186
 msgid "Band"
 msgstr ""
@@ -1934,7 +1934,7 @@ msgstr ""
 msgid "Changes the administrator password for accessing the device"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:371
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:397
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:165
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:223
@@ -2323,7 +2323,7 @@ msgstr ""
 msgid "Cross Slot"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:504
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:530
 msgid "Current power"
 msgstr ""
 
@@ -2342,8 +2342,8 @@ msgstr ""
 msgid "Custom Diffie-Hellman Groups"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1148
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1150
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1174
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1176
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:51
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:82
@@ -2683,13 +2683,13 @@ msgctxt "nft ip dport"
 msgid "Destination port"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:615
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:722
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:641
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:748
 msgid "Destination zone"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:623
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:749
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:649
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:775
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:43
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:46
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:83
@@ -6731,7 +6731,7 @@ msgstr ""
 msgid "Mobility Domain"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:344
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:370
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:182
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:556
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:194
@@ -7792,8 +7792,8 @@ msgstr ""
 msgid "Output Interface"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:615
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:722
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:641
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:748
 msgid "Output zone"
 msgstr ""
 
@@ -11682,7 +11682,7 @@ msgstr ""
 msgid "Use DNS servers advertised by peer"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:558
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:584
 msgid "Use ISO/IEC 3166 alpha2 country codes."
 msgstr ""
 
@@ -12155,8 +12155,8 @@ msgstr ""
 msgid "Which is used to access this %s"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:362
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:379
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:388
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:405
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:194
 msgid "Width"
 msgstr ""
@@ -12360,8 +12360,8 @@ msgstr ""
 msgid "bridged"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:703
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:967
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:729
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:993
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:35
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:99
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:31
@@ -12447,8 +12447,8 @@ msgstr ""
 msgid "distribute traffic according to port load"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:490
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:544
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:516
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:570
 msgid "driver default"
 msgstr ""
 
@@ -12497,8 +12497,8 @@ msgstr ""
 msgid "forced"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:641
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:753
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:667
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:779
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:61
 msgid "forward"
 msgstr ""
@@ -12547,8 +12547,8 @@ msgstr ""
 msgid "infinite (lease does not expire)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:625
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:749
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:651
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:775
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "input"
 msgstr ""
@@ -12664,7 +12664,7 @@ msgstr ""
 msgid "other config (O)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:625
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:651
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "output"
 msgstr ""
@@ -12780,7 +12780,7 @@ msgstr ""
 msgid "unique value"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:505
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:531
 msgid "unknown"
 msgstr ""
 
@@ -12796,13 +12796,13 @@ msgid "unlimited"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4214
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:632
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:694
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:931
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:958
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:994
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1031
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1141
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:658
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:720
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:957
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:984
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1020
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1057
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1167
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:38
 msgid "unspecified"
