@@ -505,7 +505,7 @@ msgstr ""
 msgid "A directory with the same name already exists."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2619
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2636
 msgid "A new login is required since the authentication session expired."
 msgstr ""
 
@@ -6300,7 +6300,7 @@ msgstr ""
 msgid "Log in"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2627
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2644
 msgid "Log in…"
 msgstr ""
 
@@ -8217,7 +8217,7 @@ msgstr ""
 msgid "Path to inner Private Key"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2676
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2693
 msgid "Paused"
 msgstr ""
 
@@ -8888,7 +8888,7 @@ msgstr ""
 msgid "Refresh Channels"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2670
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2687
 msgid "Refreshing"
 msgstr ""
 
@@ -9727,7 +9727,7 @@ msgstr ""
 msgid "Services"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/luci.js:2617
+#: modules/luci-base/htdocs/luci-static/resources/luci.js:2634
 msgid "Session expired"
 msgstr ""
 
