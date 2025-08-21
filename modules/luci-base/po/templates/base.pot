@@ -1083,7 +1083,7 @@ msgstr ""
 msgid "Allocate listen addresses"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:35
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:37
 msgid "Allow <abbr title=\"Secure Shell\">SSH</abbr> password authentication"
 msgstr ""
 
@@ -1125,11 +1125,11 @@ msgstr ""
 msgid "Allow receiving on inactive ports"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:46
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:48
 msgid "Allow remote hosts to connect to local SSH forwarded ports"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:41
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:43
 msgid "Allow root logins with password"
 msgstr ""
 
@@ -1137,7 +1137,7 @@ msgstr ""
 msgid "Allow system feature probing"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:41
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:43
 msgid "Allow the <em>root</em> user to log in with password"
 msgstr ""
 
@@ -1624,7 +1624,7 @@ msgstr ""
 msgid "Bind the tunnel to this interface (optional)."
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:20
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:22
 msgid "Bind to Interface"
 msgstr ""
 
@@ -3338,6 +3338,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:670
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:711
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:17
 msgid "Enable"
 msgstr ""
 
@@ -3349,10 +3350,6 @@ msgstr ""
 msgid ""
 "Enable <abbr title=\"Internet Group Management Protocol\">IGMP</abbr> "
 "snooping"
-msgstr ""
-
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:17
-msgid "Enable <abbr title=\"Secure Shell\">SSH</abbr> service instance"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1038
@@ -3411,10 +3408,6 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1194
 msgid "Enable IPv6 segment routing"
-msgstr ""
-
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:17
-msgid "Enable Instance"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch.js:194
@@ -3577,6 +3570,10 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1232
 msgid "Enable unicast flooding"
+msgstr ""
+
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:17
+msgid "Enable/Disable this instance"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1636
@@ -4354,7 +4351,7 @@ msgstr ""
 msgid "Gateway Mode"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:46
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:48
 msgid "Gateway Ports"
 msgstr ""
 
@@ -5481,8 +5478,8 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:45
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:190
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routes.js:216
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:23
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:27
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:25
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:29
 msgid "Interface"
 msgstr ""
 
@@ -6083,13 +6080,13 @@ msgstr ""
 msgid "Listen interfaces"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:27
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:29
 msgid ""
 "Listen on up to 10 IPs on the given interface or, if unspecified, on all "
 "interfaces"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:23
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:25
 msgid "Listen only on the given interface or, if unspecified, on all"
 msgstr ""
 
@@ -8133,7 +8130,7 @@ msgstr ""
 msgid "Password"
 msgstr ""
 
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:35
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:37
 msgid "Password authentication"
 msgstr ""
 
@@ -8368,7 +8365,7 @@ msgid "Policy: <strong>%h</strong> (%h)"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:965
-#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:31
+#: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:33
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:223
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:223
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:297
