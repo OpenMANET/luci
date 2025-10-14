@@ -1494,7 +1494,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:230
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:256
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2387
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:476
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:501
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:151
 msgid "BSSID"
 msgstr ""
@@ -1970,12 +1970,12 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:200
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:258
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2385
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:473
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:498
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:173
 msgid "Channel"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:437
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:462
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:132
 msgid "Channel Analysis"
 msgstr ""
@@ -1984,7 +1984,7 @@ msgstr ""
 msgid "Channel Test"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:474
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:499
 msgid "Channel Width"
 msgstr ""
 
@@ -6830,7 +6830,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:254
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1057
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2386
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:475
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:500
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:150
 msgid "Mode"
 msgstr ""
@@ -8946,7 +8946,7 @@ msgstr ""
 msgid "References"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:442
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:467
 msgid "Refresh Channels"
 msgstr ""
 
@@ -9598,7 +9598,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:228
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:255
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2384
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:472
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:497
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:149
 msgid "SSID"
 msgstr ""
@@ -9922,7 +9922,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:260
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2383
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:43
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:471
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:496
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:148
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:240
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:283
@@ -10301,7 +10301,7 @@ msgid "Starting configuration apply…"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2400
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:497
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:522
 msgid "Starting wireless scan..."
 msgstr ""
 
@@ -12686,7 +12686,7 @@ msgid "hexadecimal encoded value"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2460
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:378
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:403
 msgid "hidden"
 msgstr ""
 
