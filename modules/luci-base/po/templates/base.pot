@@ -2008,6 +2008,12 @@ msgstr ""
 msgid "Channelization"
 msgstr ""
 
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:514
+msgid ""
+"Channelization standard; this will affect available channels and hence "
+"interoperability"
+msgstr ""
+
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:174
 msgid "Check filesystems before mount"
 msgstr ""
@@ -8530,9 +8536,13 @@ msgstr ""
 msgid "Prim Width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:514
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:561
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:574
+msgid ""
+"Primary 1MHz Channel Index; available options will vary depending on the "
+"main channel"
+msgstr ""
+
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:561
 msgid ""
 "Primary Channel Width; available options will vary depending on the main "
 "channel"
