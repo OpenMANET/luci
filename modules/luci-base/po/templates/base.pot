@@ -4363,7 +4363,7 @@ msgstr ""
 msgid "GBP"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:4240
+#: modules/luci-base/htdocs/luci-static/resources/network.js:4242
 msgid "GHz"
 msgstr ""
 
@@ -6459,7 +6459,7 @@ msgstr ""
 msgid "MD5"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:4238
+#: modules/luci-base/htdocs/luci-static/resources/network.js:4240
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:260
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:29
 msgid "MHz"
@@ -12356,7 +12356,7 @@ msgid "Wireless Adapter"
 msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3013
-#: modules/luci-base/htdocs/luci-static/resources/network.js:4410
+#: modules/luci-base/htdocs/luci-static/resources/network.js:4412
 #: modules/luci-compat/luasrc/model/network.lua:1405
 #: modules/luci-compat/luasrc/model/network.lua:1868
 msgid "Wireless Network"
