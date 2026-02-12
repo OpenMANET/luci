@@ -719,7 +719,7 @@ msgstr ""
 msgid "Access Concentrator"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3918
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3917
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1042
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1177
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1292
@@ -783,7 +783,7 @@ msgstr ""
 msgid "Active peers"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3919
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3918
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1044
 #: protocols/luci-proto-hnet/htdocs/luci-static/resources/protocol/hnet.js:23
 msgid "Ad-Hoc"
@@ -1039,7 +1039,7 @@ msgstr ""
 msgid "Algorithm"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3031
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3030
 #: modules/luci-compat/luasrc/model/network.lua:1417
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:62
 msgid "Alias Interface"
@@ -1691,7 +1691,7 @@ msgstr ""
 msgid "Both \"Relay from\" and \"Relay to address\" must be specified."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3037
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3036
 #: modules/luci-compat/luasrc/model/network.lua:1421
 msgid "Bridge"
 msgstr ""
@@ -2079,7 +2079,7 @@ msgid ""
 "FEATURE IS FOR PROFESSIONALS! )"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3920
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3919
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1043
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1178
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
@@ -2461,7 +2461,7 @@ msgstr ""
 msgid "DHCP and DNS"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:2092
+#: modules/luci-base/htdocs/luci-static/resources/network.js:2091
 #: modules/luci-base/htdocs/luci-static/resources/protocol/dhcp.js:16
 #: modules/luci-compat/luasrc/model/network.lua:969
 msgid "DHCP client"
@@ -3770,12 +3770,12 @@ msgstr ""
 msgid "Error getting PublicKey"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3056
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3055
 #: modules/luci-compat/luasrc/model/network.lua:1433
 msgid "Ethernet Adapter"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3044
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3043
 #: modules/luci-compat/luasrc/model/network.lua:1423
 msgid "Ethernet Switch"
 msgstr ""
@@ -4363,7 +4363,7 @@ msgstr ""
 msgid "GBP"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:4242
+#: modules/luci-base/htdocs/luci-static/resources/network.js:4241
 msgid "GHz"
 msgstr ""
 
@@ -6459,7 +6459,7 @@ msgstr ""
 msgid "MD5"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:4240
+#: modules/luci-base/htdocs/luci-static/resources/network.js:4239
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:260
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:29
 msgid "MHz"
@@ -6509,7 +6509,7 @@ msgstr ""
 msgid "Manufacturer"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3922
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3921
 msgid "Master (VLAN)"
 msgstr ""
 
@@ -6691,7 +6691,7 @@ msgstr ""
 msgid "Mesh Id"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3924
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3923
 msgid "Mesh Point"
 msgstr ""
 
@@ -6867,7 +6867,7 @@ msgstr ""
 msgid "ModemManager"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3921
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3920
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1149
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
 msgid "Monitor"
@@ -7988,11 +7988,11 @@ msgstr ""
 msgid "Owner"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3925
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3924
 msgid "P2P Client"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3926
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3925
 msgid "P2P Go"
 msgstr ""
 
@@ -9978,7 +9978,7 @@ msgstr ""
 msgid "Slow (every 30 seconds)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3047
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3046
 #: modules/luci-compat/luasrc/model/network.lua:1428
 msgid "Software VLAN"
 msgstr ""
@@ -10324,7 +10324,7 @@ msgstr ""
 msgid "Static Leases"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:2091
+#: modules/luci-base/htdocs/luci-static/resources/network.js:2090
 #: modules/luci-base/htdocs/luci-static/resources/protocol/static.js:209
 #: modules/luci-compat/luasrc/model/network.lua:967
 msgid "Static address"
@@ -10434,12 +10434,12 @@ msgid ""
 "Switch %q has an unknown topology - the VLAN settings might not be accurate."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3047
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3046
 #: modules/luci-compat/luasrc/model/network.lua:1426
 msgid "Switch VLAN"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3044
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3043
 msgid "Switch port"
 msgstr ""
 
@@ -11455,7 +11455,7 @@ msgstr ""
 msgid "Tunnel ID"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3053
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3052
 #: modules/luci-compat/luasrc/model/network.lua:1431
 msgid "Tunnel Interface"
 msgstr ""
@@ -11661,8 +11661,8 @@ msgstr ""
 msgid "Units: seconds"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:2093
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3927
+#: modules/luci-base/htdocs/luci-static/resources/network.js:2092
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3926
 #: modules/luci-compat/luasrc/model/network.lua:971
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:18
 msgid "Unknown"
@@ -11672,7 +11672,7 @@ msgstr ""
 msgid "Unknown and unsupported connection method."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:2436
+#: modules/luci-base/htdocs/luci-static/resources/network.js:2435
 #: modules/luci-compat/luasrc/model/network.lua:1138
 msgid "Unknown error (%s)"
 msgstr ""
@@ -11681,7 +11681,7 @@ msgstr ""
 msgid "Unknown error code"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:2090
+#: modules/luci-base/htdocs/luci-static/resources/network.js:2089
 #: modules/luci-base/htdocs/luci-static/resources/protocol/none.js:6
 #: modules/luci-compat/luasrc/model/network.lua:965
 msgid "Unmanaged"
@@ -12136,7 +12136,7 @@ msgstr ""
 msgid "Virtual Ethernet"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3040
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3039
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1560
 msgid "Virtual Routing and Forwarding (VRF)"
 msgstr ""
@@ -12145,7 +12145,7 @@ msgstr ""
 msgid "Virtual dynamic interface"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3923
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3922
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1177
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1178
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1292
@@ -12325,7 +12325,7 @@ msgstr ""
 msgid "WireGuard"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3050
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3049
 msgid "WireGuard Interface"
 msgstr ""
 
@@ -12350,13 +12350,13 @@ msgstr ""
 msgid "Wireless"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3034
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3033
 #: modules/luci-compat/luasrc/model/network.lua:1419
 msgid "Wireless Adapter"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/network.js:3013
-#: modules/luci-base/htdocs/luci-static/resources/network.js:4412
+#: modules/luci-base/htdocs/luci-static/resources/network.js:3012
+#: modules/luci-base/htdocs/luci-static/resources/network.js:4411
 #: modules/luci-compat/luasrc/model/network.lua:1405
 #: modules/luci-compat/luasrc/model/network.lua:1868
 msgid "Wireless Network"
