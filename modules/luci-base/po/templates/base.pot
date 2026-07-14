@@ -6991,7 +6991,7 @@ msgid "Must be a valid integer"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1394
-msgid "Must be between 15 and 10000 ms."
+msgid "Must be between 21 and 10000 ms."
 msgstr ""
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
