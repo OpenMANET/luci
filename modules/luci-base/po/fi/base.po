@@ -104,16 +104,16 @@ msgstr "(%d minuutin ikkuna, %d sekunnin välein)"
 msgid "(Max 1h == 3600)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:952
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:958
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1095
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1119
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:949
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:955
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1092
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1116
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:88
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:91
 msgid "(empty)"
 msgstr "(tyhjä)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1191
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1188
 #: modules/luci-compat/luasrc/view/cbi/network_netinfo.htm:23
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:58
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:275
@@ -129,7 +129,7 @@ msgstr "+ %d lisää"
 msgid "-- Additional Field --"
 msgstr "-- Lisäkenttä --"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1359
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1347
 msgid "-- Not set --"
 msgstr ""
 
@@ -172,12 +172,11 @@ msgctxt "sstp log level value"
 msgid "0"
 msgstr "0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1435
 msgid "0 = not using RSSI threshold"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1087
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid "0 = not using RSSI threshold, 1 = do not change driver default"
 msgstr "0 = ei käytetä RSSI-rajaa, 1 = ei muuteta ajurin vakiota"
 
@@ -259,7 +258,7 @@ msgctxt "sstp log level value"
 msgid "4"
 msgstr "4"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2119
 msgid "4-character hexadecimal ID"
 msgstr "4-kirjaiminen heksadesimaalinen ID"
 
@@ -286,7 +285,7 @@ msgstr "5 minuutin kuorma:"
 msgid "5m (5 minutes)"
 msgstr "5 min (5 minuuttia)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2160
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2148
 msgid "6-octet identifier as a hex string - no colons"
 msgstr "6 oktettia heksadesimaalimerkkijonona - ilman kaksoispisteitä"
 
@@ -296,78 +295,78 @@ msgstr "6 oktettia heksadesimaalimerkkijonona - ilman kaksoispisteitä"
 msgid "7d (7 days)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2183
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
 msgid "802.11k RRM"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2192
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2180
 msgid "802.11k: Enable beacon report via radio measurements."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2188
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2176
 msgid "802.11k: Enable neighbor report via radio measurements."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2120
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2108
 msgid "802.11r Fast Transition"
 msgstr "802.11r nopea siirtyminen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1272
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1364
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1260
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1352
 msgid "802.11v: BSS Max Idle. Units: seconds."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2218
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2206
 msgid "802.11v: Basic Service Set (BSS) transition management."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2207
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2195
 msgid "802.11v: Local Time Zone Advertisement in management frames."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2222
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2210
 msgid ""
 "802.11v: Proxy ARP enables non-AP STA to remain in power-save for longer."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2198
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2186
 msgid "802.11v: Time Advertisement in management frames."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2211
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2199
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode (extended sleep mode "
 "for stations)."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2215
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2203
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode Fixes: Prevents "
 "reinstallation attacks."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2361
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2468
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2349
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2456
 msgid "802.11w Association SA Query maximum timeout"
 msgstr "802.11w Liitoksen SA-kyselyn enimmäisaikakatkaisu"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2368
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2475
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2356
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2463
 msgid "802.11w Association SA Query retry timeout"
 msgstr "802.11w Liitoksen SA-kyselyn aikakatkaisu"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2342
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2449
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2330
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2437
 msgid "802.11w Management Frame Protection"
 msgstr "802.11w hallintakehyksen suojaus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2361
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2468
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2349
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2456
 msgid "802.11w maximum timeout"
 msgstr "802.11w enimmäisaikakatkaisu"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2368
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2475
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2356
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2463
 msgid "802.11w retry timeout"
 msgstr "802.11w uudelleenaikakatkaisu"
 
@@ -387,11 +386,11 @@ msgstr ""
 msgid "; invalid MAC:"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1104
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1092
 msgid "<abbr title=\"Basic Service Set Identifier\">BSSID</abbr>"
 msgstr "<abbr title=\"Peruspalvelujoukon tunnus\">BSSID</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1094
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1082
 msgid "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "<abbr title = \"Laajennettu palvelujoukotunniste\"> ESSID </abbr>"
 
@@ -660,7 +659,7 @@ msgstr "ARP-liikennetaulu \"%h\""
 msgid "ARP validation policy"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1235
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1223
 msgid ""
 "ARP, IPv4 and IPv6 (even 802.1Q) with multicast destination MACs are unicast "
 "to the STA MAC address. Note: This is not Directed Multicast Service (DMS) "
@@ -700,9 +699,9 @@ msgstr ""
 msgid "ATM device number"
 msgstr "ATM-laitteen numero"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1102
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1401
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1405
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1099
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1398
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1402
 msgid "Absent Interface"
 msgstr "Poissa oleva liitäntä"
 
@@ -734,8 +733,8 @@ msgstr "Pääsy keskitin"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3917
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1055
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1190
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1305
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1178
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
 msgid "Access Point"
 msgstr "Tukiasema"
 
@@ -1011,7 +1010,7 @@ msgstr "Lisäasetukset"
 msgid "Advanced device options"
 msgstr "Monipuolisemmat laiteasetukset"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1471
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid ""
 "Advertise that this mesh station has access to a broader network beyond the "
 "MBSS"
@@ -1104,7 +1103,7 @@ msgid "Allow <abbr title=\"Secure Shell\">SSH</abbr> password authentication"
 msgstr ""
 "Salli <abbr title = \"Secure Shell\">SSH</abbr>-kirjautuminen salasanalla"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1270
 msgid "Allow AP mode to disconnect STAs based on low ACK condition"
 msgstr "Salli tukiaseman irrottaa asiakas alhaisen ACK-tilan perusteella"
 
@@ -1114,7 +1113,7 @@ msgid ""
 "random port automatically."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1173
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1161
 msgid "Allow all except listed"
 msgstr "Salli kaikki paitsi luetellut"
 
@@ -1126,7 +1125,7 @@ msgstr "Salli täysi UCI-yhteys vanhoille sovelluksille"
 msgid "Allow legacy 802.11b rates"
 msgstr "Salli vanhat 802.11b-nopeudet"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1172
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1160
 msgid "Allow listed only"
 msgstr "Salli vain luetellut"
 
@@ -1278,7 +1277,7 @@ msgstr "Ilmoitetut DNS-toimialueet"
 msgid "Announced IPv6 DNS servers"
 msgstr "Julkistetut IPv6 DNS-palvelimet"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2334
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2322
 msgid "Anonymous Identity"
 msgstr "Anonyymi identiteetti"
 
@@ -1300,9 +1299,9 @@ msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "Mikä tahansa paketti"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:918
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1009
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1031
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:915
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1006
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1028
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:60
 msgid "Any zone"
 msgstr "Mikä tahansa vyöhyke"
@@ -1353,7 +1352,7 @@ msgstr ""
 "Määritä etuliitteiden osat käyttämällä tätä heksadesimaalista "
 "alaliitetunnusta tälle sovittimelle."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2958
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2946
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:396
 msgid "Associated Stations"
 msgstr "Liittyneet asemat"
@@ -1393,8 +1392,8 @@ msgstr "Auth-ryhmä"
 msgid "Auth Priv"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2274
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2411
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2262
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2399
 msgid "Authentication"
 msgstr "Todennus"
 
@@ -1478,7 +1477,7 @@ msgstr ""
 msgid "Available"
 msgstr "Saatavilla"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1430
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1418
 msgid "Available B.A.T.M.A.N. networks are: %s"
 msgstr ""
 
@@ -1514,17 +1513,17 @@ msgstr "B43 + B43C + V43"
 msgid "BR / DMR / AFTR"
 msgstr "BR / DMR / AFTR"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1345
 msgid "BSS Color"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2218
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2206
 msgid "BSS Transition"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:217
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:243
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2511
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2499
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:524
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:158
 msgid "BSSID"
@@ -1552,7 +1551,7 @@ msgstr "Varmuuskopioi / Kirjoita laiteohjelmisto"
 msgid "Backup file list"
 msgstr "Varmuuskopioitavat tiedostot"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:537
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:534
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:186
 msgid "Band"
 msgstr "Taajuusalue"
@@ -1595,21 +1594,27 @@ msgid ""
 "packet fits but it is possible to deactivate the fragmentation entirely."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1296
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1384
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1284
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1372
 msgid "Beacon Interval"
 msgstr "Merkkikehysten väli"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2192
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2180
 msgid "Beacon Report"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1690
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1678
 msgid "Beacon max spread"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1694
 msgid "Beacon spreading cannot be used with periodic RAW"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:753
+msgid ""
+"Before disabling this in EU/GB, please check the relevant local regulatory "
+"requirements."
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:384
@@ -1693,7 +1698,7 @@ msgstr ""
 msgid "Bitrate (Kbits/sec)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1588
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1576
 msgid "Blacklist timeout"
 msgstr ""
 
@@ -1862,7 +1867,7 @@ msgstr ""
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:52
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:174
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1271
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2832
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2820
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:155
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:327
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:79
@@ -1922,28 +1927,28 @@ msgstr ""
 msgid "Cellular Network"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
 msgid "Centralised authentication control"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2258
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2246
 msgid "Certificate constraint (Domain)"
 msgstr "Varmennerajoitus (verkkotunnus)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2255
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2243
 msgid "Certificate constraint (SAN)"
 msgstr "Varmennerajoitus (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2252
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2240
 msgid "Certificate constraint (Subject)"
 msgstr "Varmennerajoitus (Kohde)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2261
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2249
 msgid "Certificate constraint (Wildcard)"
 msgstr "Varmennerajoitus (jokerimerkki)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2252
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2240
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2298
 msgid ""
 "Certificate constraint substring - e.g. /CN=wifi.mycompany.com<br />See "
 "`logread -f` during handshake for actual values"
@@ -1951,8 +1956,8 @@ msgstr ""
 "Varmenteen rajoittaminen - esim. /CN=wifi.omayritys.com <br /> Katso "
 "todelliset arvot `logread -f`avulla yhteyden kättelyn aikana"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2258
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2246
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2304
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (exact match)"
@@ -1960,8 +1965,8 @@ msgstr ""
 "Varmennerajoitukset DNS SAN -arvoihin (jos käytettävissä) <br /> tai kohteen "
 "CN (tarkka haku)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2261
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2319
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2249
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2307
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (suffix match)"
@@ -1969,8 +1974,8 @@ msgstr ""
 "Varmennerajoitukset DNS SAN -arvoihin (jos käytettävissä) <br /> tai kohteen "
 "CN (tarkka haku)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2255
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2313
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2243
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2301
 msgid ""
 "Certificate constraint(s) via Subject Alternate Name values<br />(supported "
 "attributes: EMAIL, DNS, URI) - e.g. DNS:wifi.mycompany.com"
@@ -2008,11 +2013,11 @@ msgstr "Muutokset on palautettu."
 msgid "Changes the administrator password for accessing the device"
 msgstr "Muuttaa järjestelmänvalvojan salasanan"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:568
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:565
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:187
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:245
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2509
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2497
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:521
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:180
 msgid "Channel"
@@ -2047,11 +2052,11 @@ msgstr ""
 msgid "Channel test primary channel width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:549
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:546
 msgid "Channelization"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:548
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:545
 msgid ""
 "Channelization standard; this will affect available channels and hence "
 "interoperability"
@@ -2061,7 +2066,7 @@ msgstr ""
 msgid "Check filesystems before mount"
 msgstr "Tarkista tiedostojärjestelmät ennen liittämistä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2792
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "Check this option to delete the existing networks from this radio."
 msgstr ""
 "Valitse tämä, jos haluat poistaa olemassa olevat verkot tästä radiosta."
@@ -2079,8 +2084,8 @@ msgstr "Tarkistetaan kuvaa…"
 msgid "Chips"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2484
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2492
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2472
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2480
 msgid "Choose (if empty, default)"
 msgstr ""
 
@@ -2089,7 +2094,7 @@ msgid "Choose mtdblock"
 msgstr "Valitse mtdblock"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:576
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2822
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2810
 msgid ""
 "Choose the firewall zone you want to assign to this interface. Select "
 "<em>unspecified</em> to remove the interface from the associated zone or "
@@ -2101,7 +2106,7 @@ msgstr ""
 "mukautettu </em> -kenttä määrittääksesi uuden vyöhykkeen ja liittääksesi "
 "sovittimen siihen."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1107
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1095
 msgid ""
 "Choose the network(s) you want to attach to this wireless interface or fill "
 "out the <em>custom</em> field to define a new network."
@@ -2109,7 +2114,7 @@ msgstr ""
 "Valitse verkko(t), jonka haluat liittää tähän langattomaan sovittimeen, tai "
 "määritä uusi verkko täyttämällä <em>mukautettu</em>-kenttä."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1790
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1778
 msgid "Cipher"
 msgstr "Salakirjoitustapa"
 
@@ -2134,8 +2139,8 @@ msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3919
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1056
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1191
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1306
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1179
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv.js:88
 msgid "Client"
 msgstr "Asiakas"
@@ -2171,7 +2176,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:45
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:64
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2944
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:435
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:356
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:359
@@ -2203,7 +2208,7 @@ msgstr "Kommentti"
 msgid "Common name or numeric ID of the %s in which this route is found"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2375
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2363
 msgid ""
 "Complicates key reinstallation attacks on the client side by disabling "
 "retransmission of EAPOL-Key frames that are used to install keys. This "
@@ -2410,7 +2415,7 @@ msgid "Create"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:576
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2822
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2810
 msgid "Create / Assign firewall-zone"
 msgstr "Luo / määritä palomuurivyöhyke"
 
@@ -2440,7 +2445,7 @@ msgstr "Cron-lokin taso"
 msgid "Cross Pass (Japan only)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1685
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1673
 msgid "Cross slot"
 msgstr ""
 
@@ -2452,7 +2457,7 @@ msgid ""
 "bin if no OTP bits are set."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:767
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:764
 msgid "Current power"
 msgstr "Nykyinen teho"
 
@@ -2466,13 +2471,13 @@ msgctxt "nft meta day"
 msgid "Current weekday"
 msgstr "Nykyinen viikonpäivä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2482
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2490
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2470
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2478
 msgid "Custom Diffie-Hellman Groups"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1426
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1428
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1423
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1425
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:51
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:82
@@ -2505,15 +2510,15 @@ msgstr ""
 msgid "DAD transmits"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2041
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2029
 msgid "DAE-Client"
 msgstr "DAE-asiakas"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2046
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2034
 msgid "DAE-Port"
 msgstr "DAE-portti"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2052
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2040
 msgid "DAE-Secret"
 msgstr "Dae-salaisuus"
 
@@ -2640,8 +2645,8 @@ msgstr "DSL-tila"
 msgid "DSL line mode"
 msgstr "DSL-linjatila"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1258
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1348
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1246
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1336
 msgid "DTIM Interval"
 msgstr "DTIM-aikaväli"
 
@@ -2769,8 +2774,8 @@ msgstr "Poistopyyntö epäonnistui: %s"
 msgid "Delete this network"
 msgstr "Poista tämä verkko"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1258
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1348
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1246
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1336
 msgid "Delivery Traffic Indication Message Interval"
 msgstr "Delivery Traffic Indication Message aikaväli"
 
@@ -2821,13 +2826,13 @@ msgctxt "nft ip dport"
 msgid "Destination port"
 msgstr "Kohdeportti"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:893
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1000
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:890
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:997
 msgid "Destination zone"
 msgstr "Kohdevyöhyke"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:901
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1027
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:898
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1024
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:43
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:46
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:83
@@ -2959,11 +2964,11 @@ msgstr "Poista DNS-haku käytöstä"
 msgid "Disable Encryption"
 msgstr "Poista salaus käytöstä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1268
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1256
 msgid "Disable Inactivity Polling"
 msgstr "Poista käyttämättömyyskyselyt käytöstä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1477
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1465
 msgid "Disable Mesh Path Learning"
 msgstr ""
 
@@ -2977,11 +2982,11 @@ msgstr "Poista tämä verkko käytöstä"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1635
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:728
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1462
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2012
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2199
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2343
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2450
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1450
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2000
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2187
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2331
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2438
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:14
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:198
@@ -3003,19 +3008,13 @@ msgctxt "Label indicating that WireGuard peer is disabled"
 msgid "Disabled"
 msgstr "Pois käytöstä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1477
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1465
 msgid ""
 "Disables automatic HWMP path discovery which reduces the control overhead. "
 "Recommended for large fixed mesh networks where self-healing is not critical."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:753
-msgid ""
-"Disabling this in EU/GB will rely on ACS/DCS to meet regulatory requirements "
-"for AFA (Adaptive Frequency Agility)."
-msgstr ""
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1270
 msgid "Disassociate On Low Acknowledgement"
 msgstr "Poista heikon kuittauksen yhteydet"
 
@@ -3054,7 +3053,7 @@ msgstr "Levytila"
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3674
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4158
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5074
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2534
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:390
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:45
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:66
@@ -3287,7 +3286,7 @@ msgstr "Dual-Stack-Lite (RFC6333)"
 msgid "Dump cache on SIGUSR1, include requesting IP."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1673
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1661
 msgid "Duration (µs)"
 msgstr ""
 
@@ -3297,15 +3296,15 @@ msgstr ""
 "Dynaaminen <abbr title = \"Dynamic Host Configuration Protocol\"> DHCP </"
 "abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2041
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2029
 msgid "Dynamic Authorization Extension client."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2046
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2034
 msgid "Dynamic Authorization Extension port."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2052
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2040
 msgid "Dynamic Authorization Extension secret."
 msgstr ""
 
@@ -3321,7 +3320,7 @@ msgstr ""
 msgid "Dynamic tunnel"
 msgstr "Dynaaminen tunneli"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
 msgid ""
 "Dynamically adjusts the portion of stations which can send AuthReq messages"
 msgstr ""
@@ -3334,11 +3333,11 @@ msgstr ""
 "Varaa DHCP-osoitteet dynaamisesti asiakkaille. Jos tämä on poistettu "
 "käytöstä, vain staattisemääritetyt asiakkaat näytetään."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2036
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2024
 msgid "E.g. <code>br-vlan</code> or <code>brvlan</code>."
 msgstr "Esim. <code>br-vlan</code> tai <code>brvlan</code>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2026
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2014
 msgid "E.g. eth0, eth1"
 msgstr "Esim. eth0, eth1"
 
@@ -3346,8 +3345,8 @@ msgstr "Esim. eth0, eth1"
 msgid "EA-bits length"
 msgstr "EA-bittien pituus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2231
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2392
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2219
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2380
 msgid "EAP-Method"
 msgstr "EAP-menetelmä"
 
@@ -3359,7 +3358,7 @@ msgstr ""
 msgid "EWMA Alpha"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2019
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2007
 msgid "Each STA is assigned its own AP_VLAN interface."
 msgstr ""
 
@@ -3561,11 +3560,11 @@ msgstr ""
 msgid "Enable NTP client"
 msgstr "Ota NTP-asiakas käyttöön"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1596
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1584
 msgid "Enable Powersave"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1651
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
 msgid "Enable RAW"
 msgstr ""
 
@@ -3573,11 +3572,11 @@ msgstr ""
 msgid "Enable Single DES"
 msgstr "Ota käyttöön yksittäinen DES"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1486
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1474
 msgid "Enable TBTT selection and Adjustment"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1485
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1473
 msgid "Enable TBTT selection only"
 msgstr ""
 
@@ -3585,7 +3584,7 @@ msgstr ""
 msgid "Enable TFTP server"
 msgstr "TFTP-palvelin käytössä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1608
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1596
 msgid "Enable TWT"
 msgstr ""
 
@@ -3597,7 +3596,7 @@ msgstr "Käytä VLAN-suodatusta"
 msgid "Enable VLAN functionality"
 msgstr "VLAN-toiminnot käytössä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2379
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2367
 msgid "Enable WPS pushbutton, requires WPA(2)-PSK/WPA3-SAE"
 msgstr "Ota WPS-painike käyttöön, vaatii WPA(2)-PSK/WPA3-SAE"
 
@@ -3624,7 +3623,7 @@ msgid ""
 "Enable downstream delegation of IPv6 prefixes available on this interface"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2375
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2363
 msgid "Enable key reinstallation (KRACK) countermeasures"
 msgstr "Ota käyttöön avaimen uudelleenasennus (KRACK) -vastatoimet"
 
@@ -3632,12 +3631,12 @@ msgstr "Ota käyttöön avaimen uudelleenasennus (KRACK) -vastatoimet"
 msgid "Enable learning and aging"
 msgstr "Ota oppiminen ja ikääntyminen käyttöön"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1500
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1488
 msgid ""
 "Enable mesh beaconless mode. Cannot be selected alongside dynamic peering."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1514
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1502
 msgid ""
 "Enable mesh dynamic peering. Cannot be selected alongside beaconless mode."
 msgstr ""
@@ -3725,7 +3724,7 @@ msgid "Enable/Disable this instance"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1636
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2200
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2188
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:243
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:351
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
@@ -3742,7 +3741,7 @@ msgstr ""
 msgid "Enables IGMP snooping on this bridge"
 msgstr "Ottaa IGMP:n nuuskimisen käyttöön tällä sillalla"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1651
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
 msgid "Enables Restricted Access Window for this AP interface."
 msgstr ""
 
@@ -3750,13 +3749,13 @@ msgstr ""
 msgid "Enables a 4.3V VFEM on the HaLow module"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1638
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1626
 msgid ""
 "Enables extended sleep mode for stations. Prevents deauthentication if a "
 "station goes to sleep for multiple DTIM periods."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2120
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2108
 msgid ""
 "Enables fast roaming among access points that belong to the same Mobility "
 "Domain"
@@ -3794,8 +3793,8 @@ msgstr "Kapselointitila"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:218
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:244
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1756
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2512
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1744
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2500
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:159
 msgid "Encryption"
 msgstr "Salaus"
@@ -3990,11 +3989,11 @@ msgstr ""
 msgid "External"
 msgstr "Ulkoinen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2159
 msgid "External R0 Key Holder List"
 msgstr "Ulkoinen R0-avainhaltijaluettelo"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2175
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2163
 msgid "External R1 Key Holder List"
 msgstr "Ulkoinen R1-avainhaltijaluettelo"
 
@@ -4048,15 +4047,15 @@ msgstr ""
 msgid "FQDN"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2146
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2134
 msgid "FT over DS"
 msgstr "FT over DS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2145
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2133
 msgid "FT over the Air"
 msgstr "FT over the Air"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2143
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
 msgid "FT protocol"
 msgstr "FT-protokolla"
 
@@ -4311,7 +4310,7 @@ msgstr ""
 msgid "For bonding, install %s"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1403
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1391
 msgid "For mesh mode, must be between 1000 and 2000 ms."
 msgstr ""
 
@@ -4329,7 +4328,7 @@ msgstr "Pakota"
 msgid "Force 40MHz mode"
 msgstr "Pakota 40 MHz-moodi"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1799
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1787
 msgid "Force CCMP (AES)"
 msgstr "Pakota CCMP (AES)"
 
@@ -4345,11 +4344,11 @@ msgstr "Pakota IGMP-versio"
 msgid "Force MLD version"
 msgstr "Pakota MLD-versio"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1800
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1788
 msgid "Force TKIP"
 msgstr "Pakota TKIP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1801
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1789
 msgid "Force TKIP and CCMP (AES)"
 msgstr "Pakota TKIP ja CCMP (AES)"
 
@@ -4417,9 +4416,8 @@ msgstr "Välitä yhteislähetykset"
 msgid "Forward delay"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1082
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1285
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1434
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1273
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1422
 msgid "Forward mesh peer traffic"
 msgstr "Välitä mesh peer liikennettä"
 
@@ -4501,7 +4499,7 @@ msgstr "GRETAP-tunneli IPv4:n yli"
 msgid "GRETAP tunnel over IPv6"
 msgstr "GRETAP-tunneli IPv6:n yli"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1378
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1366
 msgid "GTK rekey period"
 msgstr ""
 
@@ -4555,7 +4553,7 @@ msgstr "Yleiset laiteasetukset"
 msgid "Generate Config"
 msgstr "Luo määritys"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2149
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
 msgid "Generate PMK locally"
 msgstr "Luo PMK paikallisesti"
 
@@ -4799,7 +4797,7 @@ msgstr ""
 msgid "Hexdata is automatically en/decoded on save and load"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1224
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1212
 msgid "Hide <abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "Piilota <abbr title = \"Extended Service Set Identifier\">ESSID</abbr>"
 
@@ -4829,7 +4827,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:577
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:688
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2950
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2938
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:134
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:246
 msgid "Host"
@@ -5278,8 +5276,8 @@ msgstr "IPv6 IPv4:n yli (6rd)"
 msgid "IPv6-over-IPv4 (6to4)"
 msgstr "IPv6 IPv4:n yli (6to4)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2332
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2441
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2320
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2429
 msgid "Identity"
 msgstr "Identiteetti"
 
@@ -5575,19 +5573,19 @@ msgstr "Initscript"
 msgid "Initscripts"
 msgstr "Initscriptit"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2304
 msgid "Inner certificate constraint (Domain)"
 msgstr "Sisäinen varmennerajoitus (verkkotunnus)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2313
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2301
 msgid "Inner certificate constraint (SAN)"
 msgstr "Sisäinen varmennerajoitus (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2298
 msgid "Inner certificate constraint (Subject)"
 msgstr "Sisäinen varmennerajoitus (Kohde)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2319
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2307
 msgid "Inner certificate constraint (Wildcard)"
 msgstr "Sisäinen varmennerajoitus (jokerimerkki)"
 
@@ -5618,7 +5616,7 @@ msgstr ""
 msgid "Instance Details"
 msgstr "Instanssin yksityiskohdat"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2818
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2806
 msgid ""
 "Instead of joining any network with a matching SSID, only connect to the "
 "BSSID <code>%h</code>."
@@ -5694,7 +5692,7 @@ msgstr "Sovitin käynnistyy..."
 msgid "Interface is stopping..."
 msgstr "Sovitin pysähtyy..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1242
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1230
 msgid "Interface name"
 msgstr "Sovittimen nimi"
 
@@ -5859,8 +5857,8 @@ msgctxt "VLAN port state"
 msgid "Is Primary VLAN"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1344
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1226
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1332
 msgid "Isolate Clients"
 msgstr "Eristä asiakkaat"
 
@@ -5885,15 +5883,15 @@ msgstr ""
 msgid "JavaScript required!"
 msgstr "JavaScript vaaditaan!"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2592
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2580
 msgid "Join Network"
 msgstr "Liity verkkoon"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2526
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2514
 msgid "Join Network: Wireless Scan"
 msgstr "Liity verkkoon: Langattoman verkon etsintä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2826
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2814
 msgid "Joining Network: %q"
 msgstr "Liittyminen verkkoon: %q"
 
@@ -5934,16 +5932,16 @@ msgstr "Ytimen loki"
 msgid "Kernel Version"
 msgstr "Ytimen versio"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2058
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2046
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:244
 msgid "Key"
 msgstr "Avain"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2086
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2087
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2088
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2074
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2075
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2076
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2077
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2089
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2101
 msgid "Key #%d"
 msgstr "Avain #%d"
 
@@ -6203,7 +6201,7 @@ msgid ""
 "also specified here."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2159
 msgid ""
 "List of R0KHs in the same Mobility Domain. <br />Format: MAC-address,NAS-"
 "Identifier,128-bit key as hex string. <br />This list is used to map R0KH-ID "
@@ -6212,7 +6210,7 @@ msgid ""
 "Association."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2175
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2163
 msgid ""
 "List of R1KHs in the same Mobility Domain. <br />Format: MAC-address,R1KH-ID "
 "as 6 octets with colons,128-bit key as hex string. <br />This list is used "
@@ -6300,7 +6298,7 @@ msgid "Load configuration…"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1299
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2755
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2743
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:167
 msgid "Loading data…"
 msgstr "Ladataan dataa…"
@@ -6435,7 +6433,7 @@ msgstr "Lokalisoi kyselyt"
 msgid "Location Area Code"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2818
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2806
 msgid "Lock to BSSID"
 msgstr "Lukitse BSSID:hen"
 
@@ -6539,7 +6537,7 @@ msgstr "MAC"
 msgid "MAC Address"
 msgstr "MAC-osoite"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1168
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1156
 msgid "MAC Address Filter"
 msgstr "MAC-osoitesuodatin"
 
@@ -6550,8 +6548,8 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1111
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:41
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1250
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2949
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2937
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:47
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:89
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:245
@@ -6576,7 +6574,7 @@ msgstr ""
 msgid "MAC-Filter"
 msgstr "MAC-suodatin"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1175
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1163
 msgid "MAC-List"
 msgstr "MAC-luettelo"
 
@@ -6590,7 +6588,7 @@ msgstr "MAP / LW4over6"
 msgid "MAP rule is invalid"
 msgstr "MAP-sääntö on virheellinen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1483
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1471
 msgid "MBCA Configuration"
 msgstr ""
 
@@ -6735,7 +6733,7 @@ msgstr "<abbr title = \"maximal\"> Max. </abbr> samanaikaiset kyselyt"
 msgid "Maximum age"
 msgstr "Enimmäisikä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1277
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1265
 msgid "Maximum allowed Listen Interval"
 msgstr "Suurin sallittu kuunteluväli"
 
@@ -6766,7 +6764,7 @@ msgstr ""
 msgid "Maximum number of leased addresses."
 msgstr "Lainattujen osoitteiden enimmäismäärä."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1440
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1428
 msgid "Maximum number of mesh peers"
 msgstr ""
 
@@ -6827,7 +6825,7 @@ msgstr "Muisti"
 msgid "Memory usage (%)"
 msgstr "Muistin käyttö (%)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1471
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid "Mesh Gate"
 msgstr ""
 
@@ -6844,7 +6842,7 @@ msgstr "Mesh ID"
 msgid "Mesh Point"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1461
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1449
 msgid "Mesh Root Mode"
 msgstr ""
 
@@ -6856,7 +6854,7 @@ msgstr ""
 msgid "Mesh Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
 msgid "Mesh TTL"
 msgstr ""
 
@@ -6864,17 +6862,17 @@ msgstr ""
 msgid "Mesh and routing related options"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1499
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1487
 msgid "Mesh beaconless mode (Beta)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1492
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1480
 msgid ""
 "Mesh beaconless mode (Beta) and Mesh dynamic peering (Beta) cannot be "
 "enabled at the same time."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1513
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1501
 msgid "Mesh dynamic peering (Beta)"
 msgstr ""
 
@@ -6939,8 +6937,8 @@ msgid ""
 "Advertisement, ICMPv6 Type 134\">RA</abbr>. Default is 200 seconds."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1627
-msgid "Minimum wake duration (us)"
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1615
+msgid "Minimum wake duration (µs)"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch.js:204
@@ -6963,17 +6961,17 @@ msgstr "Mobiilidata"
 msgid "Mobile Network Code"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2119
 msgid "Mobility Domain"
 msgstr "Liikkuvuusalue"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:528
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:525
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:182
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:556
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:216
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:241
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1054
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2510
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2498
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:523
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:157
 msgid "Mode"
@@ -7025,8 +7023,8 @@ msgid "ModemManager"
 msgstr "ModemManager"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3920
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1162
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1307
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1150
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1295
 msgid "Monitor"
 msgstr "Valvonta"
 
@@ -7108,7 +7106,7 @@ msgstr "Siirrä alas"
 msgid "Move up"
 msgstr "Siirrä ylös"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1235
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1223
 msgid "Multi To Unicast"
 msgstr ""
 
@@ -7135,12 +7133,12 @@ msgstr ""
 msgid "Multicast to unicast"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1397
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1385
 msgid "Must be a valid integer"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1406
-msgid "Must be between 15 and 10000 ms."
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1394
+msgid "Must be between 21 and 10000 ms."
 msgstr ""
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
@@ -7148,7 +7146,7 @@ msgstr ""
 msgid "My Peer"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2126
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2114
 msgid "NAS ID"
 msgstr "NAS ID"
 
@@ -7204,13 +7202,13 @@ msgstr "NTP-palvelinehdokkaat"
 msgid "Name"
 msgstr "Nimi"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2795
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2783
 msgid ""
 "Name for OpenWrt network configuration. (No relation to wireless network "
 "name/SSID)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2794
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2782
 msgid "Name of the new network"
 msgstr "Uuden verkon nimi"
 
@@ -7241,7 +7239,7 @@ msgstr "Siirtyminen"
 msgid "Nebula Network"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2188
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2176
 msgid "Neighbour Report"
 msgstr ""
 
@@ -7254,8 +7252,8 @@ msgid "Netfilter table name"
 msgstr ""
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:45
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1107
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2948
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1095
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2936
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:427
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:54
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:244
@@ -7274,7 +7272,7 @@ msgstr ""
 msgid "Network Registration"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2788
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2776
 msgid "Network SSID"
 msgstr "Verkon SSID"
 
@@ -7382,7 +7380,7 @@ msgstr "Tälle sovittimille ei ole määritetty DHCP-palvelinta"
 msgid "No Data"
 msgstr "Ei tietoja"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1959
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1947
 msgid "No Encryption"
 msgstr "Ei salausta"
 
@@ -7556,7 +7554,7 @@ msgstr ""
 msgid "Noise:"
 msgstr "Kohina:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1696
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1684
 msgid "Nominal STAs per beacon"
 msgstr ""
 
@@ -7625,7 +7623,7 @@ msgstr "Ei tuettu"
 msgid "Note: IPv4 only."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2342
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2330
 msgid ""
 "Note: Some wireless drivers do not fully support 802.11w. E.g. mwlwifi may "
 "have problems"
@@ -7682,7 +7680,7 @@ msgstr ""
 msgid "Number of seconds between sent learning packets"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1679
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1667
 msgid "Number of slots"
 msgstr ""
 
@@ -7724,7 +7722,7 @@ msgstr ""
 msgid "Off-State Delay"
 msgstr "Alasmenon viive"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2023
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2011
 msgid ""
 "Off: <code>vlanXXX</code>, e.g., <code>vlan1</code>. On: "
 "<code>vlan_tagged_interface.XXX</code>, e.g. <code>eth0.1</code>."
@@ -7890,9 +7888,9 @@ msgstr "Vaihtoehto muuttui"
 msgid "Option removed"
 msgstr "Vaihtoehto poistettu"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2013
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2344
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2451
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2332
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2439
 msgid "Optional"
 msgstr "Valinnainen"
 
@@ -8072,8 +8070,8 @@ msgstr "Lähtevä sarjoitus"
 msgid "Output Interface"
 msgstr "Lähtösovitin"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:893
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1000
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:890
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:997
 msgid "Output zone"
 msgstr "Lähtöalue"
 
@@ -8127,13 +8125,13 @@ msgstr "Ohita TOS"
 msgid "Override TTL"
 msgstr "Ohita TTL"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1250
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
 msgid ""
 "Override default MAC address - the range of usable addresses might be "
 "limited by the driver"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1242
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1230
 msgid "Override default interface name"
 msgstr "Ohita sovittimen oletusnimi"
 
@@ -8239,7 +8237,7 @@ msgstr "PIN"
 msgid "PIN code rejected"
 msgstr "PIN-koodi hylätty"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2166
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2154
 msgid "PMK R1 Push"
 msgstr "PMK R1 Push"
 
@@ -8341,8 +8339,8 @@ msgid "Pass-through (Mirror physical device to single MAC VLAN)"
 msgstr ""
 
 #: modules/luci-base/ucode/template/sysauth.ut:29
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2336
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2444
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2324
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2432
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:51
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:146
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
@@ -8356,13 +8354,13 @@ msgstr "Salasana"
 msgid "Password authentication"
 msgstr "Salasanalla kirjautuminen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2270
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2407
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2258
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2395
 msgid "Password of Private Key"
 msgstr "Yksityisen avaimen salasana"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2328
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2437
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2425
 msgid "Password of inner Private Key"
 msgstr "Sisäisen yksityisen avaimen salasana"
 
@@ -8406,33 +8404,33 @@ msgstr ""
 msgid "Paste or drag supplied WireGuard configuration file…"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2250
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2398
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2238
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2386
 msgid "Path to CA-Certificate"
 msgstr "Polku CA-varmenteeseen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2264
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2401
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2252
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2389
 msgid "Path to Client-Certificate"
 msgstr "Polku asiakasvarmenteeseen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2267
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2404
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2255
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2392
 msgid "Path to Private Key"
 msgstr "Polku yksityiseen avaimeen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2307
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2428
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2295
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2416
 msgid "Path to inner CA-Certificate"
 msgstr "Polku sisäiseen varmenteiden myöntäjän varmenteeseen (CA)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2322
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2431
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2419
 msgid "Path to inner Client-Certificate"
 msgstr "Polku sisäiseen asiakasvarmenteeseen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2325
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2434
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2313
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2422
 msgid "Path to inner Private Key"
 msgstr "Polku sisäiseen yksityiseen avaimeen"
 
@@ -8530,20 +8528,20 @@ msgstr "Suorita uudelleenkäynnistys"
 msgid "Perform reset"
 msgstr "Suorita nollaus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1724
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1745
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1712
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1733
 msgid "Periodic RAW cannot be used with beacon spreading"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1733
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1721
 msgid "Periodic RAW period"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1712
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1700
 msgid "Periodic RAW start offset"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1748
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1736
 msgid "Periodic period must be greater than start offset"
 msgstr ""
 
@@ -8648,7 +8646,7 @@ msgstr ""
 msgid "Power State"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1604
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1592
 msgid "Power save can not be enabled in multi-interface mode"
 msgstr ""
 
@@ -8697,8 +8695,8 @@ msgstr ""
 "Oletetaan, että vertaiskone on kuollut tietyn LCP-kaikuhäiriöiden määrän "
 "jälkeen, ohita viat käyttämällä arvoa 0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1344
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1226
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1332
 msgid "Prevents client-to-client communication"
 msgstr "Estää asiakaiden välisen viestinnän"
 
@@ -8715,21 +8713,21 @@ msgid ""
 "(default) routes"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:609
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:606
 msgid "Prim Index"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:596
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:593
 msgid "Prim Width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:608
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:605
 msgid ""
 "Primary 1MHz Channel Index; available options will vary depending on the "
 "main channel"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:595
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:592
 msgid ""
 "Primary Channel Width; available options will vary depending on the main "
 "channel"
@@ -8827,11 +8825,11 @@ msgstr ""
 msgid "Proxy Server"
 msgstr "Välityspalvelin"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2222
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2210
 msgid "ProxyARP"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1161
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1149
 msgid "Pseudo Ad-Hoc (ahdemo)"
 msgstr "Pseudo-ad-hoc (ahdemo)"
 
@@ -8909,55 +8907,55 @@ msgstr ""
 msgid "Query upstream resolvers in the order they appear in the resolv file."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2154
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2142
 msgid "R0 Key Lifetime"
 msgstr "R0-avaimen ikä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2160
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2148
 msgid "R1 Key Holder"
 msgstr "R1-avainhaltija"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1998
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1986
 msgid "RADIUS Accounting Port"
 msgstr "RADIUS-tilastoinnin portti"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2004
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1992
 msgid "RADIUS Accounting Secret"
 msgstr "RADIUS-tilastoinnin salaisuus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1993
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1981
 msgid "RADIUS Accounting Server"
 msgstr "RADIUS-tilastoinnin palvelin"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1981
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1969
 msgid "RADIUS Authentication Port"
 msgstr "RADIUS-tunnistuksen portti"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1987
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1975
 msgid "RADIUS Authentication Secret"
 msgstr "RADIUS-tunnistuksen salaisuus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1976
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1964
 msgid "RADIUS Authentication Server"
 msgstr "RADIUS-tunnistuksen palvelin"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2010
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1998
 msgid "RADIUS Dynamic VLAN Assignment"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2019
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2007
 msgid "RADIUS Per STA VLAN"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2036
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2024
 msgid "RADIUS VLAN Bridge Naming Scheme"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2023
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2011
 msgid "RADIUS VLAN Naming"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2026
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2014
 msgid "RADIUS VLAN Tagged Interface"
 msgstr ""
 
@@ -8965,7 +8963,7 @@ msgstr ""
 msgid "RAW Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1643
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1631
 msgid "RAW priority"
 msgstr ""
 
@@ -8973,17 +8971,13 @@ msgstr ""
 msgid "RFC3947 NAT-T mode"
 msgstr "RFC3947 NAT-T -tila"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1580
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1568
 msgid "RSSI margin"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1435
 msgid "RSSI threshold for joining"
-msgstr ""
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1087
-msgid "RSSI threshold for joining mesh"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:741
@@ -9001,7 +8995,7 @@ msgstr "RX"
 msgid "RX Rate"
 msgstr "RX-nopeus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2952
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2940
 msgid "RX Rate / TX Rate"
 msgstr "RX-nopeus / TX-nopeus"
 
@@ -9009,7 +9003,7 @@ msgstr "RX-nopeus / TX-nopeus"
 msgid "RX bitrate"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2183
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
 msgid ""
 "Radio Resource Measurement - Sends beacons to assist roaming. Not all "
 "clients support this."
@@ -9046,7 +9040,7 @@ msgstr "Haluatko varmasti vaihtaa protokollaa?"
 msgid "Realtime Graphs"
 msgstr "Reaaliaikaiset kaaviot"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2125
 msgid "Reassociation Deadline"
 msgstr "Uudelleenyhdistämisen määräaika"
 
@@ -9304,7 +9298,7 @@ msgstr ""
 msgid "Removes records of the specified type(s) from answers."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2792
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "Replace wireless configuration"
 msgstr "Korvaa langattoman verkon määritys"
 
@@ -9321,7 +9315,7 @@ msgstr ""
 msgid "Repository Public Keys"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1633
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1621
 msgid "Request"
 msgstr ""
 
@@ -9355,9 +9349,9 @@ msgstr "Vaadi tarkistussumma tulevalta liikenteeltä."
 msgid "Require incoming packets serialization (optional)."
 msgstr "Vaadi tulevien pakettien sarjoitus."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2014
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2345
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2002
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2333
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2440
 msgid "Required"
 msgstr "Vaaditaan"
 
@@ -9382,67 +9376,67 @@ msgstr ""
 msgid "Required. XFRM interface ID to be used for SA."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2010
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1998
 msgid ""
 "Required: Rejects auth if RADIUS server does not provide appropriate VLAN "
 "attributes."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1888
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1889
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1890
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1877
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1878
 msgid "Requires hostapd"
 msgstr "Vaatii hostapd"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1893
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1894
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1895
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1896
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1881
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1882
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1883
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1884
 msgid "Requires hostapd with EAP support"
 msgstr "Vaatii hostapd-sovelluksen EAP-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1897
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1885
 msgid "Requires hostapd with OWE support"
 msgstr "Vaatii hostapd-sovelluksen OWE-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1891
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1892
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1879
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1880
 msgid "Requires hostapd with SAE support"
 msgstr "Vaatii hostapd-sovelluksen SAE-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1886
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1887
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1874
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1875
 msgid "Requires hostapd with WEP support"
 msgstr "Vaatii hostapd:n WEP-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1902
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1890
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1891
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1892
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1904
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1916
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1917
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1918
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1905
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1906
 msgid "Requires wpa-supplicant"
 msgstr "Vaatii wpa-supplicant"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1907
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1908
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1909
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1910
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1895
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1896
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1897
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1898
 msgid "Requires wpa-supplicant with EAP support"
 msgstr "Vaatii wpa-supplicantin EAP-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1911
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1899
 msgid "Requires wpa-supplicant with OWE support"
 msgstr "Vaatii wpa-supplicantin OWE-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1905
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1906
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1921
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1893
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1894
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1909
 msgid "Requires wpa-supplicant with SAE support"
 msgstr "Vaatii wpa-supplicantin SAE-tuella"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1900
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1901
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1888
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1889
 msgid "Requires wpa-supplicant with WEP support"
 msgstr "Vaatii wpa-supplicantin WEP-tuella"
 
@@ -9610,15 +9604,15 @@ msgid ""
 "<em>TFTP server root</em>."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1463
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1451
 msgid "Root mode with PREP = 0"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1464
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1452
 msgid "Root mode with PREP = 1"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1465
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1453
 msgid "Root mode with RANN"
 msgstr ""
 
@@ -9790,7 +9784,7 @@ msgstr "SSH-avaimet"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:215
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:242
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2508
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2496
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:520
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:156
 msgid "SSID"
@@ -10079,7 +10073,7 @@ msgid ""
 "802.11r, 802.11k and 802.11v"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1632
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1620
 msgid "Setup command"
 msgstr ""
 
@@ -10094,7 +10088,7 @@ msgstr "Lyhyt GI"
 msgid "Short Guard Interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1255
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1243
 msgid "Short Preamble"
 msgstr "Lyhyt johdanto-osa"
 
@@ -10122,7 +10116,7 @@ msgstr "Sulje tämä sovitin"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:115
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:121
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:247
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2507
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2495
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:43
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:519
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:155
@@ -10132,7 +10126,7 @@ msgstr "Sulje tämä sovitin"
 msgid "Signal"
 msgstr "Signaali"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2951
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2939
 msgid "Signal / Noise"
 msgstr "Signaali / Kohina"
 
@@ -10282,7 +10276,7 @@ msgid ""
 "corresponding range"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1580
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1568
 msgid ""
 "Specifies the RSSI margin used to determine when to replace weak peer links "
 "(Range: -3 to 30)"
@@ -10379,13 +10373,13 @@ msgstr "Määrittää luotavan reitin tyypin"
 msgid "Specifies the rule target routing action"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1588
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1576
 msgid ""
 "Specifies the time in sec during which a removed peer is not allowed "
 "conection (Range: 10 to 600)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
 msgid "Specifies the value of Mesh TTL subfield (Range: 1 to 255)"
 msgstr ""
 
@@ -10470,7 +10464,7 @@ msgid ""
 "Specify the number of peer notifications to be issued after a failover event."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2811
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2799
 msgid "Specify the secret encryption key here."
 msgstr "Määritä salainen salausavain tähän."
 
@@ -10503,7 +10497,7 @@ msgstr "Aloita"
 msgid "Start WPS"
 msgstr "Aloita WPS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1727
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1715
 msgid "Start offset must be less than period"
 msgstr ""
 
@@ -10511,11 +10505,11 @@ msgstr ""
 msgid "Start priority"
 msgstr "Aloitusprioriteetti"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2611
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2599
 msgid "Start refresh"
 msgstr "Käynnistä virkistäminen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1667
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1655
 msgid "Start time (µs)"
 msgstr ""
 
@@ -10523,7 +10517,7 @@ msgstr ""
 msgid "Starting configuration apply…"
 msgstr "Aloitetaan määrityksen käyttöönotto…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2524
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2512
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:545
 msgid "Starting wireless scan..."
 msgstr "Aloitetaan langattoman verkon hakeminen..."
@@ -10570,8 +10564,8 @@ msgstr ""
 "Staattisia lainoja käytetään kiinteiden IP-osoitteiden ja symbolisten nimien "
 "määrittämiseen DHCP-asiakkaille."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1272
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1364
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1260
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1352
 msgid "Station inactivity limit"
 msgstr "Aseman käyttämättömyysraja"
 
@@ -10595,8 +10589,8 @@ msgstr "Pysäytä"
 msgid "Stop WPS"
 msgstr "Lopeta WPS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2616
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2510
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2604
 msgid "Stop refresh"
 msgstr "Lopeta päivitys"
 
@@ -10617,11 +10611,11 @@ msgid "Strong"
 msgstr "Vahva"
 
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:61
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2836
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2824
 msgid "Submit"
 msgstr "Lähetä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1634
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1622
 msgid "Suggest"
 msgstr ""
 
@@ -11013,7 +11007,7 @@ msgstr ""
 msgid "The algorithm that is used to discover mesh routes"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2796
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2784
 msgid ""
 "The allowed characters are: <code>A-Z</code>, <code>a-z</code>, <code>0-9</"
 "code> and <code>_</code>"
@@ -11021,7 +11015,7 @@ msgstr ""
 "Sallitut merkit ovat: <code>A-Z</code>, <code>a-z</code>, <code>0-9</code> "
 "ja <code>_</code>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1440
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1428
 msgid "The allowed maximum number of peer links that may be established."
 msgstr ""
 
@@ -11043,7 +11037,7 @@ msgstr ""
 msgid "The configuration file could not be loaded due to the following error:"
 msgstr "Määritystiedostoa ei voitu ladata seuraavan virheen vuoksi:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2788
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2776
 msgid ""
 "The correct SSID must be manually specified when joining a hidden wireless "
 "network"
@@ -11233,7 +11227,7 @@ msgstr ""
 msgid "The netfilter components below are only regarded when running fw4."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2802
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2790
 msgid "The network name is already used"
 msgstr "Verkon nimi on jo käytössä"
 
@@ -11292,7 +11286,7 @@ msgstr ""
 msgid "The routing protocol identifier of this route"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1946
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
 msgid "The selected %s mode is incompatible with %s encryption"
 msgstr "Valittu %s tila ei ole yhteensopiva salauksen %s kanssa"
 
@@ -11416,12 +11410,12 @@ msgstr ""
 msgid "This IPv4 address of the relay"
 msgstr "Välittäjän IP-osoite"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2290
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2423
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2278
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2411
 msgid "This authentication type is not applicable to the selected EAP method."
 msgstr "Tätä todennustyyppiä ei voida soveltaa valittuun EAP-menetelmään."
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:793
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:790
 msgid "This device is locked to this country."
 msgstr ""
 
@@ -11542,8 +11536,8 @@ msgstr ""
 msgid "This option adds additional record types to the cache."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2245
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2302
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2233
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2290
 msgid ""
 "This option cannot be used because the ca-bundle package is not installed."
 msgstr ""
@@ -11595,7 +11589,7 @@ msgstr ""
 msgid "Time Synchronization"
 msgstr "Ajan synkronointi"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2198
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2186
 msgid "Time advertisement"
 msgstr ""
 
@@ -11607,11 +11601,11 @@ msgstr "Aika millisekunneissa"
 msgid "Time in seconds to spend in listening and learning states"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
 msgid "Time interval for rekeying GTK"
 msgstr "Aikaväli GTK:n uusimiseen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2207
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2195
 msgid "Time zone"
 msgstr "Aikavyöhyke"
 
@@ -11949,10 +11943,6 @@ msgid ""
 "always 1)."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1088
-msgid "Units: dBm. Where -255 is weakest, and -10 is strong."
-msgstr ""
-
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:874
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:883
 msgid "Units: milliseconds. 0 means unspecified."
@@ -12141,7 +12131,7 @@ msgstr "Käytä DHCPv6:tta"
 msgid "Use DNS servers advertised by peer"
 msgstr "Vertaiskoneen mainostamien DNS-palvelimien käyttäminen"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:836
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:833
 msgid "Use ISO/IEC 3166 alpha2 country codes."
 msgstr "Käytä ISO/IEC 3166 alpha2 -maakoodeja."
 
@@ -12225,11 +12215,11 @@ msgstr "Käytä samaa lähdettä ja kohdetta jokaiselle yhteydelle"
 msgid "Use standard duty cycle"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2238
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2226
 msgid "Use system certificates"
 msgstr "Käytä järjestelmävarmenteita"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2295
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2283
 msgid "Use system certificates for inner-tunnel"
 msgstr "Käytä järjestelmävarmenteita sisätunneliin"
 
@@ -12257,11 +12247,11 @@ msgstr "Käytä {etc_ethers}"
 msgid "Used"
 msgstr "Käytetty"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2083
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2071
 msgid "Used Key Slot"
 msgstr "Käytetty avainpaikka"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2126
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2114
 msgid ""
 "Used for two different purposes: RADIUS NAS ID and 802.11r R0KH-ID. Not "
 "needed with normal WPA(2)-PSK."
@@ -12407,8 +12397,8 @@ msgstr ""
 "Tarkista DNS-vastaukset ja tallenna DNSSEC-tiedot välimuistiin. Vaatii tuen "
 "DNSSEC-prokollalle."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2238
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2295
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2226
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2283
 msgid ""
 "Validate server certificate using built-in system CA bundle,<br />requires "
 "the \"ca-bundle\" package"
@@ -12465,24 +12455,24 @@ msgid "Virtual dynamic interface"
 msgstr "Virtuaalinen dynaaminen sovitin"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3922
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1190
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1191
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1305
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1306
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1178
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1179
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
 msgid "WDS"
 msgstr "WDS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1864
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1955
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1852
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1943
 msgid "WEP Open System"
 msgstr "WEP Avoin järjestelmä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1865
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1853
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
 msgid "WEP Shared Key"
 msgstr "WEP Jaettu avain"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2811
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2799
 msgid "WEP passphrase"
 msgstr "WEP-tunnuslause"
 
@@ -12490,27 +12480,27 @@ msgstr "WEP-tunnuslause"
 msgid "WLAN roaming"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1228
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1216
 msgid "WMM Mode"
 msgstr "WMM-tila"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2211
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2199
 msgid "WNM Sleep Mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2215
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2203
 msgid "WNM Sleep Mode Fixes"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1638
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1626
 msgid "WNM-Sleep Mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2811
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2799
 msgid "WPA passphrase"
 msgstr "WPA-salasana"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1855
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1843
 msgid ""
 "WPA-Encryption requires wpa_supplicant (for client mode) or hostapd (for AP "
 "and ad-hoc mode) to be installed."
@@ -12526,8 +12516,8 @@ msgstr "WPS-tila"
 msgid "Waiting for device..."
 msgstr "Odotetaan laitetta..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1615
-msgid "Wake interval (us)"
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1603
+msgid "Wake interval (µs)"
 msgstr ""
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:347
@@ -12596,7 +12586,7 @@ msgid ""
 "but no new hosts are learned."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1974
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1962
 msgid ""
 "When enabling WPA3-EAP, you must specify the RADIUS server details, "
 "including its port and secret."
@@ -12614,7 +12604,7 @@ msgid ""
 "capable of optimizing the traffic flow to gain maximum performance."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2149
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
 msgid ""
 "When using a PSK, the PMK can be automatically generated. When enabled, the "
 "R0/R1 key options below are not applied. Disable this to use the R0 and R1 "
@@ -12624,7 +12614,7 @@ msgstr ""
 "avainasetuksia ei oteta käyttöön. Poista tämä käytöstä, jos haluat käyttää "
 "R0- ja R1-asetuksia."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1228
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1216
 msgid ""
 "Where Wi-Fi Multimedia (WMM) Mode QoS is disabled, clients may be limited to "
 "802.11a/802.11g rates."
@@ -12633,7 +12623,7 @@ msgstr ""
 "(QoS) on pois käytöstä, asiakaslaitteiden nopeudet voivat rajoittua "
 "802.11a/802.11g mukaisiin nopeuksiin."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1224
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1212
 msgid ""
 "Where the ESSID is hidden, clients may fail to roam and airtime efficiency "
 "may be significantly reduced."
@@ -12646,8 +12636,8 @@ msgstr ""
 msgid "Which is used to access this %s"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:559
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:577
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:556
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:574
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:194
 msgid "Width"
 msgstr "Leveys"
@@ -12824,7 +12814,7 @@ msgstr "mikä tahansa"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:89
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:104
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:142
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1798
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1786
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:83
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:48
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:53
@@ -12858,8 +12848,8 @@ msgstr ""
 msgid "bridged"
 msgstr "sillattu"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:981
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1245
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:978
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1242
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:35
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:99
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:31
@@ -12921,7 +12911,7 @@ msgstr "päivä"
 msgid "default: Use the configuration options above (APN, IP Type, ...)."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1171
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1159
 msgid "disable"
 msgstr "Poista käytöstä"
 
@@ -12945,12 +12935,12 @@ msgstr "pois käytöstä"
 msgid "distribute traffic according to port load"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:753
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:822
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:750
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:819
 msgid "driver default"
 msgstr "ohjaimen oletusasetus"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1239
 msgid "driver default (%s)"
 msgstr ""
 
@@ -12995,8 +12985,8 @@ msgstr ""
 msgid "forced"
 msgstr "pakotettu"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:919
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1031
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:916
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1028
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:61
 msgid "forward"
 msgstr "välitä"
@@ -13015,7 +13005,7 @@ msgstr "yksisuuntainen"
 msgid "hexadecimal encoded value"
 msgstr "heksadesimaalinen koodattu arvo"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2584
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2572
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:411
 msgid "hidden"
 msgstr "piilotettu"
@@ -13045,8 +13035,8 @@ msgstr ""
 msgid "infinite (lease does not expire)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:903
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1027
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:900
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1024
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "input"
 msgstr "tulo"
@@ -13081,7 +13071,7 @@ msgstr ""
 msgid "managed config (M)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1965
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1953
 msgid "medium security"
 msgstr "keskitason turvallisuus"
 
@@ -13094,7 +13084,7 @@ msgctxt "nft unit"
 msgid "minute"
 msgstr "minuutti"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2154
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2142
 msgid "minutes"
 msgstr "minuuttia"
 
@@ -13112,7 +13102,7 @@ msgstr "ei"
 msgid "no link"
 msgstr "ei linkkiä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1239
 msgid "no override"
 msgstr ""
 
@@ -13153,7 +13143,7 @@ msgstr "pois"
 msgid "on available prefix"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1966
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1954
 msgid "open network"
 msgstr "avoin verkko"
 
@@ -13161,7 +13151,7 @@ msgstr "avoin verkko"
 msgid "other config (O)"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:903
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:900
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "output"
 msgstr "lähtö"
@@ -13193,7 +13183,7 @@ msgstr "positiivinen kokonaisluku"
 msgid "random"
 msgstr "satunnainen"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1252
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1240
 msgid "randomly generated"
 msgstr ""
 
@@ -13213,7 +13203,7 @@ msgstr "välitystila"
 msgid "routed"
 msgstr "reititetty"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
 msgid "sec"
 msgstr "sek."
 
@@ -13234,7 +13224,7 @@ msgstr "sstpc-lokitaso"
 msgid "stderr"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1964
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1952
 msgid "strong security"
 msgstr "vahva turvallisuus"
 
@@ -13256,7 +13246,7 @@ msgid ""
 "to. Used only when the VXLAN device is in external or collect metadata mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2125
 msgid "time units (TUs / 1.024 ms) [1000-65535]"
 msgstr "aikayksiköt (tus / 1.024 ms) [1000-65535]"
 
@@ -13279,7 +13269,7 @@ msgstr ""
 msgid "unique value"
 msgstr "ainutlaatuinen arvo"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:768
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:765
 msgid "unknown"
 msgstr "tuntematon"
 
@@ -13295,13 +13285,13 @@ msgid "unlimited"
 msgstr "rajoittamaton"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4214
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:910
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:972
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1209
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1236
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1272
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1309
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1419
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:907
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:969
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1206
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1233
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1269
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1306
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1416
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:38
 msgid "unspecified"
@@ -13521,7 +13511,7 @@ msgstr "arvo, jossa on vähintään %d merkkiä"
 msgid "value with at most %d characters"
 msgstr "arvo, jossa on enintään %d merkkiä"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1966
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1954
 msgid "weak security"
 msgstr "heikko turvallisuus"
 

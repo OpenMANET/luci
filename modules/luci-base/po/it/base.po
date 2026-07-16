@@ -111,16 +111,16 @@ msgstr "(finestra di %d minuti, intervallo di %d secondi)"
 msgid "(Max 1h == 3600)"
 msgstr "(Max 1h == 3600)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:952
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:958
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1095
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1119
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:949
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:955
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1092
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1116
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:88
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:91
 msgid "(empty)"
 msgstr "(vuoto)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1191
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1188
 #: modules/luci-compat/luasrc/view/cbi/network_netinfo.htm:23
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:58
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:275
@@ -136,7 +136,7 @@ msgstr "+ altri %d"
 msgid "-- Additional Field --"
 msgstr "-- Campo aggiuntivo --"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1359
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1347
 msgid "-- Not set --"
 msgstr ""
 
@@ -179,12 +179,11 @@ msgctxt "sstp log level value"
 msgid "0"
 msgstr "0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1435
 msgid "0 = not using RSSI threshold"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1087
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid "0 = not using RSSI threshold, 1 = do not change driver default"
 msgstr ""
 "0 = non usare la soglia RSSI, 1 = non modificare l'impostazione predefinita "
@@ -268,7 +267,7 @@ msgctxt "sstp log level value"
 msgid "4"
 msgstr "4"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2119
 msgid "4-character hexadecimal ID"
 msgstr "ID esadecimale di 4 caratteri"
 
@@ -295,7 +294,7 @@ msgstr "Carico in 5 minuti:"
 msgid "5m (5 minutes)"
 msgstr "5m (5 minuti)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2160
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2148
 msgid "6-octet identifier as a hex string - no colons"
 msgstr "stringa esadecimale di 6 byte (12 caratteri) - senza separatori"
 
@@ -305,47 +304,47 @@ msgstr "stringa esadecimale di 6 byte (12 caratteri) - senza separatori"
 msgid "7d (7 days)"
 msgstr "7d (7 giorni)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2183
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
 msgid "802.11k RRM"
 msgstr "802.11k RRM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2192
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2180
 msgid "802.11k: Enable beacon report via radio measurements."
 msgstr "802.11k: attiva la segnalazione dei beacon tramite le misure radio."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2188
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2176
 msgid "802.11k: Enable neighbor report via radio measurements."
 msgstr "802.11k: attiva la segnalazione dei vicini tramite le misure radio."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2120
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2108
 msgid "802.11r Fast Transition"
 msgstr "Trasmissione rapida 802.11r"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1272
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1364
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1260
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1352
 msgid "802.11v: BSS Max Idle. Units: seconds."
 msgstr "802.11v: max inattività BSS. Unità: secondi."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2218
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2206
 msgid "802.11v: Basic Service Set (BSS) transition management."
 msgstr "802.11v: gestione della transizione del Basic Service Set (BSS)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2207
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2195
 msgid "802.11v: Local Time Zone Advertisement in management frames."
 msgstr "802.11v: annuncio del fuso orario locale nei frame di gestione."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2222
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2210
 msgid ""
 "802.11v: Proxy ARP enables non-AP STA to remain in power-save for longer."
 msgstr ""
 "802.11v: l'ARP proxy consente agli STA non-AP di restare in risparmio "
 "energetico più a lungo."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2198
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2186
 msgid "802.11v: Time Advertisement in management frames."
 msgstr "802.11v: annuncio dell'orario nei frame di gestione."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2211
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2199
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode (extended sleep mode "
 "for stations)."
@@ -353,7 +352,7 @@ msgstr ""
 "802.11v: modalità sleep di Wireless Network Management (WNM) (modalità sleep "
 "estesa per le stazioni)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2215
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2203
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode Fixes: Prevents "
 "reinstallation attacks."
@@ -361,29 +360,29 @@ msgstr ""
 "802.11v: correzioni alla modalità sleep della gestione della rete wireless "
 "(WNM): previene gli attacchi di reinstallazione."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2361
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2468
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2349
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2456
 msgid "802.11w Association SA Query maximum timeout"
 msgstr "Timeout massimo per Secure Association Query 802.11w"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2368
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2475
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2356
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2463
 msgid "802.11w Association SA Query retry timeout"
 msgstr ""
 "Tempo di attesa per nuovo tentativo di Secure Association Query 802.11w"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2342
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2449
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2330
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2437
 msgid "802.11w Management Frame Protection"
 msgstr "Protezione frame di gestione 802.11w"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2361
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2468
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2349
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2456
 msgid "802.11w maximum timeout"
 msgstr "Timeout massimo 802.11w"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2368
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2475
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2356
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2463
 msgid "802.11w retry timeout"
 msgstr "Tempo di attesa per nuovo tentativo 802.11w"
 
@@ -403,11 +402,11 @@ msgstr ""
 msgid "; invalid MAC:"
 msgstr "; MAC non valido:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1104
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1092
 msgid "<abbr title=\"Basic Service Set Identifier\">BSSID</abbr>"
 msgstr "<abbr title=\"Basic Service Set Identifier\">BSSID</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1094
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1082
 msgid "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 
@@ -689,7 +688,7 @@ msgstr "Tabella di traffico ARP \"%h\""
 msgid "ARP validation policy"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1235
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1223
 msgid ""
 "ARP, IPv4 and IPv6 (even 802.1Q) with multicast destination MACs are unicast "
 "to the STA MAC address. Note: This is not Directed Multicast Service (DMS) "
@@ -733,9 +732,9 @@ msgstr ""
 msgid "ATM device number"
 msgstr "Numero dispositivo ATM"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1102
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1401
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1405
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1099
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1398
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1402
 msgid "Absent Interface"
 msgstr "Interfaccia assente"
 
@@ -769,8 +768,8 @@ msgstr "Concentratore d'Accesso"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3917
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1055
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1190
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1305
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1178
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
 msgid "Access Point"
 msgstr "Punto di accesso (AP)"
 
@@ -1053,7 +1052,7 @@ msgstr "Impostazioni Avanzate"
 msgid "Advanced device options"
 msgstr "Opzioni avanzate del dispositivo"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1471
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid ""
 "Advertise that this mesh station has access to a broader network beyond the "
 "MBSS"
@@ -1150,7 +1149,7 @@ msgstr ""
 "Permetti autenticazione <abbr title=\"Secure Shell\">SSH</abbr> tramite "
 "password"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1270
 msgid "Allow AP mode to disconnect STAs based on low ACK condition"
 msgstr ""
 "Consenti alla modalità AP di disconnettere i client in base a una condizione "
@@ -1164,7 +1163,7 @@ msgstr ""
 "Consenti al Jumper Yggdrasil di configurare automaticamente Yggdrasil con "
 "l'indirizzo di ascolto adatto e una porta casuale."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1173
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1161
 msgid "Allow all except listed"
 msgstr "Consenti tutti tranne quelli elencati"
 
@@ -1176,7 +1175,7 @@ msgstr "Consenti l'accesso completo all'UCI per le applicazioni legacy"
 msgid "Allow legacy 802.11b rates"
 msgstr "Consenti velocità 802.11b legacy"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1172
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1160
 msgid "Allow listed only"
 msgstr "Consenti solo quelli elencati"
 
@@ -1333,7 +1332,7 @@ msgstr "Domini DNS annunciati"
 msgid "Announced IPv6 DNS servers"
 msgstr "Server DNS IPv6 annunciati"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2334
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2322
 msgid "Anonymous Identity"
 msgstr "Identità anonima"
 
@@ -1355,9 +1354,9 @@ msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "Qualsiasi pacchetto"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:918
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1009
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1031
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:915
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1006
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1028
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:60
 msgid "Any zone"
 msgstr "Qualsiasi zona"
@@ -1408,7 +1407,7 @@ msgstr ""
 "Assegna le parti del prefisso usando questo ID di sottoprefisso esadecimale "
 "per questa interfaccia."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2958
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2946
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:396
 msgid "Associated Stations"
 msgstr "Dispositivi collegati"
@@ -1454,8 +1453,8 @@ msgstr "Gruppo auth"
 msgid "Auth Priv"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2274
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2411
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2262
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2399
 msgid "Authentication"
 msgstr "Autenticazione"
 
@@ -1542,7 +1541,7 @@ msgstr "Avahi IPv4LL"
 msgid "Available"
 msgstr "Disponibile"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1430
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1418
 msgid "Available B.A.T.M.A.N. networks are: %s"
 msgstr ""
 
@@ -1578,17 +1577,17 @@ msgstr "B43 + B43C + V43"
 msgid "BR / DMR / AFTR"
 msgstr "BR / DMR / AFTR"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1345
 msgid "BSS Color"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2218
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2206
 msgid "BSS Transition"
 msgstr "Transizione BSS"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:217
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:243
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2511
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2499
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:524
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:158
 msgid "BSSID"
@@ -1616,7 +1615,7 @@ msgstr "Backup / Flash firmware"
 msgid "Backup file list"
 msgstr "Elenco dei file di backup"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:537
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:534
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:186
 msgid "Band"
 msgstr "Banda"
@@ -1669,21 +1668,27 @@ msgstr ""
 "la frammentazione è attivata e inattiva se il pacchetto è adatto, ma si può "
 "disattivare completamente."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1296
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1384
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1284
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1372
 msgid "Beacon Interval"
 msgstr "Intervallo beacon"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2192
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2180
 msgid "Beacon Report"
 msgstr "Resoconto beacon"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1690
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1678
 msgid "Beacon max spread"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1694
 msgid "Beacon spreading cannot be used with periodic RAW"
+msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:753
+msgid ""
+"Before disabling this in EU/GB, please check the relevant local regulatory "
+"requirements."
 msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:384
@@ -1772,7 +1777,7 @@ msgstr ""
 msgid "Bitrate (Kbits/sec)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1588
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1576
 msgid "Blacklist timeout"
 msgstr ""
 
@@ -1945,7 +1950,7 @@ msgstr ""
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:52
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:174
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1271
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2832
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2820
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:155
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:327
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:79
@@ -2007,28 +2012,28 @@ msgstr "Posizione cella"
 msgid "Cellular Network"
 msgstr "Rete cellulare"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
 msgid "Centralised authentication control"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2258
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2246
 msgid "Certificate constraint (Domain)"
 msgstr "Vincolo del certificato (Dominio)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2255
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2243
 msgid "Certificate constraint (SAN)"
 msgstr "Vincolo del certificato (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2252
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2240
 msgid "Certificate constraint (Subject)"
 msgstr "Vincolo del certificato (Soggetto)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2261
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2249
 msgid "Certificate constraint (Wildcard)"
 msgstr "Vincolo del certificato (Wildcard)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2252
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2240
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2298
 msgid ""
 "Certificate constraint substring - e.g. /CN=wifi.mycompany.com<br />See "
 "`logread -f` during handshake for actual values"
@@ -2036,8 +2041,8 @@ msgstr ""
 "Sottostringa del vincolo del certificato - es. /CN=wifi.mycompany.com<br /"
 ">Vedere `logread -f` durante l'handshake per i valori effettivi"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2258
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2246
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2304
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (exact match)"
@@ -2045,8 +2050,8 @@ msgstr ""
 "Vincolo/i del certificato rispetto ai valori DNS SAN (se disponibili)<br />o "
 "Subject CN (corrispondenza esatta)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2261
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2319
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2249
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2307
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (suffix match)"
@@ -2054,8 +2059,8 @@ msgstr ""
 "Vincolo/i del certificato rispetto ai valori DNS SAN (se disponibili)<br />o "
 "Subject CN (corrispondenza del suffisso)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2255
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2313
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2243
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2301
 msgid ""
 "Certificate constraint(s) via Subject Alternate Name values<br />(supported "
 "attributes: EMAIL, DNS, URI) - e.g. DNS:wifi.mycompany.com"
@@ -2097,11 +2102,11 @@ msgstr "Le modifiche sono state annullate."
 msgid "Changes the administrator password for accessing the device"
 msgstr "Cambia la password di amministratore per accedere al dispositivo"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:568
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:565
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:187
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:245
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2509
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2497
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:521
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:180
 msgid "Channel"
@@ -2136,11 +2141,11 @@ msgstr ""
 msgid "Channel test primary channel width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:549
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:546
 msgid "Channelization"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:548
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:545
 msgid ""
 "Channelization standard; this will affect available channels and hence "
 "interoperability"
@@ -2150,7 +2155,7 @@ msgstr ""
 msgid "Check filesystems before mount"
 msgstr "Controlla i filesystem prima di montare"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2792
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "Check this option to delete the existing networks from this radio."
 msgstr ""
 "Seleziona questa opzione per eliminare le reti esistenti da questa radio."
@@ -2168,8 +2173,8 @@ msgstr "Controllo dell'immagine…"
 msgid "Chips"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2484
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2492
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2472
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2480
 msgid "Choose (if empty, default)"
 msgstr ""
 
@@ -2178,7 +2183,7 @@ msgid "Choose mtdblock"
 msgstr "Seleziona mtdblock"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:576
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2822
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2810
 msgid ""
 "Choose the firewall zone you want to assign to this interface. Select "
 "<em>unspecified</em> to remove the interface from the associated zone or "
@@ -2190,7 +2195,7 @@ msgstr ""
 "associata o compila il campo <em>crea</em> per definire una nuova zona e "
 "collegare l'interfaccia ad essa."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1107
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1095
 msgid ""
 "Choose the network(s) you want to attach to this wireless interface or fill "
 "out the <em>custom</em> field to define a new network."
@@ -2198,7 +2203,7 @@ msgstr ""
 "Scegli la/e rete/i a cui vuoi collegare questa interfaccia wireless o riempi "
 "il campo <em>crea</em> per definire una nuova rete."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1790
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1778
 msgid "Cipher"
 msgstr "Cifrario"
 
@@ -2224,8 +2229,8 @@ msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3919
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1056
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1191
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1306
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1179
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv.js:88
 msgid "Client"
 msgstr "Client"
@@ -2261,7 +2266,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:45
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:64
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2944
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:435
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:356
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:359
@@ -2293,7 +2298,7 @@ msgstr "Commento"
 msgid "Common name or numeric ID of the %s in which this route is found"
 msgstr "Nome comune o ID numerico del %s nel quale si trova questa rotta"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2375
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2363
 msgid ""
 "Complicates key reinstallation attacks on the client side by disabling "
 "retransmission of EAPOL-Key frames that are used to install keys. This "
@@ -2517,7 +2522,7 @@ msgid "Create"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:576
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2822
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2810
 msgid "Create / Assign firewall-zone"
 msgstr "Crea / Assegna zona firewall"
 
@@ -2547,7 +2552,7 @@ msgstr "Livello di log del Cron"
 msgid "Cross Pass (Japan only)"
 msgstr "Cross Pass (solo Giappone)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1685
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1673
 msgid "Cross slot"
 msgstr ""
 
@@ -2559,7 +2564,7 @@ msgid ""
 "bin if no OTP bits are set."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:767
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:764
 msgid "Current power"
 msgstr "Potenza attuale"
 
@@ -2573,13 +2578,13 @@ msgctxt "nft meta day"
 msgid "Current weekday"
 msgstr "Giorno della settimana attuale"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2482
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2490
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2470
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2478
 msgid "Custom Diffie-Hellman Groups"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1426
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1428
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1423
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1425
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:51
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:82
@@ -2611,15 +2616,15 @@ msgstr ""
 msgid "DAD transmits"
 msgstr "Trasmissioni DAD"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2041
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2029
 msgid "DAE-Client"
 msgstr "Client DAE"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2046
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2034
 msgid "DAE-Port"
 msgstr "Porta DAE"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2052
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2040
 msgid "DAE-Secret"
 msgstr "Segreto DAE"
 
@@ -2746,8 +2751,8 @@ msgstr "Stato DSL"
 msgid "DSL line mode"
 msgstr "Modalità linea DSL"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1258
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1348
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1246
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1336
 msgid "DTIM Interval"
 msgstr "Intervallo DTIM"
 
@@ -2880,8 +2885,8 @@ msgstr "Richiesta di eliminazione fallita: %s"
 msgid "Delete this network"
 msgstr "Elimina questa rete"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1258
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1348
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1246
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1336
 msgid "Delivery Traffic Indication Message Interval"
 msgstr ""
 "Intervallo del messaggio di indicazione del traffico di recapito (DTIM)"
@@ -2933,13 +2938,13 @@ msgctxt "nft ip dport"
 msgid "Destination port"
 msgstr "Porta di destinazione"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:893
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1000
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:890
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:997
 msgid "Destination zone"
 msgstr "Zona di destinazione"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:901
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1027
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:898
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1024
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:43
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:46
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:83
@@ -3073,11 +3078,11 @@ msgstr "Disattiva le ricerche DNS"
 msgid "Disable Encryption"
 msgstr "Disattiva crittografia"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1268
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1256
 msgid "Disable Inactivity Polling"
 msgstr "Disattiva il polling di inattività"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1477
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1465
 msgid "Disable Mesh Path Learning"
 msgstr ""
 
@@ -3091,11 +3096,11 @@ msgstr "Disattiva questa rete"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1635
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:728
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1462
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2012
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2199
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2343
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2450
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1450
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2000
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2187
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2331
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2438
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:14
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:198
@@ -3117,19 +3122,13 @@ msgctxt "Label indicating that WireGuard peer is disabled"
 msgid "Disabled"
 msgstr "Disattivato"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1477
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1465
 msgid ""
 "Disables automatic HWMP path discovery which reduces the control overhead. "
 "Recommended for large fixed mesh networks where self-healing is not critical."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:753
-msgid ""
-"Disabling this in EU/GB will rely on ACS/DCS to meet regulatory requirements "
-"for AFA (Adaptive Frequency Agility)."
-msgstr ""
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1270
 msgid "Disassociate On Low Acknowledgement"
 msgstr "Disassocia in caso di basso livello di riconoscimento"
 
@@ -3170,7 +3169,7 @@ msgstr "Spazio su disco"
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3674
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4158
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5074
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2534
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:390
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:45
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:66
@@ -3423,7 +3422,7 @@ msgstr "Dual-Stack Lite (RFC6333)"
 msgid "Dump cache on SIGUSR1, include requesting IP."
 msgstr "Dump della cache su SIGUSR1, includi IP richiedente."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1673
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1661
 msgid "Duration (µs)"
 msgstr ""
 
@@ -3432,15 +3431,15 @@ msgid "Dynamic <abbr title=\"Dynamic Host Configuration Protocol\">DHCP</abbr>"
 msgstr ""
 "<abbr title=\"Dynamic Host Configuration Protocol\">DHCP</abbr> dinamico"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2041
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2029
 msgid "Dynamic Authorization Extension client."
 msgstr "Client Dynamic Authorization Extension."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2046
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2034
 msgid "Dynamic Authorization Extension port."
 msgstr "Porta Dynamic Authorization Extension."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2052
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2040
 msgid "Dynamic Authorization Extension secret."
 msgstr "Segreto Dynamic Authorization Extension."
 
@@ -3456,7 +3455,7 @@ msgstr ""
 msgid "Dynamic tunnel"
 msgstr "Tunnel dinamico"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
 msgid ""
 "Dynamically adjusts the portion of stations which can send AuthReq messages"
 msgstr ""
@@ -3469,11 +3468,11 @@ msgstr ""
 "Fornisci dinamicamente gli indirizzi DHCP ai client. Se disattivato, solo i "
 "client con un indirizzo statico saranno serviti."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2036
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2024
 msgid "E.g. <code>br-vlan</code> or <code>brvlan</code>."
 msgstr "Es. <code>br-vlan</code> o <code>brvlan</code>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2026
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2014
 msgid "E.g. eth0, eth1"
 msgstr "Es. eth0, eth1"
 
@@ -3481,8 +3480,8 @@ msgstr "Es. eth0, eth1"
 msgid "EA-bits length"
 msgstr "Lunghezza dei bit EA"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2231
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2392
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2219
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2380
 msgid "EAP-Method"
 msgstr "Metodo EAP"
 
@@ -3494,7 +3493,7 @@ msgstr ""
 msgid "EWMA Alpha"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2019
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2007
 msgid "Each STA is assigned its own AP_VLAN interface."
 msgstr "Ad ogni STA è assegnata la propria interfaccia AP_VLAN."
 
@@ -3697,11 +3696,11 @@ msgstr "Attiva l'apprendimento di indirizzi MAC"
 msgid "Enable NTP client"
 msgstr "Attiva client NTP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1596
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1584
 msgid "Enable Powersave"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1651
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
 msgid "Enable RAW"
 msgstr ""
 
@@ -3709,11 +3708,11 @@ msgstr ""
 msgid "Enable Single DES"
 msgstr "Attiva DES singolo"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1486
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1474
 msgid "Enable TBTT selection and Adjustment"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1485
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1473
 msgid "Enable TBTT selection only"
 msgstr ""
 
@@ -3721,7 +3720,7 @@ msgstr ""
 msgid "Enable TFTP server"
 msgstr "Attiva server TFTP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1608
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1596
 msgid "Enable TWT"
 msgstr ""
 
@@ -3733,7 +3732,7 @@ msgstr "Attiva filtraggio VLAN"
 msgid "Enable VLAN functionality"
 msgstr "Attiva funzionalità VLAN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2379
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2367
 msgid "Enable WPS pushbutton, requires WPA(2)-PSK/WPA3-SAE"
 msgstr "Attiva pulsante WPS, richiede WPA(2)-PSK/WPA3-SAE"
 
@@ -3761,7 +3760,7 @@ msgid ""
 msgstr ""
 "Attiva la delega a valle dei prefissi IPv6 disponibili su questa interfaccia"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2375
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2363
 msgid "Enable key reinstallation (KRACK) countermeasures"
 msgstr "Attiva contromisure di reinstallazione della chiave (KRACK)"
 
@@ -3769,12 +3768,12 @@ msgstr "Attiva contromisure di reinstallazione della chiave (KRACK)"
 msgid "Enable learning and aging"
 msgstr "Attiva l'apprendimento e l'invecchiamento"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1500
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1488
 msgid ""
 "Enable mesh beaconless mode. Cannot be selected alongside dynamic peering."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1514
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1502
 msgid ""
 "Enable mesh dynamic peering. Cannot be selected alongside beaconless mode."
 msgstr ""
@@ -3870,7 +3869,7 @@ msgid "Enable/Disable this instance"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1636
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2200
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2188
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:243
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:351
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
@@ -3887,7 +3886,7 @@ msgstr "Attivo (tutte le CPU)"
 msgid "Enables IGMP snooping on this bridge"
 msgstr "Attiva lo snooping IGMP su questo bridge"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1651
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
 msgid "Enables Restricted Access Window for this AP interface."
 msgstr ""
 
@@ -3895,13 +3894,13 @@ msgstr ""
 msgid "Enables a 4.3V VFEM on the HaLow module"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1638
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1626
 msgid ""
 "Enables extended sleep mode for stations. Prevents deauthentication if a "
 "station goes to sleep for multiple DTIM periods."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2120
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2108
 msgid ""
 "Enables fast roaming among access points that belong to the same Mobility "
 "Domain"
@@ -3941,8 +3940,8 @@ msgstr "Modalità di incapsulamento"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:218
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:244
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1756
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2512
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1744
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2500
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:159
 msgid "Encryption"
 msgstr "Crittografia"
@@ -4142,11 +4141,11 @@ msgstr ""
 msgid "External"
 msgstr "Esterno"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2159
 msgid "External R0 Key Holder List"
 msgstr "Elenco portachiavi esterno R0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2175
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2163
 msgid "External R1 Key Holder List"
 msgstr "Elenco portachiavi esterno R1"
 
@@ -4200,15 +4199,15 @@ msgstr ""
 msgid "FQDN"
 msgstr "FQDN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2146
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2134
 msgid "FT over DS"
 msgstr "FT su DS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2145
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2133
 msgid "FT over the Air"
 msgstr "FT over the Air"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2143
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
 msgid "FT protocol"
 msgstr "Protocollo FT"
 
@@ -4462,7 +4461,7 @@ msgstr ""
 msgid "For bonding, install %s"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1403
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1391
 msgid "For mesh mode, must be between 1000 and 2000 ms."
 msgstr ""
 
@@ -4480,7 +4479,7 @@ msgstr "Forza"
 msgid "Force 40MHz mode"
 msgstr "Forza modalità 40MHz"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1799
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1787
 msgid "Force CCMP (AES)"
 msgstr "Forza CCMP (AES)"
 
@@ -4496,11 +4495,11 @@ msgstr "Forza versione IGMP"
 msgid "Force MLD version"
 msgstr "Forza versione MLD"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1800
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1788
 msgid "Force TKIP"
 msgstr "Forza TKIP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1801
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1789
 msgid "Force TKIP and CCMP (AES)"
 msgstr "Forza TKIP e CCMP (AES)"
 
@@ -4576,9 +4575,8 @@ msgstr "Inoltra il traffico broadcast"
 msgid "Forward delay"
 msgstr "Ritardo di inoltro"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1082
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1285
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1434
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1273
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1422
 msgid "Forward mesh peer traffic"
 msgstr "Inoltra il traffico peer mesh"
 
@@ -4661,7 +4659,7 @@ msgstr "Tunnel GRETAP su IPv4"
 msgid "GRETAP tunnel over IPv6"
 msgstr "Tunnel GRETAP su IPv6"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1378
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1366
 msgid "GTK rekey period"
 msgstr ""
 
@@ -4715,7 +4713,7 @@ msgstr "Opzioni generali dispositivo"
 msgid "Generate Config"
 msgstr "Genera configurazione"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2149
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
 msgid "Generate PMK locally"
 msgstr "Genera PMK in locale"
 
@@ -4960,7 +4958,7 @@ msgstr ""
 msgid "Hexdata is automatically en/decoded on save and load"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1224
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1212
 msgid "Hide <abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "Nascondi <abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 
@@ -4990,7 +4988,7 @@ msgstr "Penalità hop"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:577
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:688
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2950
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2938
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:134
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:246
 msgid "Host"
@@ -5447,8 +5445,8 @@ msgstr "IPv6-su-IPv4 (6rd)"
 msgid "IPv6-over-IPv4 (6to4)"
 msgstr "IPv6-su-IPv4 (6to4)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2332
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2441
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2320
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2429
 msgid "Identity"
 msgstr "Identità"
 
@@ -5768,19 +5766,19 @@ msgstr "Script di avvio"
 msgid "Initscripts"
 msgstr "Script di avvio"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2304
 msgid "Inner certificate constraint (Domain)"
 msgstr "Vincolo certificato interno (Dominio)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2313
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2301
 msgid "Inner certificate constraint (SAN)"
 msgstr "Vincolo certificato interno (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2298
 msgid "Inner certificate constraint (Subject)"
 msgstr "Vincolo certificato interno (Soggetto)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2319
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2307
 msgid "Inner certificate constraint (Wildcard)"
 msgstr "Vincolo certificato interno (carattere jolly)"
 
@@ -5811,7 +5809,7 @@ msgstr "Istanza \"%q\""
 msgid "Instance Details"
 msgstr "Dettagli dell'istanza"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2818
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2806
 msgid ""
 "Instead of joining any network with a matching SSID, only connect to the "
 "BSSID <code>%h</code>."
@@ -5887,7 +5885,7 @@ msgstr "L'interfaccia si sta avviando..."
 msgid "Interface is stopping..."
 msgstr "L'interfaccia si sta fermando..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1242
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1230
 msgid "Interface name"
 msgstr "Nome interfaccia"
 
@@ -6054,8 +6052,8 @@ msgctxt "VLAN port state"
 msgid "Is Primary VLAN"
 msgstr "È la VLAN primaria"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1344
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1226
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1332
 msgid "Isolate Clients"
 msgstr "Isola i client"
 
@@ -6083,15 +6081,15 @@ msgstr ""
 msgid "JavaScript required!"
 msgstr "JavaScript necessario!"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2592
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2580
 msgid "Join Network"
 msgstr "Unisciti alla rete"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2526
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2514
 msgid "Join Network: Wireless Scan"
 msgstr "Entrata in rete: scansione wireless"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2826
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2814
 msgid "Joining Network: %q"
 msgstr "Entrata in rete: %q"
 
@@ -6132,16 +6130,16 @@ msgstr "Registro del kernel"
 msgid "Kernel Version"
 msgstr "Versione del kernel"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2058
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2046
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:244
 msgid "Key"
 msgstr "Chiave"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2086
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2087
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2088
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2074
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2075
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2076
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2077
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2089
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2101
 msgid "Key #%d"
 msgstr "Chiave #%d"
 
@@ -6408,7 +6406,7 @@ msgstr ""
 "Elenco di set di IP da popolare con gli IP dei risultati della ricerca DNS "
 "degli FQDN specificati anche qui."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2159
 msgid ""
 "List of R0KHs in the same Mobility Domain. <br />Format: MAC-address,NAS-"
 "Identifier,128-bit key as hex string. <br />This list is used to map R0KH-ID "
@@ -6417,7 +6415,7 @@ msgid ""
 "Association."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2175
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2163
 msgid ""
 "List of R1KHs in the same Mobility Domain. <br />Format: MAC-address,R1KH-ID "
 "as 6 octets with colons,128-bit key as hex string. <br />This list is used "
@@ -6507,7 +6505,7 @@ msgid "Load configuration…"
 msgstr "Carica configurazione…"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1299
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2755
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2743
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:167
 msgid "Loading data…"
 msgstr "Caricamento dati…"
@@ -6642,7 +6640,7 @@ msgstr "Localizza richieste"
 msgid "Location Area Code"
 msgstr "Prefisso località"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2818
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2806
 msgid "Lock to BSSID"
 msgstr "Blocca al BSSID"
 
@@ -6748,7 +6746,7 @@ msgstr "MAC"
 msgid "MAC Address"
 msgstr "Indirizzo MAC"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1168
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1156
 msgid "MAC Address Filter"
 msgstr "Filtro indirizzo MAC"
 
@@ -6759,8 +6757,8 @@ msgstr "VLAN MAC"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1111
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:41
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1250
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2949
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2937
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:47
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:89
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:245
@@ -6785,7 +6783,7 @@ msgstr "Indirizzo/i MAC"
 msgid "MAC-Filter"
 msgstr "Filtro MAC"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1175
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1163
 msgid "MAC-List"
 msgstr "Lista MAC"
 
@@ -6799,7 +6797,7 @@ msgstr "MAP / LW4over6"
 msgid "MAP rule is invalid"
 msgstr "La regola MAP non è valida"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1483
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1471
 msgid "MBCA Configuration"
 msgstr ""
 
@@ -6940,7 +6938,7 @@ msgstr "Max richieste simultanee"
 msgid "Maximum age"
 msgstr "Età massima"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1277
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1265
 msgid "Maximum allowed Listen Interval"
 msgstr "Massimo intervallo di ascolto consentito"
 
@@ -6971,7 +6969,7 @@ msgstr ""
 msgid "Maximum number of leased addresses."
 msgstr "Numero massimo indirizzi prenotabili."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1440
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1428
 msgid "Maximum number of mesh peers"
 msgstr ""
 
@@ -7035,7 +7033,7 @@ msgstr "Memoria RAM"
 msgid "Memory usage (%)"
 msgstr "Uso memoria (%)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1471
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid "Mesh Gate"
 msgstr ""
 
@@ -7052,7 +7050,7 @@ msgstr "ID mesh"
 msgid "Mesh Point"
 msgstr "Punto di mesh"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1461
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1449
 msgid "Mesh Root Mode"
 msgstr ""
 
@@ -7064,7 +7062,7 @@ msgstr "Instradamento mesh"
 msgid "Mesh Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
 msgid "Mesh TTL"
 msgstr ""
 
@@ -7072,17 +7070,17 @@ msgstr ""
 msgid "Mesh and routing related options"
 msgstr "Opzioni relative a mesh e instradamento"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1499
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1487
 msgid "Mesh beaconless mode (Beta)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1492
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1480
 msgid ""
 "Mesh beaconless mode (Beta) and Mesh dynamic peering (Beta) cannot be "
 "enabled at the same time."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1513
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1501
 msgid "Mesh dynamic peering (Beta)"
 msgstr ""
 
@@ -7152,8 +7150,8 @@ msgstr ""
 "Advertisement, ICMPv6 Type 134\">RA</abbr> non richiesti. Il valore "
 "predefinito è 200 secondi."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1627
-msgid "Minimum wake duration (us)"
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1615
+msgid "Minimum wake duration (µs)"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch.js:204
@@ -7176,17 +7174,17 @@ msgstr "Dati mobili"
 msgid "Mobile Network Code"
 msgstr "Codice di rete mobile"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2119
 msgid "Mobility Domain"
 msgstr "Dominio di mobilità"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:528
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:525
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:182
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:556
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:216
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:241
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1054
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2510
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2498
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:523
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:157
 msgid "Mode"
@@ -7238,8 +7236,8 @@ msgid "ModemManager"
 msgstr "ModemManager"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3920
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1162
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1307
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1150
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1295
 msgid "Monitor"
 msgstr "Monitor"
 
@@ -7321,7 +7319,7 @@ msgstr "Sposta in giù"
 msgid "Move up"
 msgstr "Sposta in su"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1235
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1223
 msgid "Multi To Unicast"
 msgstr "Multi a unicast"
 
@@ -7348,12 +7346,12 @@ msgstr "Regole multicast"
 msgid "Multicast to unicast"
 msgstr "Multicast a unicast"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1397
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1385
 msgid "Must be a valid integer"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1406
-msgid "Must be between 15 and 10000 ms."
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1394
+msgid "Must be between 21 and 10000 ms."
 msgstr ""
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
@@ -7361,7 +7359,7 @@ msgstr ""
 msgid "My Peer"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2126
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2114
 msgid "NAS ID"
 msgstr "ID NAS"
 
@@ -7417,7 +7415,7 @@ msgstr "Candidati server NTP"
 msgid "Name"
 msgstr "Nome"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2795
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2783
 msgid ""
 "Name for OpenWrt network configuration. (No relation to wireless network "
 "name/SSID)"
@@ -7425,7 +7423,7 @@ msgstr ""
 "Nome per la configurazione di rete OpenWrt. (Nessuna relazione con il nome "
 "della rete wireless/SSID)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2794
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2782
 msgid "Name of the new network"
 msgstr "Nome della nuova rete"
 
@@ -7456,7 +7454,7 @@ msgstr "Navigazione"
 msgid "Nebula Network"
 msgstr "Rete Nebula"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2188
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2176
 msgid "Neighbour Report"
 msgstr "Resoconto dei vicini"
 
@@ -7469,8 +7467,8 @@ msgid "Netfilter table name"
 msgstr "Nome tabella netfilter"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:45
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1107
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2948
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1095
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2936
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:427
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:54
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:244
@@ -7489,7 +7487,7 @@ msgstr "Modalità di rete"
 msgid "Network Registration"
 msgstr "Registrazione della rete"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2788
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2776
 msgid "Network SSID"
 msgstr "SSID di rete"
 
@@ -7602,7 +7600,7 @@ msgstr "Nessun server DHCP configurato per questa interfaccia"
 msgid "No Data"
 msgstr "Nessun dato"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1959
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1947
 msgid "No Encryption"
 msgstr "Nessuna crittografia"
 
@@ -7780,7 +7778,7 @@ msgstr "Margine di rumore"
 msgid "Noise:"
 msgstr "Rumore:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1696
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1684
 msgid "Nominal STAs per beacon"
 msgstr ""
 
@@ -7849,7 +7847,7 @@ msgstr "Non supportato"
 msgid "Note: IPv4 only."
 msgstr "Nota: solo IPv4."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2342
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2330
 msgid ""
 "Note: Some wireless drivers do not fully support 802.11w. E.g. mwlwifi may "
 "have problems"
@@ -7910,7 +7908,7 @@ msgstr ""
 msgid "Number of seconds between sent learning packets"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1679
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1667
 msgid "Number of slots"
 msgstr ""
 
@@ -7952,7 +7950,7 @@ msgstr ""
 msgid "Off-State Delay"
 msgstr "Ritardo di disconnessione"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2023
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2011
 msgid ""
 "Off: <code>vlanXXX</code>, e.g., <code>vlan1</code>. On: "
 "<code>vlan_tagged_interface.XXX</code>, e.g. <code>eth0.1</code>."
@@ -8130,9 +8128,9 @@ msgstr "Opzione cambiata"
 msgid "Option removed"
 msgstr "Opzione rimossa"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2013
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2344
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2451
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2332
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2439
 msgid "Optional"
 msgstr "Facoltativo"
 
@@ -8328,8 +8326,8 @@ msgstr "Serializzazione in uscita"
 msgid "Output Interface"
 msgstr "Interfaccia di output"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:893
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1000
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:890
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:997
 msgid "Output zone"
 msgstr "Zona di output"
 
@@ -8383,7 +8381,7 @@ msgstr "Sovrascrivi TOS"
 msgid "Override TTL"
 msgstr "Sovrascrivi TTL"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1250
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
 msgid ""
 "Override default MAC address - the range of usable addresses might be "
 "limited by the driver"
@@ -8391,7 +8389,7 @@ msgstr ""
 "Sostituisci l'indirizzo MAC predefinito: l'intervallo di indirizzi "
 "utilizzabili potrebbe essere limitato dal driver"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1242
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1230
 msgid "Override default interface name"
 msgstr "Sovrascrivi nome interfaccia predefinita"
 
@@ -8497,7 +8495,7 @@ msgstr "PIN"
 msgid "PIN code rejected"
 msgstr "Codice PIN rifiutato"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2166
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2154
 msgid "PMK R1 Push"
 msgstr "PMK R1 Push"
 
@@ -8599,8 +8597,8 @@ msgid "Pass-through (Mirror physical device to single MAC VLAN)"
 msgstr "Pass-through (mirror del dispositivo fisico su una singola MAC VLAN)"
 
 #: modules/luci-base/ucode/template/sysauth.ut:29
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2336
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2444
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2324
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2432
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:51
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:146
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
@@ -8614,13 +8612,13 @@ msgstr "Password"
 msgid "Password authentication"
 msgstr "Autenticazione con password"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2270
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2407
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2258
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2395
 msgid "Password of Private Key"
 msgstr "Password della chiave privata"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2328
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2437
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2425
 msgid "Password of inner Private Key"
 msgstr "Password della chiave privata interna"
 
@@ -8669,33 +8667,33 @@ msgstr ""
 msgid "Paste or drag supplied WireGuard configuration file…"
 msgstr "Incolla o trascina il file di configurazione di WireGuard fornito…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2250
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2398
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2238
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2386
 msgid "Path to CA-Certificate"
 msgstr "Percorso del certificato CA"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2264
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2401
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2252
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2389
 msgid "Path to Client-Certificate"
 msgstr "Percorso del certificato client"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2267
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2404
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2255
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2392
 msgid "Path to Private Key"
 msgstr "Percorso della chiave privata"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2307
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2428
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2295
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2416
 msgid "Path to inner CA-Certificate"
 msgstr "Percorso del certificato CA interno"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2322
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2431
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2419
 msgid "Path to inner Client-Certificate"
 msgstr "Percorso del certificato client interno"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2325
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2434
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2313
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2422
 msgid "Path to inner Private Key"
 msgstr "Percorso della chiave privata interna"
 
@@ -8793,20 +8791,20 @@ msgstr "Esegui un riavvio"
 msgid "Perform reset"
 msgstr "Esegui un ripristino"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1724
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1745
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1712
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1733
 msgid "Periodic RAW cannot be used with beacon spreading"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1733
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1721
 msgid "Periodic RAW period"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1712
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1700
 msgid "Periodic RAW start offset"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1748
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1736
 msgid "Periodic period must be greater than start offset"
 msgstr ""
 
@@ -8911,7 +8909,7 @@ msgstr ""
 msgid "Power State"
 msgstr "Stato di alimentazione"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1604
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1592
 msgid "Power save can not be enabled in multi-interface mode"
 msgstr ""
 
@@ -8960,8 +8958,8 @@ msgstr ""
 "Presumi che il peer sia inattivo dopo un determinato numero di fallimenti di "
 "echo LCP, usa 0 per ignorare i fallimenti"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1238
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1344
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1226
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1332
 msgid "Prevents client-to-client communication"
 msgstr "Impedisce la comunicazione fra client"
 
@@ -8981,21 +8979,21 @@ msgid ""
 "(default) routes"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:609
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:606
 msgid "Prim Index"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:596
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:593
 msgid "Prim Width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:608
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:605
 msgid ""
 "Primary 1MHz Channel Index; available options will vary depending on the "
 "main channel"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:595
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:592
 msgid ""
 "Primary Channel Width; available options will vary depending on the main "
 "channel"
@@ -9097,11 +9095,11 @@ msgstr ""
 msgid "Proxy Server"
 msgstr "Server proxy"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2222
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2210
 msgid "ProxyARP"
 msgstr "ProxyARP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1161
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1149
 msgid "Pseudo Ad-Hoc (ahdemo)"
 msgstr "Pseudo Ad-Hoc (ahdemo)"
 
@@ -9185,55 +9183,55 @@ msgstr ""
 "Interroga i resolver a monte nell'ordine in cui sono presenti nel file "
 "resolv."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2154
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2142
 msgid "R0 Key Lifetime"
 msgstr "Durata chiave R0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2160
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2148
 msgid "R1 Key Holder"
 msgstr "Portachiavi R1"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1998
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1986
 msgid "RADIUS Accounting Port"
 msgstr "Porta di contabilità RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2004
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1992
 msgid "RADIUS Accounting Secret"
 msgstr "Segreto di contabilità RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1993
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1981
 msgid "RADIUS Accounting Server"
 msgstr "Server di contabilità RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1981
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1969
 msgid "RADIUS Authentication Port"
 msgstr "Porta di autenticazione RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1987
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1975
 msgid "RADIUS Authentication Secret"
 msgstr "Segreto di autenticazione RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1976
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1964
 msgid "RADIUS Authentication Server"
 msgstr "Server di autenticazione RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2010
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1998
 msgid "RADIUS Dynamic VLAN Assignment"
 msgstr "Assegnazione VLAN dinamica RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2019
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2007
 msgid "RADIUS Per STA VLAN"
 msgstr "RADIUS per STA VLAN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2036
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2024
 msgid "RADIUS VLAN Bridge Naming Scheme"
 msgstr "Schema di denominazione del bridge VLAN RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2023
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2011
 msgid "RADIUS VLAN Naming"
 msgstr "Denominazione VLAN RADIUS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2026
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2014
 msgid "RADIUS VLAN Tagged Interface"
 msgstr "Interfaccia con tag VLAN RADIUS"
 
@@ -9241,7 +9239,7 @@ msgstr "Interfaccia con tag VLAN RADIUS"
 msgid "RAW Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1643
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1631
 msgid "RAW priority"
 msgstr ""
 
@@ -9249,17 +9247,13 @@ msgstr ""
 msgid "RFC3947 NAT-T mode"
 msgstr "Modalità NAT-T RFC3947"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1580
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1568
 msgid "RSSI margin"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1435
 msgid "RSSI threshold for joining"
-msgstr ""
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1087
-msgid "RSSI threshold for joining mesh"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:741
@@ -9277,7 +9271,7 @@ msgstr "RX"
 msgid "RX Rate"
 msgstr "Velocità RX"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2952
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2940
 msgid "RX Rate / TX Rate"
 msgstr "Velocità RX / Velocità TX"
 
@@ -9285,7 +9279,7 @@ msgstr "Velocità RX / Velocità TX"
 msgid "RX bitrate"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2183
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2171
 msgid ""
 "Radio Resource Measurement - Sends beacons to assist roaming. Not all "
 "clients support this."
@@ -9324,7 +9318,7 @@ msgstr "Cambiare veramente il protocollo?"
 msgid "Realtime Graphs"
 msgstr "Grafici in tempo reale"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2125
 msgid "Reassociation Deadline"
 msgstr "Scadenza riassociazione"
 
@@ -9589,7 +9583,7 @@ msgstr ""
 msgid "Removes records of the specified type(s) from answers."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2792
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "Replace wireless configuration"
 msgstr "Sostituisci configurazione wireless"
 
@@ -9606,7 +9600,7 @@ msgstr ""
 msgid "Repository Public Keys"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1633
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1621
 msgid "Request"
 msgstr ""
 
@@ -9640,9 +9634,9 @@ msgstr "Richiedi checksum in entrata (facoltativo)."
 msgid "Require incoming packets serialization (optional)."
 msgstr "Richiedi la serializzazione dei pacchetti in entrata (facoltativo)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2014
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2345
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2002
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2333
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2440
 msgid "Required"
 msgstr "Necessario"
 
@@ -9667,7 +9661,7 @@ msgstr "Necessario. Chiave pubblica del peer WireGuard."
 msgid "Required. XFRM interface ID to be used for SA."
 msgstr "Necessario. ID interfaccia XFRM da usare per SA."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2010
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1998
 msgid ""
 "Required: Rejects auth if RADIUS server does not provide appropriate VLAN "
 "attributes."
@@ -9675,61 +9669,61 @@ msgstr ""
 "Necessario: rifiuta l'autenticazione se il server RADIUS non fornisce gli "
 "attributi VLAN appropriati."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1888
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1889
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1890
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1877
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1878
 msgid "Requires hostapd"
 msgstr "Richiede hostapd"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1893
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1894
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1895
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1896
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1881
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1882
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1883
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1884
 msgid "Requires hostapd with EAP support"
 msgstr "Richiede hostapd con supporto EAP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1897
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1885
 msgid "Requires hostapd with OWE support"
 msgstr "Richiede hostapd con supporto OWE"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1891
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1892
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1879
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1880
 msgid "Requires hostapd with SAE support"
 msgstr "Richiede hostapd con supporto SAE"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1886
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1887
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1874
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1875
 msgid "Requires hostapd with WEP support"
 msgstr "Richiede hostapd con supporto WEP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1902
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1890
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1891
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1892
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1904
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1916
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1917
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1918
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1905
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1906
 msgid "Requires wpa-supplicant"
 msgstr "Richiede wpa-supplicant"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1907
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1908
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1909
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1910
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1895
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1896
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1897
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1898
 msgid "Requires wpa-supplicant with EAP support"
 msgstr "Richiede wpa-supplicant con supporto EAP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1911
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1899
 msgid "Requires wpa-supplicant with OWE support"
 msgstr "Richiede wpa-supplicant con supporto OWE"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1905
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1906
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1921
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1893
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1894
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1909
 msgid "Requires wpa-supplicant with SAE support"
 msgstr "Richiede wpa-supplicant con supporto SAE"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1900
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1901
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1888
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1889
 msgid "Requires wpa-supplicant with WEP support"
 msgstr "Richiede wpa-supplicant con supporto WEP"
 
@@ -9904,15 +9898,15 @@ msgstr ""
 "<em>Root server TFTP</em> attivano il server TFTP e servono i file da "
 "<em>Root server TFTP</em>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1463
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1451
 msgid "Root mode with PREP = 0"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1464
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1452
 msgid "Root mode with PREP = 1"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1465
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1453
 msgid "Root mode with RANN"
 msgstr ""
 
@@ -10087,7 +10081,7 @@ msgstr "Chiavi SSH"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:215
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:242
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2508
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2496
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:520
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:156
 msgid "SSID"
@@ -10389,7 +10383,7 @@ msgstr ""
 "Impostazioni per assistere i client wireless nel roaming tra più AP: "
 "802.11r, 802.11k e 802.11v"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1632
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1620
 msgid "Setup command"
 msgstr ""
 
@@ -10404,7 +10398,7 @@ msgstr "GI breve"
 msgid "Short Guard Interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1255
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1243
 msgid "Short Preamble"
 msgstr "Preambolo breve"
 
@@ -10432,7 +10426,7 @@ msgstr "Spegni questa interfaccia"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:115
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:121
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:247
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2507
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2495
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:43
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:519
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:155
@@ -10442,7 +10436,7 @@ msgstr "Spegni questa interfaccia"
 msgid "Signal"
 msgstr "Segnale"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2951
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2939
 msgid "Signal / Noise"
 msgstr "Segnale / Rumore"
 
@@ -10603,7 +10597,7 @@ msgstr ""
 "1000 per corrispondere al relativo UID o 1000-1005 per corrispondere in modo "
 "inclusivo tutti gli UID all'interno del relativo intervallo"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1580
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1568
 msgid ""
 "Specifies the RSSI margin used to determine when to replace weak peer links "
 "(Range: -3 to 30)"
@@ -10716,13 +10710,13 @@ msgstr "Specifica il tipo di instradamento da creare"
 msgid "Specifies the rule target routing action"
 msgstr "Specifica l'azione di instradamento della destinazione della regola"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1588
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1576
 msgid ""
 "Specifies the time in sec during which a removed peer is not allowed "
 "conection (Range: 10 to 600)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
 msgid "Specifies the value of Mesh TTL subfield (Range: 1 to 255)"
 msgstr ""
 
@@ -10813,7 +10807,7 @@ msgid ""
 "Specify the number of peer notifications to be issued after a failover event."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2811
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2799
 msgid "Specify the secret encryption key here."
 msgstr "Specifica la chiave di crittografia segreta qui."
 
@@ -10846,7 +10840,7 @@ msgstr "Avvia"
 msgid "Start WPS"
 msgstr "Avvia WPS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1727
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1715
 msgid "Start offset must be less than period"
 msgstr ""
 
@@ -10854,11 +10848,11 @@ msgstr ""
 msgid "Start priority"
 msgstr "Priorità di avvio"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2611
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2599
 msgid "Start refresh"
 msgstr "Avvia aggiornamento"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1667
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1655
 msgid "Start time (µs)"
 msgstr ""
 
@@ -10866,7 +10860,7 @@ msgstr ""
 msgid "Starting configuration apply…"
 msgstr "Inizializzazione configurazione…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2524
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2512
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:545
 msgid "Starting wireless scan..."
 msgstr "Avvio scansione wireless..."
@@ -10915,8 +10909,8 @@ msgstr ""
 "interfacce non dinamiche, dove solo gli host con il lease corrispondente "
 "vengono serviti."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1272
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1364
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1260
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1352
 msgid "Station inactivity limit"
 msgstr "Limite di inattività dei client"
 
@@ -10940,8 +10934,8 @@ msgstr "Ferma"
 msgid "Stop WPS"
 msgstr "Interrompi WPS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2522
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2616
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2510
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2604
 msgid "Stop refresh"
 msgstr "Interrompi aggiornamento"
 
@@ -10962,11 +10956,11 @@ msgid "Strong"
 msgstr "Forte"
 
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:61
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2836
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2824
 msgid "Submit"
 msgstr "Invia"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1634
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1622
 msgid "Suggest"
 msgstr ""
 
@@ -11380,7 +11374,7 @@ msgstr "L'indirizzo attraverso il quale questo %s è raggiungibile"
 msgid "The algorithm that is used to discover mesh routes"
 msgstr "L'algoritmo usato per scoprire gli instradamenti mesh"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2796
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2784
 msgid ""
 "The allowed characters are: <code>A-Z</code>, <code>a-z</code>, <code>0-9</"
 "code> and <code>_</code>"
@@ -11388,7 +11382,7 @@ msgstr ""
 "I caratteri consentiti sono: <code>A-Z</code>, <code>a-z</code>, <code>0-9</"
 "code> e <code>_</code>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1440
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1428
 msgid "The allowed maximum number of peer links that may be established."
 msgstr ""
 
@@ -11413,7 +11407,7 @@ msgid "The configuration file could not be loaded due to the following error:"
 msgstr ""
 "Impossibile caricare il file di configurazione a causa del seguente errore:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2788
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2776
 msgid ""
 "The correct SSID must be manually specified when joining a hidden wireless "
 "network"
@@ -11632,7 +11626,7 @@ msgstr ""
 "I componenti netfilter sottostanti sono considerati solo quando si esegue "
 "fw4."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2802
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2790
 msgid "The network name is already used"
 msgstr "Il nome della rete è già in uso"
 
@@ -11701,7 +11695,7 @@ msgstr ""
 msgid "The routing protocol identifier of this route"
 msgstr "L'identificativo del protocollo di instradamento di questa rotta"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1946
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
 msgid "The selected %s mode is incompatible with %s encryption"
 msgstr "La modalità %s selezionata non è compatibile con la crittografia %s"
 
@@ -11837,13 +11831,13 @@ msgstr ""
 msgid "This IPv4 address of the relay"
 msgstr "Questo indirizzo IPv4 del relay"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2290
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2423
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2278
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2411
 msgid "This authentication type is not applicable to the selected EAP method."
 msgstr ""
 "Questo tipo di autenticazione non è applicabile al metodo EAP selezionato."
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:793
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:790
 msgid "This device is locked to this country."
 msgstr ""
 
@@ -11974,8 +11968,8 @@ msgstr ""
 msgid "This option adds additional record types to the cache."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2245
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2302
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2233
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2290
 msgid ""
 "This option cannot be used because the ca-bundle package is not installed."
 msgstr ""
@@ -12033,7 +12027,7 @@ msgstr ""
 msgid "Time Synchronization"
 msgstr "Sincronizzazione dell'ora"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2198
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2186
 msgid "Time advertisement"
 msgstr "Annuncio dell'ora"
 
@@ -12045,11 +12039,11 @@ msgstr "Tempo in millisecondi"
 msgid "Time in seconds to spend in listening and learning states"
 msgstr "Tempo in secondi da trascorrere negli stati di ascolto e apprendimento"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
 msgid "Time interval for rekeying GTK"
 msgstr "Intervallo di tempo per il rekeying GTK"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2207
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2195
 msgid "Time zone"
 msgstr "Fuso orario"
 
@@ -12398,10 +12392,6 @@ msgstr ""
 "Indirizzo unico locale (%s) - prefisso <code>fd00::/8</code> (il bit L è "
 "sempre 1)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1088
-msgid "Units: dBm. Where -255 is weakest, and -10 is strong."
-msgstr ""
-
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:874
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:883
 msgid "Units: milliseconds. 0 means unspecified."
@@ -12594,7 +12584,7 @@ msgstr "Usa DHCPv6"
 msgid "Use DNS servers advertised by peer"
 msgstr "Usa i server DNS annunciati dal peer"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:836
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:833
 msgid "Use ISO/IEC 3166 alpha2 country codes."
 msgstr "Usa i codici delle nazioni ISO/IEC 3166 alpha2."
 
@@ -12680,11 +12670,11 @@ msgstr "Usa la stessa origine e destinazione per ogni connessione"
 msgid "Use standard duty cycle"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2238
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2226
 msgid "Use system certificates"
 msgstr "Usa i certificati di sistema"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2295
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2283
 msgid "Use system certificates for inner-tunnel"
 msgstr "Usa i certificati di sistema per il tunnel interno"
 
@@ -12712,11 +12702,11 @@ msgstr "Usa {etc_ethers}"
 msgid "Used"
 msgstr "Usata"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2083
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2071
 msgid "Used Key Slot"
 msgstr "Slot chiave usato"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2126
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2114
 msgid ""
 "Used for two different purposes: RADIUS NAS ID and 802.11r R0KH-ID. Not "
 "needed with normal WPA(2)-PSK."
@@ -12862,8 +12852,8 @@ msgstr ""
 "Convalida risposte DNS e metti in cache i dati DNSSEC, richiede il supporto "
 "di DNSSEC a monte."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2238
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2295
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2226
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2283
 msgid ""
 "Validate server certificate using built-in system CA bundle,<br />requires "
 "the \"ca-bundle\" package"
@@ -12922,24 +12912,24 @@ msgid "Virtual dynamic interface"
 msgstr "Interfaccia dinamica virtuale"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3922
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1190
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1191
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1305
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1306
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1178
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1179
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
 msgid "WDS"
 msgstr "WDS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1864
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1955
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1852
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1943
 msgid "WEP Open System"
 msgstr "Sistema aperto WEP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1865
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1853
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
 msgid "WEP Shared Key"
 msgstr "Chiave condivisa WEP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2811
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2799
 msgid "WEP passphrase"
 msgstr "Password WEP"
 
@@ -12947,27 +12937,27 @@ msgstr "Password WEP"
 msgid "WLAN roaming"
 msgstr "Roaming WLAN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1228
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1216
 msgid "WMM Mode"
 msgstr "Modalità WMM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2211
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2199
 msgid "WNM Sleep Mode"
 msgstr "Modalità riposo WNM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2215
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2203
 msgid "WNM Sleep Mode Fixes"
 msgstr "Correzioni modalità riposo WNM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1638
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1626
 msgid "WNM-Sleep Mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2811
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2799
 msgid "WPA passphrase"
 msgstr "Password WPA"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1855
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1843
 msgid ""
 "WPA-Encryption requires wpa_supplicant (for client mode) or hostapd (for AP "
 "and ad-hoc mode) to be installed."
@@ -12983,8 +12973,8 @@ msgstr "Stato WPS"
 msgid "Waiting for device..."
 msgstr "In attesa del dispositivo..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1615
-msgid "Wake interval (us)"
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1603
+msgid "Wake interval (µs)"
 msgstr ""
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:347
@@ -13070,7 +13060,7 @@ msgstr ""
 "risposte gratuite, altrimenti vengono aggiornate solo le voci delle tabelle "
 "preesistenti, ma non vengono appresi nuovi host."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1974
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1962
 msgid ""
 "When enabling WPA3-EAP, you must specify the RADIUS server details, "
 "including its port and secret."
@@ -13093,7 +13083,7 @@ msgstr ""
 "grado di ottimizzare il flusso del traffico per ottenere le massime "
 "prestazioni."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2149
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
 msgid ""
 "When using a PSK, the PMK can be automatically generated. When enabled, the "
 "R0/R1 key options below are not applied. Disable this to use the R0 and R1 "
@@ -13103,7 +13093,7 @@ msgstr ""
 "attivo, le opzioni di chiave R0/R1 qui sotto non sono applicate. Disattivalo "
 "per usare le opzioni di chiave R0 e R1."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1228
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1216
 msgid ""
 "Where Wi-Fi Multimedia (WMM) Mode QoS is disabled, clients may be limited to "
 "802.11a/802.11g rates."
@@ -13111,7 +13101,7 @@ msgstr ""
 "Se la modalità Wi-Fi Multimedia (WMM) QoS è disattivata, i client potrebbero "
 "essere limitati a velocità 802.11a/802.11g."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1224
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1212
 msgid ""
 "Where the ESSID is hidden, clients may fail to roam and airtime efficiency "
 "may be significantly reduced."
@@ -13123,8 +13113,8 @@ msgstr ""
 msgid "Which is used to access this %s"
 msgstr "Che è usato per accedere a questo %s"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:559
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:577
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:556
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:574
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:194
 msgid "Width"
 msgstr "Larghezza"
@@ -13306,7 +13296,7 @@ msgstr "qualsiasi"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:89
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:104
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:142
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1798
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1786
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:83
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:48
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:53
@@ -13340,8 +13330,8 @@ msgstr ""
 msgid "bridged"
 msgstr "in bridge"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:981
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1245
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:978
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1242
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:35
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:99
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:31
@@ -13403,7 +13393,7 @@ msgstr "giorno"
 msgid "default: Use the configuration options above (APN, IP Type, ...)."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1171
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1159
 msgid "disable"
 msgstr "disattiva"
 
@@ -13427,12 +13417,12 @@ msgstr "disattivato"
 msgid "distribute traffic according to port load"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:753
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:822
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:750
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:819
 msgid "driver default"
 msgstr "predefinito del driver"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1239
 msgid "driver default (%s)"
 msgstr "predefinito del driver (%s)"
 
@@ -13477,8 +13467,8 @@ msgstr "imponi"
 msgid "forced"
 msgstr "forzato"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:919
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1031
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:916
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1028
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:61
 msgid "forward"
 msgstr "inoltro"
@@ -13497,7 +13487,7 @@ msgstr "half-duplex"
 msgid "hexadecimal encoded value"
 msgstr "valore in codifica esadecimale"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2584
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2572
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:411
 msgid "hidden"
 msgstr "nascosto"
@@ -13527,8 +13517,8 @@ msgstr ""
 msgid "infinite (lease does not expire)"
 msgstr "infinito (il lease non scade)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:903
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1027
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:900
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1024
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "input"
 msgstr "input"
@@ -13563,7 +13553,7 @@ msgstr ""
 msgid "managed config (M)"
 msgstr "configurazione gestita (M)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1965
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1953
 msgid "medium security"
 msgstr "sicurezza media"
 
@@ -13576,7 +13566,7 @@ msgctxt "nft unit"
 msgid "minute"
 msgstr "minuto"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2154
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2142
 msgid "minutes"
 msgstr "minuti"
 
@@ -13594,7 +13584,7 @@ msgstr "no"
 msgid "no link"
 msgstr "non collegata"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1239
 msgid "no override"
 msgstr "nessun override"
 
@@ -13635,7 +13625,7 @@ msgstr "spento"
 msgid "on available prefix"
 msgstr "su prefisso disponibile"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1966
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1954
 msgid "open network"
 msgstr "rete aperta"
 
@@ -13643,7 +13633,7 @@ msgstr "rete aperta"
 msgid "other config (O)"
 msgstr "altra configurazione (O)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:903
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:900
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "output"
 msgstr "output"
@@ -13675,7 +13665,7 @@ msgstr "valore intero positivo"
 msgid "random"
 msgstr "casuale"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1252
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1240
 msgid "randomly generated"
 msgstr "generato casualmente"
 
@@ -13697,7 +13687,7 @@ msgstr "modalità relay"
 msgid "routed"
 msgstr "instradato"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
 msgid "sec"
 msgstr "sec"
 
@@ -13718,7 +13708,7 @@ msgstr "livello di log sstpc"
 msgid "stderr"
 msgstr "stderr"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1964
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1952
 msgid "strong security"
 msgstr "sicurezza robusta"
 
@@ -13740,7 +13730,7 @@ msgid ""
 "to. Used only when the VXLAN device is in external or collect metadata mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2137
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2125
 msgid "time units (TUs / 1.024 ms) [1000-65535]"
 msgstr "unità di tempo (UT / 1.024 ms) [1000-65535]"
 
@@ -13763,7 +13753,7 @@ msgstr ""
 msgid "unique value"
 msgstr "valore unico"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:768
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:765
 msgid "unknown"
 msgstr "sconosciuto"
 
@@ -13779,13 +13769,13 @@ msgid "unlimited"
 msgstr "illimitato"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4214
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:910
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:972
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1209
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1236
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1272
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1309
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1419
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:907
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:969
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1206
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1233
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1269
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1306
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1416
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:38
 msgid "unspecified"
@@ -14007,7 +13997,7 @@ msgstr "valore di almeno %d caratteri"
 msgid "value with at most %d characters"
 msgstr "valore di massimo %d caratteri"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1966
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1954
 msgid "weak security"
 msgstr "sicurezza debole"
 
