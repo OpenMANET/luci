@@ -248,9 +248,18 @@ var CBIWifiFrequencyValue = form.Value.extend({
 		elem.dataset.country = country;
 	},
 
+	isEuS1gMesh: function(elem) {
+		return S1G_AUTO_ONLY_COUNTRIES.has(this.s1gCountry(elem)) &&
+			uci.sections('wireless', 'wifi-iface').some(iface =>
+				iface.device === elem.dataset.device && iface.mode === 'mesh' && iface.disabled !== '1');
+	},
+
 	updateS1gWidths: function(elem) {
 		var s1gWidthEl = elem.querySelector('.s1g-width');
 		var s1gWidths = Array.from((new Set(Object.values(this.halowChannelMap[this.s1gCountry(elem)]).map(ch => ch.bw))).keys());
+		// The duty-cycled EU mesh integration accepts only 1 MHz channels.
+		if (this.isEuS1gMesh(elem))
+			s1gWidths = s1gWidths.filter(width => width === '1');
 
 		s1gWidths.sort((a, b) => Number(b) - Number(a));
 		var s1gWidthsValues = [];
@@ -354,10 +363,11 @@ var CBIWifiFrequencyValue = form.Value.extend({
 		var s1gWidth = elem.querySelector('.s1g-width')?.value;
 		if (s1gWidth) {
 			const country = this.s1gCountry(elem);
-			const hasAcs = L.hasSystemFeature('hostapd_s1g', 'acs') && !this.disableACS;
+			const euMesh = this.isEuS1gMesh(elem);
+			const hasAcs = L.hasSystemFeature('hostapd_s1g', 'acs') && !this.disableACS && !euMesh;
 			const channelValues = hasAcs ? [ 'auto', 'auto', true ] : [];
 			const chanList = [];
-			if (!S1G_AUTO_ONLY_COUNTRIES.has(country)) {
+			if (!S1G_AUTO_ONLY_COUNTRIES.has(country) || euMesh) {
 				for (const chanInfo of Object.values(this.halowChannelMap[country])) {
 					if (chanInfo.bw === s1gWidth) {
 						channelValues.push(chanInfo.s1g_chan, this.formatChannel(chanInfo.s1g_chan, chanInfo.centre_freq_mhz), true);
@@ -368,7 +378,7 @@ var CBIWifiFrequencyValue = form.Value.extend({
 
 			this.setValues(chanEl, channelValues, true);
 
-			if (this.halowChannelMap[country][existingChannel]) {
+			if (chanList.includes(existingChannel)) {
 				// i.e. after we've initially created the input widget, set the channel
 				// to whatever is in UCI as long as that channel is in the channel map.
 				chanEl.value = existingChannel;
@@ -401,13 +411,16 @@ var CBIWifiFrequencyValue = form.Value.extend({
 		    type = uci.get('wireless', section_id, 'type');
 
 		if (type === 'morse') {
+			elem.dataset.device = section_id;
 			this.updateS1gCountry(elem, this.halowChannelMap[country] ? country : DEFAULT_S1G_COUNTRY);
 			this.updateS1gWidths(elem);
 
 			// If we have an existing channel, set the bw appropriately
 			// and do _not_ trigger change events (it's a load!).
 			const bw = this.halowChannelMap[country]?.[chval]?.bw;
-			if (bw) {
+			if (this.isEuS1gMesh(elem)) {
+				s1gWidth.value = '1';
+			} else if (bw) {
 				s1gWidth.value = bw;
 			} else if (s1gchanbwval) {
 				s1gWidth.value = s1gchanbwval;
