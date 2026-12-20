@@ -280,6 +280,28 @@ async function loadOpClasses() {
 	return new S1GOpClasses(await getCSV('halow-opclasses.csv'));
 }
 
+/**
+ * OpenMANET: country_code -> s1g_chan -> channel row (with bw, s1g_chan,
+ * centre_freq_mhz, ...), as OpenMANET 1.9's halow.js returned it.
+ * luci-app-ekhwizards' landing page uses it to list the countries and pick
+ * a channel. Each country uses its default channelization (as
+ * WifiFrequencyValue does when s1g_chzn is unset), so channel numbers that
+ * exist in more than one channelization (AU) are not mixed up.
+ */
+async function loadChannelMap() {
+	const channels = await loadChannels();
+	const channelMap = {};
+
+	for (const countryCode of channels.getCountryCodes()) {
+		const map = channels.getMap(countryCode);
+
+		if (map)
+			channelMap[countryCode] = map;
+	}
+
+	return channelMap;
+}
+
 const csvPromises = {};
 
 /**
@@ -307,6 +329,7 @@ async function getCSV(filename) {
 
 return L.Class.extend({
 	loadChannels,
+	loadChannelMap,
 	loadOpClasses,
 	isDisabledMeshCountry
 });
