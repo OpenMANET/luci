@@ -46,7 +46,7 @@ msgstr "15 nóim: %.2f"
 msgid "5 min: %.2f"
 msgstr "5 nóim: %.2f"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:323
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:328
 msgid "Active"
 msgstr "Gníomhach"
 
@@ -58,16 +58,16 @@ msgstr "Léasanna gníomhacha"
 msgid "Architecture"
 msgstr "Ailtireacht"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:341
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:346
 msgid "BSSID"
 msgstr "BSSID"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:218
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:373
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:378
 msgid "Band"
 msgstr "Banna"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:335
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:340
 msgid "Bitrate"
 msgstr "Ráta Giotáin"
 
@@ -90,7 +90,7 @@ msgstr "Úsáid an LAP"
 msgid "Cached"
 msgstr "Taiscthe"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:329
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:334
 msgid "Channel"
 msgstr "Cainéal"
 
@@ -104,7 +104,7 @@ msgstr "Ag bailiú sonraí..."
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/10_router.js:204
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:169
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:221
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:419
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:424
 msgid "Connected"
 msgstr "Ceangailte"
 
@@ -130,7 +130,7 @@ msgstr "Deais"
 msgid "Detail tabs"
 msgstr "Cluaisíní sonraí"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:353
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:358
 msgid "Devices Connected"
 msgstr "Gléasanna Ceangailte"
 
@@ -142,7 +142,7 @@ msgstr "Gléasanna Ceangailte"
 msgid "Down."
 msgstr "Síos."
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:347
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:352
 msgid "Encryption"
 msgstr "Criptiú"
 
@@ -150,7 +150,7 @@ msgstr "Criptiú"
 msgid "Firmware Version"
 msgstr "Leagan Dochtearraí"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:272
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:277
 msgid "GHz"
 msgstr "GHz"
 
@@ -188,13 +188,13 @@ msgstr "Deonaigh rochtain ar thaispeántas stádais gan sreang"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/20_lan.js:47
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:215
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:379
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:384
 msgid "Hostname"
 msgstr "Ainm óstach"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/20_lan.js:47
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:216
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:385
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:390
 msgid "IP Address"
 msgstr "Seoladh IP"
 
@@ -264,7 +264,7 @@ msgstr "Am Áitiúil"
 msgid "MAC"
 msgstr "MAC"
 
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:337
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:342
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/lib/charts.js:25
 msgid "Mbit/s"
 msgstr "Mbit/s"
@@ -331,8 +331,8 @@ msgid "Resources"
 msgstr "Acmhainní"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:217
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:317
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:391
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:322
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:396
 msgid "SSID"
 msgstr "SSID"
 
@@ -346,7 +346,7 @@ msgstr "Comhartha"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:35
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:96
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:397
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:402
 msgid "Signal Strength"
 msgstr "Neart Comhartha"
 
@@ -384,7 +384,7 @@ msgid "Total"
 msgstr "Iomlán"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:160
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:408
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:413
 msgid "Transferred"
 msgstr "Aistrithe"
 
@@ -430,7 +430,7 @@ msgstr "Dáileadh cliant gan sreang"
 
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:33
 #: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:70
-#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:288
+#: modules/luci-mod-dashboard/htdocs/luci-static/resources/view/dashboard/include/30_wifi.js:293
 msgid "Wireless clients"
 msgstr "Cliaint gan sreang"
 

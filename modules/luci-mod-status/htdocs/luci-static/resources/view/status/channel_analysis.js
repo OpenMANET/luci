@@ -253,7 +253,8 @@ return view.extend({
 				scanCache[res.bssid].data.stale = false;
 			}
 
-			if (band + 'g' == radio.dev.get('band')) {
+			if (band + 'g' == radio.dev.get('band') ||
+			    (band == '900' && radio.dev.get('band') == 's1g')) {
 				if (scanCache[local_wifi.bssid] == null)
 					scanCache[local_wifi.bssid] = {};
 
@@ -376,6 +377,29 @@ return view.extend({
 						res.channel_width = "160 MHz";
 						chan_width = 16;
 					}
+				}
+
+				if (res.he_operation?.channel_width > 20) {
+					center_channels[0] = res.he_operation.center_freq_1;
+					chan_width = res.he_operation.channel_width / 10;
+					switch (res.he_operation.channel_width) {
+						case 40:
+							res.channel_width = "40 MHz";
+							break;
+						case 80:
+							res.channel_width = "80 MHz";
+							break;
+						case 160:
+							res.channel_width = "160 MHz";
+							center_channels.push(res.he_operation.center_freq_2);
+							break;
+					}
+				}
+
+				if (res.eht_operation?.channel_width == 320) {
+					chan_width = 32;
+					res.channel_width = "320 MHz";
+					center_channels.push(res.eht_operation.center_freq_2);
 				}
 
 				if (res.s1g_operation != null) {

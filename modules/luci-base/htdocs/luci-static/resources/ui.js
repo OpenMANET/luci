@@ -3375,7 +3375,7 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 			return this.selectDirectory(path, ev)
 				.then(fileList => {
 				const fileStat = fileList.find(file => file.name === filename);
-				if(fileStat) {
+				if(fileStat && !this.options.browser) {
 					this.selectFile(uploadedFilePath, fileStat, ev)
 				}
 			});
@@ -3673,7 +3673,7 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 		if (fileStat == null || fileStat.type == "directory") {
 			return this.selectDirectory(path, ev);
 		}
-		else {
+		else if (!this.options.browser) {
 			this.selectFile(path, fileStat);
 		}
 	},

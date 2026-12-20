@@ -247,8 +247,13 @@ return baseclass.extend({
 	},
 
 	frequencyBand(frequency) {
-		const freq = Number(frequency);
+		let freq = Number(frequency);
 		let band = null;
+
+		// getFrequency() gives MHz below 1 GHz (HaLow) and GHz above;
+		// the same test as getFrequencyUnit() tells them apart.
+		if (freq > 500)
+			freq /= 1000;
 
 		// Wi-Fi frequency band boundaries (GHz):
 		// - Sub-1 GHz: < 1 GHz (NL80211_BAND_S1GHZ, covers 802.11ah HaLow / 802.11af)

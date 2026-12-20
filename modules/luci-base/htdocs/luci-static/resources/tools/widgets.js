@@ -135,7 +135,7 @@ var CBIWifiFrequencyValue = form.Value.extend({
 			this.channels = {
 				'2g': (L.hasSystemFeature('hostapd', 'acs') && !this.disableACS) ? [ 'auto', 'auto', true ] : [],
 				'5g': (L.hasSystemFeature('hostapd', 'acs')  && !this.disableACS) ? [ 'auto', 'auto', true ] : [],
-				'6g': [],
+				'6g': (L.hasSystemFeature('hostapd', 'acs') && !this.disableACS) ? [ 'auto', 'auto', true ] : [],
 				'60g': [],
 				// ACS is enabled for native S1G if it's NOT using our native morse driver
 				// This is not used by our default morse driver
@@ -163,6 +163,8 @@ var CBIWifiFrequencyValue = form.Value.extend({
 				return;
 			}
 
+			this.indoorChannels = {};
+
 			for (var i = 0; i < data[1].length; i++) {
 				var band;
 
@@ -186,6 +188,9 @@ var CBIWifiFrequencyValue = form.Value.extend({
 					this.formatChannel(data[1][i].channel, center_mhz),
 					!data[1][i].restricted
 				);
+
+				if (L.toArray(data[1][i].flags).indexOf('indoor_only') > -1)
+					(this.indoorChannels[band] ??= new Set()).add(String(data[1][i].channel));
 			}
 
 			var hwmodelist = L.toArray(data[0] ? data[0].getHWModes() : null)
@@ -196,7 +201,8 @@ var CBIWifiFrequencyValue = form.Value.extend({
 				'ah', 'AH', hwmodelist.ah,
 				'n', 'N', hwmodelist.n,
 				'ac', 'AC', hwmodelist.ac,
-				'ax', 'AX', hwmodelist.ax
+				'ax', 'AX', hwmodelist.ax,
+				'be', 'BE', L.hasSystemFeature('hostapd', '11be') && hwmodelist.be
 			];
 
 			var htmodelist = L.toArray(data[0] ? data[0].getHTModes() : null)
@@ -219,6 +225,13 @@ var CBIWifiFrequencyValue = form.Value.extend({
 					'HE40', '40 MHz', htmodelist.HE40,
 					'HE80', '80 MHz', htmodelist.HE80,
 					'HE160', '160 MHz', htmodelist.HE160
+				],
+				'be': [
+					'EHT20', '20 MHz', htmodelist.EHT20,
+					'EHT40', '40 MHz', htmodelist.EHT40,
+					'EHT80', '80 MHz', htmodelist.EHT80,
+					'EHT160', '160 MHz', htmodelist.EHT160,
+					'EHT320', '320 MHz', htmodelist.EHT320
 				],
 				// S1G doesn’t have HT modes, but we use this for the width. This is not used by the morse driver.
 				'ah': [
@@ -246,7 +259,13 @@ var CBIWifiFrequencyValue = form.Value.extend({
 				],
 				'ax': [
 					'2g', '2.4 GHz', this.channels['2g'].length > 3,
-					'5g', '5 GHz', this.channels['5g'].length > 3
+					'5g', '5 GHz', this.channels['5g'].length > 3,
+					'6g', '6 GHz', this.channels['6g'].length > 3
+				],
+				'be': [
+					'2g', '2.4 GHz', this.channels['2g'].length > 3,
+					'5g', '5 GHz', this.channels['5g'].length > 3,
+					'6g', '6 GHz', this.channels['6g'].length > 3
 				],
 				'ah': [
 					's1g', '< 1GHz', this.channels['s1g'].length > 0
@@ -322,6 +341,8 @@ var CBIWifiFrequencyValue = form.Value.extend({
 	toggleWifiMode: function(elem) {
 		this.updateWifiHTMode(elem);
 		this.updateWifiBand(elem);
+		this.updateWifiChannel(elem);
+		this.checkWifiChannelRestriction(elem);
 
 		this.map.checkDepends();
 	},
@@ -332,6 +353,7 @@ var CBIWifiFrequencyValue = form.Value.extend({
 	},
 
 	toggleWifiS1gChannel: function(elem) {
+		this.checkWifiChannelRestriction(elem);
 		this.updateS1gPrimChanWidths(elem);
 		this.toggleWifiS1gPrimChanWidth(elem);
 	},
@@ -344,8 +366,20 @@ var CBIWifiFrequencyValue = form.Value.extend({
 
 	toggleWifiBand: function(elem) {
 		this.updateWifiChannel(elem);
+		this.checkWifiChannelRestriction(elem);
 
 		this.map.checkDepends();
+	},
+
+	// Show a warning when the selected channel is indoor-only.
+	checkWifiChannelRestriction: function(elem) {
+		var band = elem.querySelector('.band');
+		var chan = elem.querySelector('.channel');
+		var restricted_chan = elem.querySelector('.restricted_channel');
+		var indoor = this.indoorChannels ? this.indoorChannels[band.value] : null;
+
+		if (restricted_chan)
+			restricted_chan.style.display = (indoor && indoor.has(chan.value)) ? '' : 'none';
 	},
 
 	updateS1gCountry: function(elem, country) {
@@ -533,6 +567,8 @@ var CBIWifiFrequencyValue = form.Value.extend({
 
 		if (this.isNativeS1G(section_id))
 			mode.value = 'ah';
+		else if (/EHT20|EHT40|EHT80|EHT160|EHT320/.test(htval))
+			mode.value = 'be';
 		else if (/HE20|HE40|HE80|HE160/.test(htval))
 			mode.value = 'ax';
 		else if (/VHT20|VHT40|VHT80|VHT160/.test(htval))
@@ -564,6 +600,8 @@ var CBIWifiFrequencyValue = form.Value.extend({
 		bwdt.value = this.isNativeS1G(section_id) ? s1goperchwidth : htval;
 		chan.value = chval || (chan.options[0] ? chan.options[0].value : 'auto');
 
+		this.checkWifiChannelRestriction(elem);
+
 		return elem;
 	},
 
@@ -575,6 +613,9 @@ var CBIWifiFrequencyValue = form.Value.extend({
 		var elem = E('div', {id: this.cbid(section_id)});
 
 		dom.content(elem, [
+			E('div', { 'class' : 'restricted_channel', 'style': 'display:none'}, [
+				E('div', {'class': 'cbi-button alert-message warning disabled'}, _('Indoor Only Channel Selected'))
+			]),
 			E('label', { 'style': 'float:left; margin-right:3px; display:none;' }, [
 				_('Mode'), E('br'),
 				E('select', {

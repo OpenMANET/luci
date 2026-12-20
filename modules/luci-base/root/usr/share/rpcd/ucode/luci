@@ -274,10 +274,11 @@ const methods = {
 				for (let suffix in ['', '_s1g']) {
 					if (access(`/usr/sbin/${hostap_binary}${suffix}`)) {
 						const feature_group = replace(hostap_binary, '_', '') + suffix;
-						result[feature_group] = { cli: access(`${hostap_binary}_cli{$suffix}`) == true };
+						const cli_binary = (hostap_binary == 'hostapd') ? 'hostapd_cli' : 'wpa_cli';
+						result[feature_group] = { cli: access(`/usr/sbin/${cli_binary}${suffix}`) == true };
 
 						for (let feature in wifi_features)
-							result[feature_group][feature] = system(`${hostap_binary}${suffix} -v${feature} >/dev/null 2>/dev/null`) == 0;
+							result[feature_group][feature] = system(`/usr/sbin/${hostap_binary}${suffix} -v${feature} >/dev/null 2>/dev/null`) == 0;
 					}
 				}
 			}

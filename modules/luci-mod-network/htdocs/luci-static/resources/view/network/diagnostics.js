@@ -302,14 +302,24 @@ return view.extend({
 		output.style.display = 'none';
 
 		var [exec, ...args] = this.getCommandLine(tab);
+		var cancelled = false;
 
 		try {
-			const res = await Promise.race([cancelPromise, fs.exec(exec, args)]);
+			// Show the output while the command runs (upstream 851a32f0);
+			// stderr is merged into it. After Stop, ignore further output.
+			const res = await Promise.race([cancelPromise, fs.exec_direct(exec, args, 'text', false, true, (ev) => {
+				if (cancelled)
+					return;
+
+				output.textContent = ev.target.response;
+				output.style.display = '';
+			})]);
 			if (res === ui.CANCEL) {
+				cancelled = true;
 				return;
 			}
 
-			dom.content(output, [ res.stdout || '', res.stderr || '' ]);
+			output.textContent = res;
 			output.style.display = '';
 		} catch (err) {
 			ui.addNotification(null, E('p', [ err ]));

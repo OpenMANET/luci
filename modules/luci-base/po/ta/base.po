@@ -120,16 +120,16 @@ msgstr "( %d நிமிட சாளரம், %d இரண்டாவது 
 msgid "(Max 1h == 3600)"
 msgstr "(அதிகபட்சம் 1H == 3600)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1013
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1019
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1156
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1180
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1054
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1060
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1197
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1221
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:88
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:91
 msgid "(empty)"
 msgstr "(காலியாக)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1356
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1397
 #: modules/luci-compat/luasrc/view/cbi/network_netinfo.htm:23
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:58
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:344
@@ -145,7 +145,7 @@ msgstr "+ %d மேலும்"
 msgid "-- Additional Field --"
 msgstr "-கூடுதல் புலம்-"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1832
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1839
 msgid "-- Not set --"
 msgstr ""
 
@@ -188,11 +188,11 @@ msgctxt "sstp log level value"
 msgid "0"
 msgstr "0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
 msgid "0 = not using RSSI threshold"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1763
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1770
 msgid "0 = not using RSSI threshold, 1 = do not change driver default"
 msgstr "0 = RSSI வாசலைப் பயன்படுத்தவில்லை, 1 = இயக்கி இயல்புநிலையை மாற்ற வேண்டாம்"
 
@@ -402,11 +402,11 @@ msgctxt "sstp log level value"
 msgid "4"
 msgstr "4"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2819
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2887
 msgid "4-character hexadecimal ID"
 msgstr "4-எழுத்து எக்சாடெசிமல் ஐடி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1466
 msgid "4.3V VFEM"
 msgstr ""
 
@@ -437,7 +437,7 @@ msgstr "5 நிமிட சுமை:"
 msgid "5m (5 minutes)"
 msgstr "5 மீ (5 நிமிடங்கள்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2848
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2916
 msgid "6-octet identifier as a hex string - no colons"
 msgstr "6 -ஆக்டெட் அடையாளங்காட்டி ஒரு ஃச் சரமாக - கொலோன்கள் இல்லை"
 
@@ -447,51 +447,51 @@ msgstr "6 -ஆக்டெட் அடையாளங்காட்டி ஒ�
 msgid "7d (7 days)"
 msgstr "7 டி (7 நாட்கள்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2871
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2939
 msgid "802.11k RRM"
 msgstr "802.11K RRM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2880
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2948
 msgid "802.11k: Enable beacon report via radio measurements."
 msgstr "802.11 கே: ரேடியோ அளவீடுகள் வழியாக பெக்கான் அறிக்கையை இயக்கவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2944
 msgid "802.11k: Enable neighbor report via radio measurements."
 msgstr "802.11 கே: ரேடியோ அளவீடுகள் வழியாக அண்டை அறிக்கையை இயக்கவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2808
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
 msgid "802.11r Fast Transition"
 msgstr "802.11 ஆர் வேகமான மாற்றம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1537
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1544
 msgid "802.11s? Install mesh wpad"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1745
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1752
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1844
 msgid "802.11v: BSS Max Idle. Units: seconds."
 msgstr "802.11 வி: பிஎச்எச் மேக்ச் சும்மா. அலகுகள்: விநாடிகள்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2906
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2974
 msgid "802.11v: Basic Service Set (BSS) transition management."
 msgstr "802.11 வி: அடிப்படை பணி தொகுப்பு (பிஎச்எச்) மாற்றம் மேலாண்மை."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2895
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2963
 msgid "802.11v: Local Time Zone Advertisement in management frames."
 msgstr "802.11 வி: மேலாண்மை பிரேம்களில் உள்ளக நேர மண்டல விளம்பரம்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2978
 msgid ""
 "802.11v: Proxy ARP enables non-AP STA to remain in power-save for longer."
 msgstr ""
 "802.11 வி: பதிலாள் ஏஆர்பி ஏபி அல்லாத எச்.டி.ஏவை நீண்ட நேரம் ஆற்றல் சேமிப்பில் இருக்க "
 "உதவுகிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2886
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2954
 msgid "802.11v: Time Advertisement in management frames."
 msgstr "802.11 வி: மேலாண்மை பிரேம்களில் நேர விளம்பரம்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2899
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2967
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode (extended sleep mode "
 "for stations)."
@@ -499,7 +499,7 @@ msgstr ""
 "802.11 வி: வயர்லெச் பிணையம் மேனேச்மென்ட் (டபிள்யூ.என்.எம்) தூக்க முறை (நிலையங்களுக்கான "
 "நீட்டிக்கப்பட்ட தூக்க முறை)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2971
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode Fixes: Prevents "
 "reinstallation attacks."
@@ -507,28 +507,28 @@ msgstr ""
 "802.11 வி: வயர்லெச் பிணையம் மேனேச்மென்ட் (WNM) தூக்க முறை திருத்தங்கள்: மீண்டும் நிறுவும் "
 "தாக்குதல்களைத் தடுக்கிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3049
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3173
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3117
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3262
 msgid "802.11w Association SA Query maximum timeout"
 msgstr "802.11W அசோசியேசன் ச வினவல் அதிகபட்ச நேரம் முடிந்தது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3056
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3180
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3269
 msgid "802.11w Association SA Query retry timeout"
 msgstr "802.11W அசோசியேசன் ச வினவல் மீண்டும் நேரம் முடிந்தது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3030
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3154
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3098
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3243
 msgid "802.11w Management Frame Protection"
 msgstr "802.11W மேலாண்மை பிரேம் பாதுகாப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3049
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3173
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3117
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3262
 msgid "802.11w maximum timeout"
 msgstr "802.11W அதிகபட்ச நேரம் முடிந்தது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3056
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3180
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3269
 msgid "802.11w retry timeout"
 msgstr "802.11W நேரத்தை மீண்டும் முயற்சிக்கவும்"
 
@@ -548,11 +548,11 @@ msgstr ""
 msgid "; invalid MAC:"
 msgstr "; தவறான மேக்:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1575
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1582
 msgid "<abbr title=\"Basic Service Set Identifier\">BSSID</abbr>"
 msgstr "<abbr title=\"அடிப்படை பணி தொகுப்பு அடையாளங்காட்டி\">BSSID</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1565
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1572
 msgid "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "<abbr title= \"விரிவாக்கப்பட்ட பணி தொகுப்பு அடையாளங்காட்டி\">ESSID</abbr>"
 
@@ -739,7 +739,7 @@ msgstr ""
 "மாற்றுப்பெயர்கள் உள்ளக (255), மெயின் (254) மற்றும் இயல்புநிலை (253) ஆகியவை "
 "செல்லுபடியாகும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1275
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
 msgid ""
 "A quality improvement percentage for a channel to be considered \"better\""
 msgstr ""
@@ -830,7 +830,7 @@ msgstr "ADSL2+ (G.992.5) இணைப்பு b"
 msgid "ADSL2+ (G.992.5) Annex M"
 msgstr "ADSL2+ (G.992.5) இணைப்பு மீ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1444
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1451
 msgid "AMPDU"
 msgstr ""
 
@@ -879,7 +879,7 @@ msgstr "ARP போக்குவரத்து அட்டவணை \"%h\""
 msgid "ARP validation policy"
 msgstr "ARP சரிபார்ப்பு கொள்கை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
 msgid ""
 "ARP, IPv4 and IPv6 (even 802.1Q) with multicast destination MACs are unicast "
 "to the STA MAC address. Note: This is not Directed Multicast Service (DMS) "
@@ -926,9 +926,9 @@ msgstr "ஏடிஎம் சாதன எண்"
 msgid "Absent"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1163
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1562
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1566
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1204
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1603
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1607
 msgid "Absent Interface"
 msgstr "இல்லாத இடைமுகம்"
 
@@ -964,9 +964,9 @@ msgid "Access Concentrator"
 msgstr "அணுகல் செறிவு"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3979
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1538
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1661
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1778
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1545
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1668
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1785
 msgid "Access Point"
 msgstr "அணுகல் புள்ளி"
 
@@ -1042,7 +1042,7 @@ msgid "Active peers"
 msgstr "செயலில் உள்ள சகாக்கள்"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3980
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1540
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1547
 #: protocols/luci-proto-hnet/htdocs/luci-static/resources/protocol/hnet.js:23
 msgid "Ad-Hoc"
 msgstr "To-this"
@@ -1265,7 +1265,7 @@ msgstr "நிர்வாகம்"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:42
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:135
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1157
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1530
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1537
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:220
 msgid "Advanced Settings"
 msgstr "மேம்பட்ட அமைப்புகள்"
@@ -1274,13 +1274,13 @@ msgstr "மேம்பட்ட அமைப்புகள்"
 msgid "Advanced device options"
 msgstr "மேம்பட்ட சாதன விருப்பங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1951
 msgid ""
 "Advertise that this mesh station has access to a broader network beyond the "
 "MBSS"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3155
 msgid ""
 "Advertise the GCMP-256 pairwise cipher. Mandatory for Wi-Fi 7 (EHT) and "
 "recommended otherwise, but some clients and chipsets fail to associate when "
@@ -1288,7 +1288,7 @@ msgid ""
 "(EHT) radio, disabled otherwise."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3070
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3159
 msgid ""
 "Advertise the SAE-EXT-KEY AKM (SAE using a group-dependent hash). Mandatory "
 "for Wi-Fi 7 (EHT) and recommended otherwise, but some clients misbehave when "
@@ -1333,7 +1333,7 @@ msgstr "திரட்டல் துறைமுகங்கள்"
 msgid "Alert"
 msgstr "விழிப்புணர்வு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1261
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1268
 msgid "Algorithm"
 msgstr ""
 
@@ -1395,7 +1395,7 @@ msgid "Allow <abbr title=\"Secure Shell\">SSH</abbr> password authentication"
 msgstr ""
 "<abbr title=\"பாதுகாப்பான செல்\">SSH</abbr> கடவுச்சொல் அங்கீகாரத்தை அனுமதிக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1755
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1762
 msgid "Allow AP mode to disconnect STAs based on low ACK condition"
 msgstr ""
 "குறைந்த ACK நிலையின் அடிப்படையில் STA களைத் துண்டிக்க AP பயன்முறையை அனுமதிக்கவும்"
@@ -1408,7 +1408,7 @@ msgstr ""
 "Yggdrasil துள்ளி சரியான கேட்கும் முகவரி மற்றும் சீரற்ற துறைமுகம் தானாக Yggdrasil ஐ "
 "உள்ளமைக்க அனுமதிக்கவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1644
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1651
 msgid "Allow all except listed"
 msgstr "பட்டியலிடப்பட்ட அனைத்தையும் அனுமதிக்கவும்"
 
@@ -1420,7 +1420,7 @@ msgstr "மரபு பயன்பாடுகளுக்கு முழு 
 msgid "Allow legacy 802.11b rates"
 msgstr "மரபு 802.11 பி விகிதங்களை அனுமதிக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1643
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1650
 msgid "Allow listed only"
 msgstr "பட்டியலிடப்பட்டதை மட்டுமே அனுமதிக்கவும்"
 
@@ -1566,7 +1566,7 @@ msgstr ""
 "முன்னொட்டு அல்லது இயல்புநிலை பாதை இருக்கிறதா என்பதைப் பொருட்படுத்தாமல் இந்த சாதனத்தை "
 "இயல்புநிலை திசைவி என்று அறிவிக்கவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3022
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3090
 msgid "Anonymous Identity"
 msgstr "அநாமதேய அடையாளம்"
 
@@ -1588,9 +1588,9 @@ msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "எந்த பாக்கெட்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:980
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1070
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1092
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1021
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1111
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1133
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:60
 msgid "Any zone"
 msgstr "எந்த மண்டலம்"
@@ -1651,7 +1651,7 @@ msgstr ""
 "இந்த இடைமுகத்திற்கு இந்த எக்சாடெசிமல் சப் ப்ரெஃபிக்ச் ஐடியைப் பயன்படுத்தி முன்னொட்டு "
 "பகுதிகளை ஒதுக்குங்கள்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3664
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3753
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:405
 msgid "Associated Stations"
 msgstr "தொடர்புடைய நிலையங்கள்"
@@ -1682,6 +1682,11 @@ msgstr ""
 msgid "Attempt to enable configured mount points for attached devices"
 msgstr "இணைக்கப்பட்ட சாதனங்களுக்கான கட்டமைக்கப்பட்ட மவுண்ட் புள்ளிகளை இயக்க முயற்சி"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2734
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2741
+msgid "Attributes to add/replace in each request."
+msgstr "ஒவ்வொரு கோரிக்கையிலும் சேர்க்க/மாற்றுவதற்கான பண்புக்கூறுகள்."
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:38
 msgid "Auth"
 msgstr "ஏற்பு"
@@ -1695,8 +1700,8 @@ msgstr "அங்கீகார குழு"
 msgid "Auth Priv"
 msgstr "அங்கீகார தனியுரிமை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2962
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3116
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3030
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3205
 msgid "Authentication"
 msgstr "ஏற்பு"
 
@@ -1804,7 +1809,7 @@ msgstr "Avahi ipv4ll"
 msgid "Available"
 msgstr "கிடைக்கிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1910
 msgid "Available B.A.T.M.A.N. networks are: %s"
 msgstr ""
 
@@ -1840,18 +1845,18 @@ msgstr "பி 43 + பி 43 ஃச் + எஃப் 43"
 msgid "BR / DMR / AFTR"
 msgstr "Br / dmr / aftr"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1830
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1837
 msgid "BSS Color"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2906
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2974
 msgid "BSS Transition"
 msgstr "பிஎச்எச் மாற்றம்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:651
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:677
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3216
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:502
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3305
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:526
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:162
 msgid "BSSID"
 msgstr "பி.எச்.ஐ.டி"
@@ -1865,7 +1870,7 @@ msgstr "கண்ணோட்டத்திற்குத் திரும�
 msgid "Back to peer configuration"
 msgstr "பியர் உள்ளமைவுக்குத் திரும்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2635
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2652
 msgid "Back to settings"
 msgstr ""
 
@@ -1888,7 +1893,7 @@ msgstr "காப்பு / ஃபிளாச் ஃபார்ம்வே�
 msgid "Backup file list"
 msgstr "காப்புப்பிரதி கோப்பு பட்டியல்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:588
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:629
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:186
 msgid "Band"
 msgstr "பட்டை"
@@ -1943,24 +1948,24 @@ msgstr ""
 "துண்டு துண்டாக இயக்கப்பட்டது மற்றும் பாக்கெட் பொருந்தினால் செயலற்றது, ஆனால் துண்டுகளை "
 "முழுவதுமாக செயலிழக்க முடியும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1769
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1857
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1776
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1864
 msgid "Beacon Interval"
 msgstr "பெக்கான் இடைவெளி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2880
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2948
 msgid "Beacon Report"
 msgstr "பெக்கான் அறிக்கை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2163
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2170
 msgid "Beacon max spread"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2179
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2186
 msgid "Beacon spreading cannot be used with periodic RAW"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1220
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1227
 msgid ""
 "Before disabling this in EU/GB, please check the relevant local regulatory "
 "requirements."
@@ -1980,7 +1985,7 @@ msgstr ""
 msgid "Better"
 msgstr "சிறந்தது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:618
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:628
 msgid "Bidir"
 msgstr ""
 
@@ -2043,7 +2048,7 @@ msgstr ""
 msgid "Bitrate"
 msgstr "பிட்ரேட்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:622
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:632
 msgid "Bitrate (#[KMG][/#])"
 msgstr ""
 
@@ -2051,7 +2056,7 @@ msgstr ""
 msgid "Bitrate (Kbits/sec)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2061
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2068
 msgid "Blacklist timeout"
 msgstr ""
 
@@ -2060,16 +2065,16 @@ msgctxt "footstrap"
 msgid "Blur"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1332
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1339
 msgid "Board"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1292
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1299
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1317
 msgid "Board Configuration File"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1350
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
 msgid "Board Configuration File Info"
 msgstr ""
 
@@ -2163,7 +2168,7 @@ msgstr "உலாவுக…"
 msgid "Buffered"
 msgstr "இடையக"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1333
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1340
 msgid "Build"
 msgstr ""
 
@@ -2246,7 +2251,7 @@ msgstr ""
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:52
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:185
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1411
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3537
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3626
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:155
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:327
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
@@ -2320,28 +2325,28 @@ msgstr "செல் இடம்"
 msgid "Cellular Network"
 msgstr "செல்லுலார் பிணையம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1849
 msgid "Centralised authentication control"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2946
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3014
 msgid "Certificate constraint (Domain)"
 msgstr "சான்றிதழ் கட்டுப்பாடு (டொமைன்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2943
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3011
 msgid "Certificate constraint (SAN)"
 msgstr "சான்றிதழ் கட்டுப்பாடு (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2940
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3008
 msgid "Certificate constraint (Subject)"
 msgstr "சான்றிதழ் கட்டுப்பாடு (பொருள்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2949
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3017
 msgid "Certificate constraint (Wildcard)"
 msgstr "சான்றிதழ் கட்டுப்பாடு (வைல்ட் கார்டு)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2940
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2998
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3008
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
 msgid ""
 "Certificate constraint substring - e.g. /CN=wifi.mycompany.com<br />See "
 "`logread -f` during handshake for actual values"
@@ -2349,8 +2354,8 @@ msgstr ""
 "சான்றிதழ் கட்டுப்பாட்டு அடி மூலக்கூறு - எ.கா. /Cn=wifi.mycompany.com<br /> உண்மையான "
 "மதிப்புகளுக்கு ஏண்ட்சேக்கின் போது `logread -f` ஐப் பார்க்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2946
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3004
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3014
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3072
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (exact match)"
@@ -2358,8 +2363,8 @@ msgstr ""
 "DNS SAN மதிப்புகளுக்கு எதிராக சான்றிதழ் கட்டுப்பாடு (கள்) (கிடைத்தால்) <br /> அல்லது "
 "பொருள் CN (சரியான பொருத்தம்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2949
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3007
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3017
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3075
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (suffix match)"
@@ -2367,8 +2372,8 @@ msgstr ""
 "DNS SAN மதிப்புகளுக்கு எதிராக சான்றிதழ் கட்டுப்பாடு (கள்) (கிடைத்தால்) <br /> அல்லது "
 "பொருள் CN (பின்னொட்டு போட்டி)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2943
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3011
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3069
 msgid ""
 "Certificate constraint(s) via Subject Alternate Name values<br />(supported "
 "attributes: EMAIL, DNS, URI) - e.g. DNS:wifi.mycompany.com"
@@ -2409,35 +2414,35 @@ msgstr "மாற்றங்கள் மாற்றப்பட்டுள�
 msgid "Changes the administrator password for accessing the device"
 msgstr "சாதனத்தை அணுக நிர்வாகி கடவுச்சொல்லை மாற்றுகிறது"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:619
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:660
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:410
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:621
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:679
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3214
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:499
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3303
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:523
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:188
 msgid "Channel"
 msgstr "வாய்க்கால்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:448
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:472
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:153
 msgid "Channel Analysis"
 msgstr "சேனல் பகுப்பாய்வு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1362
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
 msgid "Channel Test"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:500
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:524
 msgid "Channel Width"
 msgstr "சேனல் அகலம்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:600
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:641
 msgid "Channelization"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:599
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:640
 msgid ""
 "Channelization standard; this will affect available channels and hence "
 "interoperability"
@@ -2447,7 +2452,7 @@ msgstr ""
 msgid "Check filesystems before mount"
 msgstr "மவுண்டிற்கு முன் கோப்பு முறைமைகளை சரிபார்க்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3497
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3586
 msgid "Check this option to delete the existing networks from this radio."
 msgstr ""
 "இந்த வானொலியில் இருந்து தற்போதுள்ள நெட்வொர்க்குகளை நீக்க இந்த விருப்பத்தை சரிபார்க்கவும்."
@@ -2461,12 +2466,12 @@ msgstr "காப்பகத்தை சரிபார்க்கிறத�
 msgid "Checking image…"
 msgstr "படத்தை சரிபார்க்கிறது…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1334
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1341
 msgid "Chips"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3189
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3197
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3278
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3286
 msgid "Choose (if empty, default)"
 msgstr ""
 
@@ -2489,7 +2494,7 @@ msgid "Choose mtdblock"
 msgstr "MTDBlock ஐத் தேர்வுசெய்க"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:623
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3527
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3616
 msgid ""
 "Choose the firewall zone you want to assign to this interface. Select "
 "<em>unspecified</em> to remove the interface from the associated zone or "
@@ -2501,7 +2506,7 @@ msgstr ""
 "இணைக்கவும் <em> தனிப்பயன் </em> புலத்தை நிரப்ப <em> குறிப்பிடப்படாத </em> ஐத் "
 "தேர்ந்தெடுக்கவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1578
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1585
 msgid ""
 "Choose the network(s) you want to attach to this wireless interface or fill "
 "out the <em>custom</em> field to define a new network."
@@ -2509,7 +2514,7 @@ msgstr ""
 "இந்த வயர்லெச் இடைமுகத்துடன் நீங்கள் இணைக்க விரும்பும் பிணையத்தை (கள்) தேர்வு செய்யவும் அல்லது "
 "புதிய பிணையத்தை வரையறுக்க <em> தனிப்பயன் </em> புலத்தை நிரப்பவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2270
 msgid "Cipher"
 msgstr "சைஃபர்"
 
@@ -2541,9 +2546,9 @@ msgstr ""
 "(குறிப்பு: இந்த நற்பொருத்தம் நிபுணர்களுக்கானது!)"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3981
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1539
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1662
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1779
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1546
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1669
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1786
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv.js:88
 msgid "Client"
 msgstr "கிளீன்"
@@ -2590,7 +2595,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:64
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:85
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3661
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3750
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:518
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/index.js:27
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:355
@@ -2645,7 +2650,7 @@ msgctxt "footstrap"
 msgid "Compact"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3063
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3152
 msgid ""
 "Complicates key reinstallation attacks on the client side by disabling "
 "retransmission of EAPOL-Key frames that are used to install keys. This "
@@ -2885,7 +2890,7 @@ msgid "Country"
 msgstr "நாடு"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1185
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1216
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1223
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:189
 msgid "Country Code"
 msgstr "நாட்டின் குறியீடு"
@@ -2899,7 +2904,7 @@ msgid "Create"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:623
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3527
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3616
 msgid "Create / Assign firewall-zone"
 msgstr "ஃபயர்வால்-மண்டலத்தை உருவாக்கவும் / ஒதுக்கவும்"
 
@@ -2931,19 +2936,19 @@ msgstr "CRON பதிவு நிலை"
 msgid "Cross Pass (Japan only)"
 msgstr "குறுக்கு பாச் (சப்பான் மட்டும்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2158
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2165
 msgid "Cross slot"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1311
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1300
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1318
 msgid ""
 "Current Board Configuration File. If unset, will default to "
 "bcf_boardtype_xxxx.bin, where xxxx is the board type in OTP, or bcf_default."
 "bin if no OTP bits are set."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:829
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:870
 msgid "Current power"
 msgstr "தற்போதைய ஆற்றல்"
 
@@ -2957,13 +2962,13 @@ msgctxt "nft meta day"
 msgid "Current weekday"
 msgstr "தற்போதைய வார நாள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3187
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3195
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3276
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3284
 msgid "Custom Diffie-Hellman Groups"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1587
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1589
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1628
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1630
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:51
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:82
@@ -2995,15 +3000,15 @@ msgstr ""
 msgid "DAD transmits"
 msgstr "அப்பா கடத்துகிறார்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2728
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2786
 msgid "DAE-Client"
 msgstr "டே-கிளையன்ட்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2733
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2791
 msgid "DAE-Port"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2739
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2797
 msgid "DAE-Secret"
 msgstr "டே-எச் கிரெப்பண்ட்ச்"
 
@@ -3094,7 +3099,7 @@ msgstr "டிஎன்எச் சேவையகங்கள்"
 msgid "DNS query port"
 msgstr "டி.என்.எச் வினவல் துறைமுகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:721
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:731
 msgid "DNS server"
 msgstr ""
 
@@ -3160,8 +3165,8 @@ msgstr "டி.எச்.எல் நிலை"
 msgid "DSL line mode"
 msgstr "டி.எச்.எல் வரி பயன்முறை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1821
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1738
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1828
 msgid "DTIM Interval"
 msgstr "Dytm இடைவெளி"
 
@@ -3323,8 +3328,8 @@ msgstr "கோரிக்கையை நீக்கு தோல்விய�
 msgid "Delete this network"
 msgstr "இந்த பிணையத்தை நீக்கு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1821
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1738
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1828
 msgid "Delivery Traffic Indication Message Interval"
 msgstr "விநியோக போக்குவரத்து அறிகுறி செய்தி இடைவெளி"
 
@@ -3393,13 +3398,13 @@ msgctxt "nft ip dport"
 msgid "Destination port"
 msgstr "இலக்கு துறைமுகம்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:955
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1061
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:996
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1102
 msgid "Destination zone"
 msgstr "இலக்கு மண்டலம்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:963
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1088
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1004
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1129
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:43
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -3472,7 +3477,7 @@ msgstr "சாதனங்கள்"
 msgid "Devices &amp; Ports"
 msgstr "சாதனங்கள் &amp; துறைமுகங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:762
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:772
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:93
 msgid "Diagnostics"
 msgstr "கண்டறிதல்"
@@ -3551,11 +3556,11 @@ msgstr "DNS தேடல்களை முடக்கு"
 msgid "Disable Encryption"
 msgstr "குறியாக்கத்தை முடக்கு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1741
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1748
 msgid "Disable Inactivity Polling"
 msgstr "செயலற்ற வாக்குப்பதிவு முடக்கு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1950
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1957
 msgid "Disable Mesh Path Learning"
 msgstr ""
 
@@ -3571,11 +3576,12 @@ msgstr "இந்த பிணையத்தை முடக்கு"
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1144
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1795
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1195
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1935
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2696
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2887
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3031
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3155
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1942
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2750
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2955
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3099
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3133
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3244
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:14
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:200
@@ -3597,7 +3603,7 @@ msgctxt "Label indicating that WireGuard peer is disabled"
 msgid "Disabled"
 msgstr "முடக்கப்பட்டது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1950
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1957
 msgid ""
 "Disables automatic HWMP path discovery which reduces the control overhead. "
 "Recommended for large fixed mesh networks where self-healing is not critical."
@@ -3607,7 +3613,7 @@ msgstr ""
 msgid "Disables this interface for MPTCP"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1755
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1762
 msgid "Disassociate On Low Acknowledgement"
 msgstr "குறைந்த ஒப்புதலில் பிரித்தல்"
 
@@ -3648,7 +3654,7 @@ msgstr "வட்டு இடம்"
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3927
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4432
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5384
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3239
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3328
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:390
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:54
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:75
@@ -3896,11 +3902,11 @@ msgstr "இரட்டை-அடுக்கு லைட் (RFC6333)"
 msgid "Dump cache on SIGUSR1, include requesting IP."
 msgstr "Sigusr1 இல் கேச் டம்ப், ஐபி கோருவது அடங்கும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2146
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2153
 msgid "Duration (µs)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1376
 msgid "Duty cycle"
 msgstr ""
 
@@ -3908,19 +3914,19 @@ msgstr ""
 msgid "Dynamic <abbr title=\"Dynamic Host Configuration Protocol\">DHCP</abbr>"
 msgstr "மாறும் <abbr title=\"மாறும் புரவலன் உள்ளமைவு நெறிமுறை\">DHCP</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2728
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2786
 msgid "Dynamic Authorization Extension client."
 msgstr "மாறும் அங்கீகார நீட்டிப்பு வாங்கி."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2733
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2791
 msgid "Dynamic Authorization Extension port."
 msgstr "மாறும் அங்கீகார நீட்டிப்பு துறை."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2739
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2797
 msgid "Dynamic Authorization Extension secret."
 msgstr "மாறும் அங்கீகார நீட்டிப்பு மறைபொருள்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1240
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1247
 msgid "Dynamic Channel Selection"
 msgstr ""
 
@@ -3932,7 +3938,7 @@ msgstr "மாறும் சுமை இருப்பு"
 msgid "Dynamic tunnel"
 msgstr "மாறும் சுரங்கப்பாதை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1849
 msgid ""
 "Dynamically adjusts the portion of stations which can send AuthReq messages"
 msgstr ""
@@ -3945,11 +3951,11 @@ msgstr ""
 "வாடிக்கையாளர்களுக்கு DHCP முகவரிகளை மாறும் வகையில் ஒதுக்கவும். முடக்கப்பட்டால், நிலையான "
 "குத்தகைகள் கொண்ட வாடிக்கையாளர்களுக்கு மட்டுமே வழங்கப்படும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2723
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "E.g. <code>br-vlan</code> or <code>brvlan</code>."
 msgstr "எ.கா. <code> br-vlan </code> அல்லது <code> brvlan </code>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2769
 msgid "E.g. eth0, eth1"
 msgstr "எ.கா. eth0, eth1"
 
@@ -3957,20 +3963,20 @@ msgstr "எ.கா. eth0, eth1"
 msgid "EA-bits length"
 msgstr "ஈ.ஏ. பிட்கள் நீளம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2919
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3097
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2987
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3186
 msgid "EAP-Method"
 msgstr "EAP-METHOD"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1262
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1269
 msgid "EWMA"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1266
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1273
 msgid "EWMA Alpha"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2703
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2757
 msgid "Each STA is assigned its own AP_VLAN interface."
 msgstr "ஒவ்வொரு STA க்கும் அதன் சொந்த AP_VLAN இடைமுகம் ஒதுக்கப்படுகிறது."
 
@@ -4157,7 +4163,7 @@ msgstr "DNS தேடல்களை இயக்கவும்"
 msgid "Enable Debugmode"
 msgstr "பிழைத்திருத்தத்தை இயக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1258
 msgid "Enable Dynamic Channel Selection"
 msgstr ""
 
@@ -4199,11 +4205,15 @@ msgstr "MAC முகவரி கற்றலை இயக்கவும்"
 msgid "Enable NTP client"
 msgstr "NTP கிளையண்டை இயக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2069
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2076
 msgid "Enable Powersave"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2678
+msgid "Enable Private PSK (PPSK)"
+msgstr "தனியார் PSK (PPSK) ஐ இயக்கவும்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
 msgid "Enable RAW"
 msgstr ""
 
@@ -4211,11 +4221,11 @@ msgstr ""
 msgid "Enable Single DES"
 msgstr "ஒற்றை இயக்கு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1959
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1966
 msgid "Enable TBTT selection and Adjustment"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1958
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1965
 msgid "Enable TBTT selection only"
 msgstr ""
 
@@ -4223,7 +4233,7 @@ msgstr ""
 msgid "Enable TFTP server"
 msgstr "TFTP சேவையகத்தை இயக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2081
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2088
 msgid "Enable TWT"
 msgstr ""
 
@@ -4235,7 +4245,7 @@ msgstr "VLAN வடிகட்டலை இயக்கவும்"
 msgid "Enable VLAN functionality"
 msgstr "VLAN செயல்பாட்டை இயக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3083
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3172
 msgid "Enable WPS pushbutton, requires WPA(2)-PSK/WPA3-SAE"
 msgstr "WPS புச்பட்டனை இயக்கவும், WPA (2) -PSK/WPA3-SAE தேவைப்படுகிறது"
 
@@ -4253,7 +4263,7 @@ msgstr ""
 "title=\"ஐபர்டெக்ச்ட் டிரான்ச்ஃபர் புரோட்டோகால் பாதுகாப்பானது\">HTTPS</abbr> துறைமுகம் "
 "ஆகியவற்றின் கோரிக்கைகள்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1364
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1371
 msgid "Enable channel test mode"
 msgstr ""
 
@@ -4263,7 +4273,7 @@ msgid ""
 msgstr ""
 "இந்த இடைமுகத்தில் கிடைக்கும் ஐபிவி 6 முன்னொட்டுகளின் கீழ்நிலை பிரதிநிதிகளை இயக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3063
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3152
 msgid "Enable key reinstallation (KRACK) countermeasures"
 msgstr "விசை மறுசீரமைப்பு (கிராக்) எதிர் நடவடிக்கைகளை இயக்கவும்"
 
@@ -4271,12 +4281,12 @@ msgstr "விசை மறுசீரமைப்பு (கிராக்) �
 msgid "Enable learning and aging"
 msgstr "கற்றல் மற்றும் வயதானதை இயக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1973
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1980
 msgid ""
 "Enable mesh beaconless mode. Cannot be selected alongside dynamic peering."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1987
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1994
 msgid ""
 "Enable mesh dynamic peering. Cannot be selected alongside beaconless mode."
 msgstr ""
@@ -4375,7 +4385,8 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1137
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1143
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1796
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2888
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3134
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
@@ -4388,25 +4399,29 @@ msgstr "இயக்கப்பட்டது"
 msgid "Enabled (all CPUs)"
 msgstr "இயக்கப்பட்டது (அனைத்து சிபியு களும்)"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3135
+msgid "Enabled (workaround mode)"
+msgstr "இயக்கப்பட்டது (பணித்தொகுப்பு பயன்முறை)"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1048
 msgid "Enables IGMP snooping on this bridge"
 msgstr "இந்த பாலத்தில் ஐ.சி.எம்.பி ச்னூப்பிங் செயல்படுத்துகிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
 msgid "Enables Restricted Access Window for this AP interface."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1466
 msgid "Enables a 4.3V VFEM on the HaLow module"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2111
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2118
 msgid ""
 "Enables extended sleep mode for stations. Prevents deauthentication if a "
 "station goes to sleep for multiple DTIM periods."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2808
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
 msgid ""
 "Enables fast roaming among access points that belong to the same Mobility "
 "Domain"
@@ -4445,8 +4460,8 @@ msgstr "இணைத்தல் பயன்முறை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:652
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:678
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2229
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3217
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2236
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3306
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:163
 msgid "Encryption"
 msgstr "குறியாக்கம்"
@@ -4550,7 +4565,7 @@ msgstr ""
 msgid "Exclude interfaces"
 msgstr "இடைமுகங்களை விலக்கு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:763
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:773
 msgid ""
 "Execution of various network commands to check the connection and name "
 "resolution to other systems."
@@ -4601,7 +4616,7 @@ msgstr "எதிர்பார்க்கப்படும் துறை�
 msgid "Expecting a hexadecimal assignment hint"
 msgstr "ஒரு எக்சாடெசிமல் ஒதுக்கீட்டு குறிப்பை எதிர்பார்க்கிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1378
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1385
 msgid "Expecting a percentage with at most two decimal places"
 msgstr ""
 
@@ -4662,11 +4677,11 @@ msgstr ""
 msgid "External"
 msgstr "வெளிப்புறம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2859
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2927
 msgid "External R0 Key Holder List"
 msgstr "வெளிப்புற R0 விசை வைத்திருப்பவர் பட்டியல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2863
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2931
 msgid "External R1 Key Holder List"
 msgstr "வெளிப்புற R1 விசை வைத்திருப்பவர் பட்டியல்"
 
@@ -4720,15 +4735,15 @@ msgstr "FDB நுழைவு வாழ்நாள்"
 msgid "FQDN"
 msgstr "Fqdn"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2834
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2902
 msgid "FT over DS"
 msgstr "Ft வீச்சலகு ds"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2833
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2901
 msgid "FT over the Air"
 msgstr "Ft காற்றின் மீது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2831
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2899
 msgid "FT protocol"
 msgstr "அடி நெறிமுறை"
 
@@ -4947,7 +4962,7 @@ msgstr "ஃபயர்வால் குறி"
 msgid "Firmware File"
 msgstr "ஃபார்ம்வேர் கோப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1495
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1502
 msgid "Firmware Type"
 msgstr ""
 
@@ -5024,7 +5039,7 @@ msgstr "VRF க்கு, %s ஐ நிறுவவும்"
 msgid "For bonding, install %s"
 msgstr "பிணைப்புக்கு, %s ஐ நிறுவவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1883
 msgid "For mesh mode, must be between 1000 and 2000 ms."
 msgstr ""
 
@@ -5051,9 +5066,13 @@ msgstr "ஆற்றல்"
 msgid "Force 40MHz mode"
 msgstr "40 மெகா எர்ட்ச் பயன்முறையை கட்டாயப்படுத்துங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2273
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2281
 msgid "Force CCMP (AES)"
 msgstr "சி.சி.எம்.பி (ஏ.இ.எச்) ஐ கட்டாயப்படுத்துங்கள்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2283
+msgid "Force CCMP-256 (AES)"
+msgstr "சி.சி.எம்.பி -256 (ஏ.இ.எச்)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:733
 msgid ""
@@ -5064,6 +5083,14 @@ msgstr ""
 msgid "Force DHCP-Options"
 msgstr ""
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2284
+msgid "Force GCMP (AES)"
+msgstr "சி.சி.எம்.பி (ஏ.இ.எச்) ஐ கட்டாயப்படுத்துங்கள்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2285
+msgid "Force GCMP-256 (AES)"
+msgstr "சி.சி.எம்.பி -256 (ஏ.இ.எச்)"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1233
 msgid "Force IGMP version"
 msgstr "ஐ.சி.எம்.பி பதிப்பை கட்டாயப்படுத்துங்கள்"
@@ -5072,11 +5099,11 @@ msgstr "ஐ.சி.எம்.பி பதிப்பை கட்டாயப�
 msgid "Force MLD version"
 msgstr "எம்.எல்.டி பதிப்பை கட்டாயப்படுத்துங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2274
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2287
 msgid "Force TKIP"
 msgstr "ஆற்றல் திசு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2275
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2288
 msgid "Force TKIP and CCMP (AES)"
 msgstr "TKIP மற்றும் CCMP (AES) ஐ கட்டாயப்படுத்துங்கள்"
 
@@ -5096,11 +5123,11 @@ msgstr "ஆற்றல் மேம்படுத்தல்"
 msgid "Force use of NAT-T"
 msgstr "NAT-T இன் கட்டாய பயன்பாடு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
 msgid "Forced listen interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1448
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1455
 msgid ""
 "Forces the listen interval in all cases (unlike max_listen_interval, which "
 "is a cap that only applies to the AP). The unified scaling factor and "
@@ -5110,6 +5137,10 @@ msgstr ""
 #: modules/luci-base/ucode/template/csrftoken.ut:8
 msgid "Form token mismatch"
 msgstr "கிள்ளாக்கு பொருந்தாத தன்மை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2729
+msgid "Format:"
+msgstr "வடிவம்:"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1179
 msgid ""
@@ -5152,8 +5183,8 @@ msgstr "முன்னோக்கி ஒளிபரப்பு போக்�
 msgid "Forward delay"
 msgstr "முன்னோக்கி நேரந்தவறுகை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1758
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1907
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1765
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1914
 msgid "Forward mesh peer traffic"
 msgstr "முன்னோக்கி கண்ணி தம போக்குவரத்து"
 
@@ -5187,11 +5218,11 @@ msgid "Fragmentation"
 msgstr "துண்டாக்கல்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1204
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1440
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
 msgid "Fragmentation Threshold"
 msgstr "துண்டு துண்டான வாசல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1396
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1403
 msgid "Frequency"
 msgstr ""
 
@@ -5235,7 +5266,7 @@ msgstr ""
 msgid "GBP"
 msgstr "சிபிபி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3155
 msgid "GCMP-256 pairwise cipher"
 msgstr ""
 
@@ -5264,7 +5295,7 @@ msgstr "ஐபிவி 4 க்கு மேல் கிரெட்டாப�
 msgid "GRETAP tunnel over IPv6"
 msgstr "ஐபிவி 6 க்கு மேல் கிரெட்டாப் சுரங்கப்பாதை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1851
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1858
 msgid "GTK rekey period"
 msgstr ""
 
@@ -5311,7 +5342,7 @@ msgstr "பொது அமைப்புகள்"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:672
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1901
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1156
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1527
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1534
 msgid "General Setup"
 msgstr "பொது அமைப்பு"
 
@@ -5323,15 +5354,15 @@ msgstr "பொதுவான சாதன விருப்பங்கள்"
 msgid "Generate Config"
 msgstr "கட்டமைப்பை உருவாக்குங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2905
 msgid "Generate PMK locally"
 msgstr "உள்நாட்டில் PMK ஐ உருவாக்குங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2650
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2667
 msgid "Generate QR…"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2615
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2632
 msgid "Generate WiFi QR…"
 msgstr ""
 
@@ -5613,7 +5644,7 @@ msgstr "எக்ச்டேட்டா தானாகவே சேமிக�
 msgid "Hide"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1695
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1702
 msgid "Hide <abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr ""
 "<abbr title=\"விரிவாக்கப்பட்ட பணி தொகுப்பு அடையாளங்காட்டி\">ESSID</abbr> ஐ மறைக்கவும்"
@@ -5626,7 +5657,7 @@ msgstr "வெற்று சங்கிலிகளை மறைக்கவ�
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1156
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:902
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1197
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2569
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2586
 msgid "High"
 msgstr "உயர்ந்த"
 
@@ -5643,10 +5674,10 @@ msgstr "கொக்கி: <strong>%எச் </strong> (%எச்), முன
 msgid "Hop Penalty"
 msgstr "ஆப் தண்டம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:577
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:688
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3655
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:587
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:698
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:719
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3744
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:255
 msgid "Host"
 msgstr "விருந்தோம்பி"
@@ -6142,8 +6173,8 @@ msgstr "Ipvsh-ever-ipvch (frd)"
 msgid "IPv6-over-IPv4 (6to4)"
 msgstr "Ipvsh-ever-ipvch (மோச்டர்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3020
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3146
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3088
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3235
 msgid "Identity"
 msgstr "முற்றொருமை"
 
@@ -6398,6 +6429,10 @@ msgstr "உள்வரும் விசை"
 msgid "Incoming serialization"
 msgstr "உள்வரும் சீரியலைசேசன்"
 
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:617
+msgid "Indoor Only Channel Selected"
+msgstr "உட்புற சேனல் மட்டுமே தேர்ந்தெடுக்கப்பட்டது"
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:68
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:852
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:28
@@ -6467,19 +6502,19 @@ msgstr "Initscript"
 msgid "Initscripts"
 msgstr "Initscripts"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3004
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3072
 msgid "Inner certificate constraint (Domain)"
 msgstr "உள் சான்றிதழ் கட்டுப்பாடு (டொமைன்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3069
 msgid "Inner certificate constraint (SAN)"
 msgstr "உள் சான்றிதழ் கட்டுப்பாடு (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2998
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
 msgid "Inner certificate constraint (Subject)"
 msgstr "உள் சான்றிதழ் கட்டுப்பாடு (பொருள்)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3007
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3075
 msgid "Inner certificate constraint (Wildcard)"
 msgstr "உள் சான்றிதழ் கட்டுப்பாடு (வைல்ட் கார்டு)"
 
@@ -6511,7 +6546,7 @@ msgstr "சான்று \"%q\""
 msgid "Instance Details"
 msgstr "நிகழ்வு விவரங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3612
 msgid ""
 "Instead of joining any network with a matching SSID, only connect to the "
 "BSSID <code>%h</code>."
@@ -6529,7 +6564,7 @@ msgstr "ஒருங்கிணைந்த சர்க்யூட் அட�
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:741
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:751
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
@@ -6555,7 +6590,7 @@ msgstr "\"%H\" இடைமுகம் ஏற்கனவே நியமிக
 msgid "Interface %q device auto-migrated from %q to %q."
 msgstr "இடைமுகம் %Q சாதனம் %Q முதல் %Q வரை தானாக இடம்பெயர்ந்தது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1530
 msgid "Interface Configuration"
 msgstr "இடைமுக உள்ளமைவு"
 
@@ -6598,7 +6633,7 @@ msgstr "இடைமுகம் தொடங்குகிறது ..."
 msgid "Interface is stopping..."
 msgstr "இடைமுகம் நிறுத்தப்படுகிறது ..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1715
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1722
 msgid "Interface name"
 msgstr "இடைமுக பெயர்"
 
@@ -6629,11 +6664,11 @@ msgstr "பன்னாட்டு மொபைல் சந்தாதார�
 msgid "Interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1283
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
 msgid "Interval between quality assessment rounds"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1279
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1286
 msgid "Interval between subsequent channel scans in a round"
 msgstr ""
 
@@ -6769,12 +6804,12 @@ msgctxt "VLAN port state"
 msgid "Is Primary VLAN"
 msgstr "முதன்மை VLAN ஆகும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1720
 msgid "Isolate Bridge Port"
 msgstr "பிரிட்ச் துறைமுகம் தனிமைப்படுத்தவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1817
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1716
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1824
 msgid "Isolate Clients"
 msgstr "வாடிக்கையாளர்களை தனிமைப்படுத்தவும்"
 
@@ -6803,15 +6838,15 @@ msgstr ""
 msgid "JavaScript required!"
 msgstr "சாவாச்கிரிப்ட் தேவை!"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3297
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3386
 msgid "Join Network"
 msgstr "நெட்வொர்க்கில் சேரவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3231
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3320
 msgid "Join Network: Wireless Scan"
 msgstr "நெட்வொர்க்கில் சேரவும்: வயர்லெச் ச்கேன்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3620
 msgid "Joining Network: %q"
 msgstr "நெட்வொர்க்கில் சேருதல்: %q"
 
@@ -6827,7 +6862,7 @@ msgstr "துள்ளி"
 msgid "Jumps to another rule specified by its priority value"
 msgstr "அதன் முன்னுரிமை மதிப்பால் குறிப்பிடப்பட்ட மற்றொரு விதிக்கு தாவுகிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid "Keep alive offload"
 msgstr ""
 
@@ -6857,16 +6892,16 @@ msgstr "கர்னல் பதிவு"
 msgid "Kernel Version"
 msgstr "கர்னல் பதிப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2745
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2807
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:238
 msgid "Key"
 msgstr "விசை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2774
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2775
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2776
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2777
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2789
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2843
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2844
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2845
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2857
 msgid "Key #%d"
 msgstr "விசை #%d"
 
@@ -7184,23 +7219,32 @@ msgstr ""
 "இங்கே குறிப்பிடப்பட்டுள்ள FQDN களின் டி.என்.எச் தேடல் முடிவுகளின் ஐ.பி.எச் உடன் விரிவாக்க "
 "ஐபி செட்களின் பட்டியல்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2859
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2927
 msgid ""
 "List of R0KHs in the same Mobility Domain. <br />Format: MAC-address,NAS-"
-"Identifier,128-bit key as hex string. <br />This list is used to map R0KH-ID "
+"Identifier,256-bit key as hex string. <br />This list is used to map R0KH-ID "
 "(NAS Identifier) to a destination MAC address when requesting PMK-R1 key "
 "from the R0KH that the STA used during the Initial Mobility Domain "
 "Association."
 msgstr ""
+"அதே இயக்கம் களத்தில் R0KH களின் பட்டியல். <br /> வடிவம்: மேக்-முகவரி, என்ஏஎச்-"
+"அடையாளங்காட்டி, 256-பிட் விசை ஃச் சரம். <br /> ஆரம்ப இயக்கம் டொமைன் சங்கத்தின் போது STA "
+"பயன்படுத்திய R0KH இலிருந்து PMK-R1 விசையை கோரும்போது இலக்கு MAC முகவரிக்கு R0KH-ID "
+"(NAS அடையாளங்காட்டி) ஐ வரைபடமாக்க இந்த பட்டியல் பயன்படுத்தப்படுகிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2863
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2931
 msgid ""
 "List of R1KHs in the same Mobility Domain. <br />Format: MAC-address,R1KH-ID "
-"as 6 octets with colons,128-bit key as hex string. <br />This list is used "
+"as 6 octets with colons,256-bit key as hex string. <br />This list is used "
 "to map R1KH-ID to a destination MAC address when sending PMK-R1 key from the "
 "R0KH. This is also the list of authorized R1KHs in the MD that can request "
 "PMK-R1 keys."
 msgstr ""
+"அதே இயக்கம் களத்தில் R1KH களின் பட்டியல். <br /> வடிவம்: மேக்-முகவரி, ஆர் 1 கேஎச்-ஐடி 6 "
+"ஆக்டெட்டுகளாக பெருங்குடல்களுடன், 256-பிட் விசை ஃச் சரம். <br /> R0KH இலிருந்து PMK-R1 "
+"விசையை அனுப்பும்போது R1KH-ID ஐ இலக்கு MAC முகவரிக்கு வரைபடமாக்க இந்த பட்டியல் "
+"பயன்படுத்தப்படுகிறது. MD இல் அங்கீகரிக்கப்பட்ட R1KH களின் பட்டியலும் இது PMK-R1 விசைகளை "
+"கோரலாம்."
 
 #: protocols/luci-proto-pppossh/htdocs/luci-static/resources/protocol/pppossh.js:82
 msgid "List of SSH key files for auth"
@@ -7293,7 +7337,7 @@ msgid "Load configuration…"
 msgstr "உள்ளமைவை ஏற்றவும்…"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1439
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3460
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3549
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:182
 msgid "Loading data…"
 msgstr "தரவை ஏற்றுகிறது…"
@@ -7430,7 +7474,7 @@ msgstr "உள்ளூர்மயமாக்கப்பட்ட வின�
 msgid "Location Area Code"
 msgstr "இருப்பிட பகுதி குறியீடு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3612
 msgid "Lock to BSSID"
 msgstr "BSSID க்கு பூட்டவும்"
 
@@ -7488,7 +7532,7 @@ msgstr "பதிவு நிலை"
 msgid "Log level of the <code>odhcpd</code> daemon."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1259
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1266
 msgid "Log metrics to /var/log/[startdate]/dcs.log"
 msgstr ""
 
@@ -7535,9 +7579,13 @@ msgstr "தளர்வான வடிகட்டுதல்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1157
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:900
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2566
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2583
 msgid "Low"
 msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1215
+msgid "Low-Density Parity-Check"
+msgstr "குறைந்த அடர்த்தி கொண்ட சமநிலை-சோதனை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:763
 msgid "Lowest leased address as offset from the network address."
@@ -7558,7 +7606,7 @@ msgstr "மேக்"
 msgid "MAC Address"
 msgstr "மேக் முகவரி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1646
 msgid "MAC Address Filter"
 msgstr "மேக் முகவரி வடிகட்டி"
 
@@ -7573,8 +7621,8 @@ msgstr "மேக் வ்லான்"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1101
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:58
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1723
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3654
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1730
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3743
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:72
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:112
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:254
@@ -7593,11 +7641,11 @@ msgstr "Lacpdus க்கான MAC முகவரி"
 msgid "MAC address selection policy"
 msgstr "MAC முகவரி தேர்வு கொள்கை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1529
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1536
 msgid "MAC-Filter"
 msgstr "மேக்-வடிகட்டி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1646
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1653
 msgid "MAC-List"
 msgstr "மேக்-பட்டியல்"
 
@@ -7611,7 +7659,7 @@ msgstr "MAP / LW4OVER6"
 msgid "MAP rule is invalid"
 msgstr "வரைபட விதி தவறானது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1963
 msgid "MBCA Configuration"
 msgstr ""
 
@@ -7800,7 +7848,7 @@ msgstr "அதிகபட்சம். ஒரே நேரத்தில் �
 msgid "Maximum age"
 msgstr "அதிகபட்ச அகவை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1750
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1757
 msgid "Maximum allowed Listen Interval"
 msgstr "அதிகபட்சமாக அனுமதிக்கப்பட்ட கேட்கும் இடைவெளி"
 
@@ -7831,7 +7879,7 @@ msgstr "FDB உள்ளீடுகளின் அதிகபட்ச எண
 msgid "Maximum number of leased addresses."
 msgstr "குத்தகைக்கு விடப்பட்ட முகவரிகளின் அதிகபட்ச எண்ணிக்கை."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1913
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
 msgid "Maximum number of mesh peers"
 msgstr ""
 
@@ -7862,7 +7910,7 @@ msgstr ""
 "அனுப்புவதற்கு இடையில் அதிகபட்ச நேரம் அனுமதிக்கப்படுகிறது. இயல்புநிலை 600 வினாடிகள்."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1182
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1225
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1232
 msgid "Maximum transmit power"
 msgstr "அதிகபட்ச பரிமாற்ற ஆற்றல்"
 
@@ -7889,7 +7937,7 @@ msgid "Mbit/s"
 msgstr "மெஇருமம்/நொ"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:901
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2567
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2584
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:35
 msgid "Medium"
 msgstr "சராசரி"
@@ -7913,7 +7961,7 @@ msgctxt "footstrap"
 msgid "Menu opacity"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1951
 msgid "Mesh Gate"
 msgstr ""
 
@@ -7922,7 +7970,7 @@ msgstr ""
 msgid "Mesh ID"
 msgstr "மெச் ஐடி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1562
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1569
 msgid "Mesh Id"
 msgstr "மெச் ஐடி"
 
@@ -7930,7 +7978,7 @@ msgstr "மெச் ஐடி"
 msgid "Mesh Point"
 msgstr "கண்ணி புள்ளி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1941
 msgid "Mesh Root Mode"
 msgstr ""
 
@@ -7938,11 +7986,11 @@ msgstr ""
 msgid "Mesh Routing"
 msgstr "மெச் ரூட்டிங்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1533
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1540
 msgid "Mesh Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
 msgid "Mesh TTL"
 msgstr ""
 
@@ -7950,17 +7998,17 @@ msgstr ""
 msgid "Mesh and routing related options"
 msgstr "கண்ணி மற்றும் ரூட்டிங் தொடர்பான விருப்பங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1972
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1979
 msgid "Mesh beaconless mode (Beta)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1965
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1972
 msgid ""
 "Mesh beaconless mode (Beta) and Mesh dynamic peering (Beta) cannot be "
 "enabled at the same time."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1986
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1993
 msgid "Mesh dynamic peering (Beta)"
 msgstr ""
 
@@ -8033,7 +8081,7 @@ msgstr ""
 "கோரப்படாத <abbr title=\"திசைவி விளம்பரம், ICMPV6 வகை 134\">RA</abbr> "
 "அனுப்புவதற்கு இடையில் குறைந்தபட்ச நேரம் அனுமதிக்கப்படுகிறது. இயல்புநிலை 200 வினாடிகள்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2100
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2107
 msgid "Minimum wake duration (µs)"
 msgstr ""
 
@@ -8061,19 +8109,19 @@ msgstr "மொபைல் பிணையம் குறியீடு"
 msgid "Mobile Number"
 msgstr "மொபைல் எண்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2819
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2887
 msgid "Mobility Domain"
 msgstr "இயக்கம் டொமைன்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:579
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:620
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:182
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:546
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:87
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:650
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:675
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1536
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3215
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:501
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1543
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3304
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:525
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:161
 msgid "Mode"
 msgstr "பயன்முறை"
@@ -8129,8 +8177,8 @@ msgid "ModemManager"
 msgstr "மோடம் மேலாளர்"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3982
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1633
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1780
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1640
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1787
 msgid "Monitor"
 msgstr "கண்காணிக்கவும்"
 
@@ -8212,7 +8260,7 @@ msgstr "கீழே செல்லுங்கள்"
 msgid "Move up"
 msgstr "மேலே செல்லுங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
 msgid "Multi To Unicast"
 msgstr "மல்டி டு யூனிகாச்ட்"
 
@@ -8245,20 +8293,24 @@ msgstr "மல்டிகாச்ட் விதிகள்"
 msgid "Multicast to unicast"
 msgstr "யூனிகாச்டுக்கு மல்டிகாச்ட்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1870
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1877
 msgid "Must be a valid integer"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1879
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1886
 msgid "Must be between 21 and 10000 ms."
 msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2724
+msgid "Must be in %s format."
+msgstr "%s வடிவத்தில் இருக்க வேண்டும்."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
 msgstr "என் பியர்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2814
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2882
 msgid "NAS ID"
 msgstr "NAS ஐடி"
 
@@ -8326,7 +8378,7 @@ msgstr "பெயர்"
 msgid "Name already exists."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3500
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3589
 msgid ""
 "Name for OpenWrt network configuration. (No relation to wireless network "
 "name/SSID)"
@@ -8334,7 +8386,7 @@ msgstr ""
 "OpenWRT பிணையம் உள்ளமைவுக்கான பெயர். (வயர்லெச் பிணையம் பெயர்/எச்.எச்.ஐ.டி உடன் எந்த "
 "தொடர்பும் இல்லை)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3499
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3588
 msgid "Name of the new network"
 msgstr "புதிய நெட்வொர்க்கின் பெயர்"
 
@@ -8366,7 +8418,7 @@ msgstr "வானோடல்"
 msgid "Nebula Network"
 msgstr "நெபுலா பிணையம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2944
 msgid "Neighbour Report"
 msgstr "அண்டை அறிக்கை"
 
@@ -8379,8 +8431,8 @@ msgid "Netfilter table name"
 msgstr "நெட்ஃபில்டர் அட்டவணை பெயர்"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:45
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1578
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3653
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1585
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3742
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:510
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:79
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:253
@@ -8399,7 +8451,7 @@ msgstr "பிணைய முறை"
 msgid "Network Registration"
 msgstr "பிணைய பதிவு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3493
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3582
 #, fuzzy
 msgid "Network SSID"
 msgstr "பிணையம் எச்.எச்.ஐ.டி"
@@ -8522,7 +8574,7 @@ msgstr "இந்த இடைமுகத்திற்காக DHCP சே�
 msgid "No Data"
 msgstr "தரவு இல்லை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2446
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2463
 msgid "No Encryption"
 msgstr "குறியாக்கம் இல்லை"
 
@@ -8622,7 +8674,7 @@ msgstr ""
 msgid "No host route"
 msgstr "புரவலன் பாதை இல்லை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1324
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1331
 msgid "No information about current BCF available."
 msgstr ""
 
@@ -8728,7 +8780,7 @@ msgstr "ஒலி விளிம்பு"
 msgid "Noise:"
 msgstr "சத்தம்:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2169
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2176
 msgid "Nominal STAs per beacon"
 msgstr ""
 
@@ -8811,13 +8863,21 @@ msgstr ""
 msgid "Note: IPv4 only."
 msgstr "குறிப்பு: ஐபிவி 4 மட்டும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3030
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3098
 msgid ""
 "Note: Some wireless drivers do not fully support 802.11w. E.g. mwlwifi may "
 "have problems"
 msgstr ""
 "குறிப்பு: சில வயர்லெச் ஓட்டுநர்கள் 802.11w ஐ முழுமையாக ஆதரிக்கவில்லை. எ.கா. MWLWIFI "
 "க்கு சிக்கல்கள் இருக்கலாம்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3132
+msgid ""
+"Note: Workaround mode allows a STA that claims OCV capability to connect "
+"even if the STA doesn't send OCI or negotiate PMF."
+msgstr ""
+"குறிப்பு: STA OCI ஐ அனுப்பாவிட்டாலும் அல்லது PMF பேச்சுவார்த்தை நடத்தாவிட்டாலும் கூட "
+"OCV திறனைக் கூறும் STA ஐ பணித்தொகுப்பு முறை அனுமதிக்கிறது."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1131
 msgid ""
@@ -8866,7 +8926,7 @@ msgstr ""
 "அடுத்தவருக்குச் செல்வதற்கு முன் ஒரு அடிமை வழியாக கடத்த பாக்கெட்டுகளின் எண்ணிக்கை. 0 போது "
 "அடிமை சீரற்ற முறையில் தேர்ந்தெடுக்கப்படுகிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1271
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid ""
 "Number of scans before determining if a channel switch should be triggered."
 msgstr ""
@@ -8875,7 +8935,7 @@ msgstr ""
 msgid "Number of seconds between sent learning packets"
 msgstr "அனுப்பப்பட்ட கற்றல் பாக்கெட்டுகளுக்கு இடையில் விநாடிகளின் எண்ணிக்கை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2152
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2159
 msgid "Number of slots"
 msgstr ""
 
@@ -8925,7 +8985,7 @@ msgstr ""
 msgid "Off-State Delay"
 msgstr "ஆஃப்-ச்டேட் நேரந்தவறுகை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2707
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2762
 msgid ""
 "Off: <code>vlanXXX</code>, e.g., <code>vlan1</code>. On: "
 "<code>vlan_tagged_interface.XXX</code>, e.g. <code>eth0.1</code>."
@@ -8941,7 +9001,7 @@ msgstr ""
 "OFF: நிகழ்வு குறிப்பிட்ட ஓச்ட்கள் கோப்பு உட்பட அனைத்து கோப்புகளையும் கோப்பகத்தில் "
 "பயன்படுத்தவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid "Offload IPv4 keep alive frames to hardware"
 msgstr ""
 
@@ -8954,7 +9014,7 @@ msgid ""
 "is limited or can be temporarily turned off."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:645
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:655
 msgid "Omit (secs)"
 msgstr ""
 
@@ -9102,12 +9162,16 @@ msgstr ""
 "<em> ரிலே பயன்முறை </em> இல் இயங்குங்கள் ஒரு மேலோடை ஐபிவி 6 முன்னொட்டு இருந்தால், "
 "இல்லையெனில் சேவையை முடக்கு."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1395
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3132
+msgid "Operating Channel Validation"
+msgstr "இயக்க சேனல் சரிபார்ப்பு"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1402
 msgid "Operating class"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1174
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1228
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1235
 msgid "Operating frequency"
 msgstr "இயக்க அதிர்வெண்"
 
@@ -9140,9 +9204,9 @@ msgstr "விருப்பம் மாற்றப்பட்டது"
 msgid "Option removed"
 msgstr "விருப்பம் நீக்கப்பட்டது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2697
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3032
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3156
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2751
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3100
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3245
 msgid "Optional"
 msgstr "விரும்பினால்"
 
@@ -9335,8 +9399,8 @@ msgstr "வெளிச்செல்லும் சீரியலைசே�
 msgid "Output Interface"
 msgstr "வெளியீட்டு இடைமுகம்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:955
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1061
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:996
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1102
 msgid "Output zone"
 msgstr "வெளியீட்டு மண்டலம்"
 
@@ -9390,7 +9454,7 @@ msgstr "TOS ஐ மீறவும்"
 msgid "Override TTL"
 msgstr "TTL ஐ மீறவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1723
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1730
 msgid ""
 "Override default MAC address - the range of usable addresses might be "
 "limited by the driver"
@@ -9398,7 +9462,7 @@ msgstr ""
 "இயல்புநிலை MAC முகவரியை மேலெழுதவும் - பயன்படுத்தக்கூடிய முகவரிகளின் வரம்பு இயக்கி "
 "மூலம் வரையறுக்கப்படலாம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1715
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1722
 msgid "Override default interface name"
 msgstr "இயல்புநிலை இடைமுக பெயரை மேலெழுதவும்"
 
@@ -9502,7 +9566,7 @@ msgstr "முள் குறியீடு நிராகரிக்கப�
 msgid "PIO directory"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2854
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2922
 msgid "PMK R1 Push"
 msgstr "PMK R1 புச்"
 
@@ -9619,8 +9683,8 @@ msgid "Pass-through (Mirror physical device to single MAC VLAN)"
 msgstr "பாச்-த்ரூ (ஒற்றை மேக் VLAN க்கு இயற்பியல் சாதனம்)"
 
 #: modules/luci-base/ucode/template/sysauth.ut:29
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3024
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3149
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3092
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3238
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:51
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:145
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
@@ -9635,13 +9699,13 @@ msgstr "கடவுச்சொல்"
 msgid "Password authentication"
 msgstr "கடவுச்சொல் ஏற்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2958
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3112
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3026
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3201
 msgid "Password of Private Key"
 msgstr "தனிப்பட்ட விசையின் கடவுச்சொல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3016
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3142
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3084
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3231
 msgid "Password of inner Private Key"
 msgstr "உள் தனியார் விசையின் கடவுச்சொல்"
 
@@ -9688,18 +9752,18 @@ msgstr "களஞ்சிய பொது விசையை ஒட்டவு
 msgid "Paste or drag supplied WireGuard configuration file…"
 msgstr "வழங்கப்பட்ட வயர் கார்ட் உள்ளமைவு கோப்பை ஒட்டவும் அல்லது இழுக்கவும்…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2938
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3103
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3006
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3192
 msgid "Path to CA-Certificate"
 msgstr "CA- சான்றிதழுக்கான பாதை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2952
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3106
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3020
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3195
 msgid "Path to Client-Certificate"
 msgstr "கிளையன்ட்-சான்றிதழுக்கான பாதை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2955
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3109
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3023
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3198
 msgid "Path to Private Key"
 msgstr "தனியார் விசைக்கான பாதை"
 
@@ -9707,18 +9771,18 @@ msgstr "தனியார் விசைக்கான பாதை"
 msgid "Path to a script to run each time the lease file changes."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2995
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3133
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3063
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3222
 msgid "Path to inner CA-Certificate"
 msgstr "உள் CA- சான்றிதழுக்கான பாதை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3010
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3136
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3078
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3225
 msgid "Path to inner Client-Certificate"
 msgstr "உள் கிளையன்ட்-சான்றிதழுக்கான பாதை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3013
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3139
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3081
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3228
 msgid "Path to inner Private Key"
 msgstr "உள் தனியார் விசைக்கான பாதை"
 
@@ -9826,20 +9890,20 @@ msgstr "மறுதொடக்கம் செய்யுங்கள்"
 msgid "Perform reset"
 msgstr "மீட்டமைப்பைச் செய்யுங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2197
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2218
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2204
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2225
 msgid "Periodic RAW cannot be used with beacon spreading"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2206
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2213
 msgid "Periodic RAW period"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2185
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2192
 msgid "Periodic RAW start offset"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2221
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2228
 msgid "Periodic period must be greater than start offset"
 msgstr ""
 
@@ -9978,7 +10042,7 @@ msgstr "துறைமுகங்கள்"
 msgid "Potential negation of: %s"
 msgstr "சாத்தியமான மறுப்பு: %s"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1532
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1539
 msgid "Power Save"
 msgstr ""
 
@@ -10000,7 +10064,7 @@ msgid ""
 "hardware support."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2077
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2084
 msgid "Power save can not be enabled in multi-interface mode"
 msgstr ""
 
@@ -10058,12 +10122,12 @@ msgstr ""
 "எல்.சி.பி எக்கோ தோல்விகளின் அளவு கொடுக்கப்பட்ட பிறகு சகாக்கள் இறந்துவிட்டதாகக் கருதுங்கள், "
 "தோல்விகளை புறக்கணிக்க 0 ஐப் பயன்படுத்தவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1817
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1716
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1824
 msgid "Prevents client-to-client communication"
 msgstr "கிளையன்ட் முதல் கிளையன்ட் தகவல்தொடர்புகளைத் தடுக்கிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1720
 msgid ""
 "Prevents communication only with targets on isolated bridge ports (while "
 "allowing it with targets on non-isolated ones). This also prevents client-to-"
@@ -10092,24 +10156,24 @@ msgstr ""
 "அதற்கு மேற்பட்ட குறிப்பிட்ட வழித்தடங்களை இன்னும் புறக்கணிக்கும் /16, /8, /0 (இயல்புநிலை) "
 "வழிகள்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:660
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:701
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:258
 msgid "Prim Index"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:647
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:688
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:253
 msgid "Prim Width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:659
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:700
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:259
 msgid ""
 "Primary 1MHz Channel Index; available options will vary depending on the "
 "main channel"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:646
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:687
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:254
 msgid ""
 "Primary Channel Width; available options will vary depending on the main "
@@ -10157,6 +10221,15 @@ msgstr "தனியார் (மேக் வ்லான்களுக்க
 msgid "Private Key"
 msgstr "தனிப்பட்ட விசை"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2678
+msgid ""
+"Private Pre-Shared Key (PPSK) allows the use of different Pre-Shared Key for "
+"each STA MAC address. Private MAC PSKs are stored on the RADIUS server."
+msgstr ""
+"ஒவ்வொரு STA MAC முகவரிக்கும் வெவ்வேறு முன் பகிரப்பட்ட விசையைப் பயன்படுத்த தனியார் முன் "
+"பகிரப்பட்ட விசை (PPSK) அனுமதிக்கிறது. தனியார் MAC PSK கள் ஆரம் சேவையகத்தில் "
+"சேமிக்கப்படுகின்றன."
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:230
 msgid "Private key"
 msgstr "தனிப்பட்ட விசை"
@@ -10174,7 +10247,7 @@ msgstr "பிரைவேசி அமைப்பு காணவில்ல�
 msgid "Processes"
 msgstr "செயல்முறைகள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1370
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1377
 msgid ""
 "Proportion of airtime the radio may transmit for. Leave blank to disable and "
 "apply no limit."
@@ -10184,9 +10257,9 @@ msgstr ""
 msgid "Prot."
 msgstr "புரோட்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:548
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:589
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:677
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:558
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:599
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:687
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:91
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:592
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1387
@@ -10235,11 +10308,11 @@ msgstr ""
 msgid "Proxy Server"
 msgstr "பதிலாள் சேவையகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2978
 msgid "ProxyARP"
 msgstr "ப்ராக்சியார்ப்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1632
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
 msgid "Pseudo Ad-Hoc (ahdemo)"
 msgstr "போலி to-this (ahdemo)"
 
@@ -10289,11 +10362,11 @@ msgstr "பப்ளிக் கே அமைப்பு தவறானது
 msgid "QMI Cellular"
 msgstr "QMI செல்லுலார்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2459
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2476
 msgid "QR Code"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2565
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2582
 msgid "QR Error Correction Code Level"
 msgstr ""
 
@@ -10312,7 +10385,7 @@ msgstr ""
 "எடுக்க ரவுட்டர்களை அனுமதிக்கும் வகையில் ஒரு இலக்குக்கான செலவு அல்லது தூரத்தை "
 "அளவிடுகிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2568
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2585
 msgid "Quartile"
 msgstr ""
 
@@ -10332,11 +10405,11 @@ msgstr "வினவல் மறுமொழி இடைவெளி"
 msgid "Query upstream resolvers in the order they appear in the resolv file."
 msgstr "UPSTREAM RISOLVERS அவர்கள் RELORV கோப்பில் தோன்றும் வரிசையில் வினவவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
 msgid "R0 Key Lifetime"
 msgstr "R0 முக்கிய வாழ்நாள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2848
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2916
 msgid "R1 Key Holder"
 msgstr "ஆர் 1 முக்கிய வைத்திருப்பவர்"
 
@@ -10344,55 +10417,63 @@ msgstr "ஆர் 1 முக்கிய வைத்திருப்பவ�
 msgid "RA <abbr title=\"Prefix Information Option\">PIO</abbr> Flags"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2682
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2733
+msgid "RADIUS Access-Request attributes"
+msgstr "ஆரம் அணுகல்-கோரிக்கை பண்புக்கூறுகள்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2707
 msgid "RADIUS Accounting Port"
 msgstr "ஆரம் கணக்கியல் துறைமுகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2688
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2713
 msgid "RADIUS Accounting Secret"
 msgstr "ஆரம் கணக்கியல் மறைபொருள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2677
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2702
 msgid "RADIUS Accounting Server"
 msgstr "ஆரம் கணக்கியல் சேவையகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2665
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2740
+msgid "RADIUS Accounting-Request attributes"
+msgstr "ஆரம் கணக்கியல்-கோரிக்கை பண்புக்கூறுகள்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2688
 msgid "RADIUS Authentication Port"
 msgstr "ஆரம் அங்கீகார துறைமுகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2671
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2695
 msgid "RADIUS Authentication Secret"
 msgstr "ஆரம் அங்கீகார மறைபொருள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2660
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2682
 msgid "RADIUS Authentication Server"
 msgstr "ஆரம் அங்கீகார சேவையகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2694
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2747
 msgid "RADIUS Dynamic VLAN Assignment"
 msgstr "ஆரம் மாறும் VLAN ஒதுக்கீடு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2703
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2757
 msgid "RADIUS Per STA VLAN"
 msgstr "ச்டா வ்லானுக்கான ஆரம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2723
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "RADIUS VLAN Bridge Naming Scheme"
 msgstr "ஆரம் VLAN பிரிட்ச் பெயரிடும் திட்டம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2707
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2762
 msgid "RADIUS VLAN Naming"
 msgstr "ஆரம் VLAN பெயரிடுதல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2769
 msgid "RADIUS VLAN Tagged Interface"
 msgstr "ஆரம் VLAN குறிச்சொல் இடைமுகம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1534
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1541
 msgid "RAW Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2116
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2123
 msgid "RAW priority"
 msgstr ""
 
@@ -10400,12 +10481,16 @@ msgstr ""
 msgid "RFC3947 NAT-T mode"
 msgstr "RFC3947 NAT-T பயன்முறை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2053
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2803
+msgid "RSN Preauth"
+msgstr "ஆர்.எச்.என் ப்ரீத்"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2060
 msgid "RSSI margin"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1763
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1770
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
 msgid "RSSI threshold for joining"
 msgstr ""
 
@@ -10413,7 +10498,7 @@ msgstr ""
 msgid "RTS/CTS Threshold"
 msgstr "RTS/CTS வாசல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:617
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:627
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:57
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:96
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:144
@@ -10424,7 +10509,7 @@ msgstr "ஆர்.எக்ச்"
 msgid "RX Rate"
 msgstr "ஆர்எக்ச் வீதம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3657
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3746
 msgid "RX Rate / TX Rate"
 msgstr "RX வீதம் / TX வீதம்"
 
@@ -10432,7 +10517,7 @@ msgstr "RX வீதம் / TX வீதம்"
 msgid "RX bitrate"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2871
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2939
 msgid ""
 "Radio Resource Measurement - Sends beacons to assist roaming. Not all "
 "clients support this."
@@ -10470,7 +10555,7 @@ msgstr "உண்மையில் நெறிமுறையை மாற்�
 msgid "Realtime Graphs"
 msgstr "நிகழ்நேர வரைபடங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2825
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2893
 msgid "Reassociation Deadline"
 msgstr "மறுசீரமைப்பு காலக்கெடு"
 
@@ -10565,7 +10650,7 @@ msgstr ""
 msgid "References"
 msgstr "குறிப்புகள்"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:453
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:477
 msgid "Refresh Channels"
 msgstr "சேனல்களை புதுப்பிக்கவும்"
 
@@ -10573,7 +10658,7 @@ msgstr "சேனல்களை புதுப்பிக்கவும்"
 msgid "Refreshing"
 msgstr "புத்துணர்ச்சி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1335
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1342
 msgid "Regdoms"
 msgstr ""
 
@@ -10657,7 +10742,7 @@ msgctxt "daemon reload action"
 msgid "Reload"
 msgstr "ஏற்றவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1384
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1391
 msgid "Remaining Airtime"
 msgstr ""
 
@@ -10767,7 +10852,7 @@ msgstr "வினவலை அனுப்புவதற்கு முன் 
 msgid "Removes records of the specified type(s) from answers."
 msgstr "பதில்களிலிருந்து குறிப்பிட்ட வகை (கள்) இன் பதிவுகளை நீக்குகிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3497
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3586
 msgid "Replace wireless configuration"
 msgstr "வயர்லெச் உள்ளமைவை மாற்றவும்"
 
@@ -10784,7 +10869,7 @@ msgstr "பொது விசைகள்"
 msgid "Repository Public Keys"
 msgstr "களஞ்சிய பொது விசைகள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2106
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2113
 msgid "Request"
 msgstr ""
 
@@ -10818,9 +10903,9 @@ msgstr "உள்வரும் செக்சம் தேவை (விர�
 msgid "Require incoming packets serialization (optional)."
 msgstr "உள்வரும் பாக்கெட்டுகள் சீரியலைசேசன் தேவை (விரும்பினால்)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2698
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3033
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3157
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2752
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3101
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3246
 msgid "Required"
 msgstr "தேவை"
 
@@ -10844,7 +10929,7 @@ msgstr "தேவை. வயர் கார்ட் பியரின் ப�
 msgid "Required. XFRM interface ID to be used for SA."
 msgstr "தேவை. எக்ச்எஃப்ஆர்எம் இடைமுக ஐடி எச்.ஏ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2694
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2747
 msgid ""
 "Required: Rejects auth if RADIUS server does not provide appropriate VLAN "
 "attributes."
@@ -10852,62 +10937,70 @@ msgstr ""
 "தேவை: ஆரம் சேவையகம் பொருத்தமான VLAN பண்புகளை வழங்கவில்லை என்றால் அங்கீகாரத்தை "
 "நிராகரிக்கிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2373
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2374
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2375
-msgid "Requires hostapd"
-msgstr "ஓச்டாப்ட் தேவை"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2379
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2380
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2381
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2382
-msgid "Requires hostapd with EAP support"
-msgstr "EAP ஆதரவுடன் ஓச்டாப்ட் தேவை"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2383
-msgid "Requires hostapd with OWE support"
-msgstr "கடன்பட்ட ஆதரவுடன் ஓச்டாப்ட் தேவை"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2376
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2377
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2378
-msgid "Requires hostapd with SAE support"
-msgstr "SAE ஆதரவுடன் ஓச்டாப்ட் தேவை"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2371
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2372
-msgid "Requires hostapd with WEP support"
-msgstr "WEP ஆதரவுடன் ஓச்டாப்ட் தேவை"
-
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2388
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2389
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2390
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2402
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2403
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2404
-msgid "Requires wpa-supplicant"
-msgstr "WPA-சப்பலேட் தேவை"
+msgid "Requires hostapd"
+msgstr "ஓச்டாப்ட் தேவை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2393
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2398
+msgid "Requires hostapd with EAP Suite-B support"
+msgstr "EAP சூட்-பி ஆதரவுடன் ஓச்டாப்ட் தேவை"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2394
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2395
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2396
-msgid "Requires wpa-supplicant with EAP support"
-msgstr "EAP ஆதரவுடன் WPA-Supplicant தேவை"
-
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2397
-msgid "Requires wpa-supplicant with OWE support"
-msgstr "கடன்பட்ட ஆதரவுடன் WPA-சுுபப்ளிகண்ட் தேவை"
+msgid "Requires hostapd with EAP support"
+msgstr "EAP ஆதரவுடன் ஓச்டாப்ட் தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2399
+msgid "Requires hostapd with OWE support"
+msgstr "கடன்பட்ட ஆதரவுடன் ஓச்டாப்ட் தேவை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2391
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2392
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2407
-msgid "Requires wpa-supplicant with SAE support"
-msgstr "SAE ஆதரவுடன் WPA-Supplicant தேவை"
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2393
+msgid "Requires hostapd with SAE support"
+msgstr "SAE ஆதரவுடன் ஓச்டாப்ட் தேவை"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2386
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2387
+msgid "Requires hostapd with WEP support"
+msgstr "WEP ஆதரவுடன் ஓச்டாப்ட் தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2404
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2405
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2406
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2419
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2420
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2421
+msgid "Requires wpa-supplicant"
+msgstr "WPA-சப்பலேட் தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2413
+msgid "Requires wpa-supplicant with EAP Suite-B support"
+msgstr "EAP சூட்-பி ஆதரவுடன் WPA-சுபப்ளிகண்ட் தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2409
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2410
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2411
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2412
+msgid "Requires wpa-supplicant with EAP support"
+msgstr "EAP ஆதரவுடன் WPA-Supplicant தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2414
+msgid "Requires wpa-supplicant with OWE support"
+msgstr "கடன்பட்ட ஆதரவுடன் WPA-சுுபப்ளிகண்ட் தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2407
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2408
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2424
+msgid "Requires wpa-supplicant with SAE support"
+msgstr "SAE ஆதரவுடன் WPA-Supplicant தேவை"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2402
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2403
 msgid "Requires wpa-supplicant with WEP support"
 msgstr "WEP ஆதரவுடன் WPA-SUPPLICANT தேவை"
 
@@ -11111,6 +11204,17 @@ msgstr ""
 msgid "Rewrite to egress device address"
 msgstr "முன்னேற்ற சாதன முகவரிக்கு மீண்டும் எழுதவும்"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2803
+msgid ""
+"Robust Security Network (RSN): Allow roaming preauth for WPA2-EAP networks "
+"(and advertise it in WLAN beacons). Only works if the specified network "
+"interface is a bridge. Shortens the time-critical reassociation process."
+msgstr ""
+"வலுவான பாதுகாப்பு பிணையம் (ஆர்.எச்.என்): WPA2-EAP நெட்வொர்க்குகளுக்கு ரோமிங் ப்ரீத் "
+"அனுமதிக்கவும் (மற்றும் WLAN பீக்கான்களில் விளம்பரம் செய்யுங்கள்). குறிப்பிட்ட பிணையம் "
+"இடைமுகம் ஒரு பாலமாக இருந்தால் மட்டுமே செயல்படும். நேர-சிக்கலான மறுசீரமைப்பு "
+"செயல்முறையை குறைக்கிறது."
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1061
 msgid "Robustness"
 msgstr "வலிமை"
@@ -11125,15 +11229,15 @@ msgstr ""
 "em> மற்றும் <em> TFTP சர்வர் ரூட் </em> TFTP சேவையகத்தை இயக்கி <em> TFTP சேவையக ரூட் "
 "</em> இலிருந்து கோப்புகளை பரிமாறவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1936
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1943
 msgid "Root mode with PREP = 0"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1937
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
 msgid "Root mode with PREP = 1"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1938
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1945
 msgid "Root mode with RANN"
 msgstr ""
 
@@ -11141,7 +11245,7 @@ msgstr ""
 msgid "Root preparation"
 msgstr "வேர் தயாரிப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1283
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
 msgid "Round interval (s)"
 msgstr ""
 
@@ -11154,7 +11258,7 @@ msgctxt "footstrap"
 msgid "Rounding"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1271
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid "Rounds"
 msgstr ""
 
@@ -11269,7 +11373,7 @@ msgstr ""
 "மூல முகவரி அல்லது இடைமுகம் போன்ற நிபந்தனைகளின் அடிப்படையில் எந்த ரூட்டிங் அட்டவணையைப் "
 "பயன்படுத்த வேண்டும் என்பதை விதிகள் தீர்மானிக்கின்றன."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:541
 msgid "Run"
 msgstr ""
 
@@ -11277,7 +11381,11 @@ msgstr ""
 msgid "Runtime error"
 msgstr "இயக்க நேர பிழை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3070
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1215
+msgid "Rx LDPC"
+msgstr "RX LDPC"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3159
 msgid "SAE-EXT-KEY (SAE-GDH)"
 msgstr ""
 
@@ -11327,13 +11435,13 @@ msgstr "Ssh-keys"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:649
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:676
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3213
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:498
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3302
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:522
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:160
 msgid "SSID"
 msgstr "Ssid"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2460
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2477
 msgid "SSID and passwords with URIencoded sequences (e.g. %20) may not work."
 msgstr ""
 
@@ -11353,7 +11461,7 @@ msgstr "SSTP சேவையகம்"
 msgid "SWAP"
 msgstr "இடமாற்றம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1270
 msgid "Sample and Hold"
 msgstr ""
 
@@ -11373,7 +11481,7 @@ msgstr "சேமி"
 msgid "Save & Apply"
 msgstr "சேமித்து விண்ணப்பிக்கவும்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:672
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:713
 msgid "Save and apply the new country before changing the operating frequency."
 msgstr ""
 
@@ -11420,11 +11528,11 @@ msgstr ""
 msgid "Scan"
 msgstr "ச்கேன்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1279
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1286
 msgid "Scan interval (s)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2547
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2564
 msgid "Scan this QR code with the client device."
 msgstr ""
 
@@ -11468,7 +11576,7 @@ msgctxt "footstrap"
 msgid "Search pages…"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:633
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:643
 msgid "Seconds"
 msgstr ""
 
@@ -11622,7 +11730,7 @@ msgstr "ஓச்ட்பெயருக்கு மாற்றுப்ப�
 msgid "Set an arbitrary resource record (RR) type."
 msgstr "தன்னிச்சையான வள பதிவு (ஆர்ஆர்) வகையை அமைக்கவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1394
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1401
 msgid "Set channel by"
 msgstr ""
 
@@ -11702,7 +11810,7 @@ msgstr "விருப்பமான பிணைய தொழில்நு�
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1538
 msgid ""
 "Settings for assisting wireless clients in roaming between multiple APs: "
 "802.11r, 802.11k and 802.11v"
@@ -11710,7 +11818,7 @@ msgstr ""
 "பல AP களுக்கு இடையில் ரோமிங்கில் வயர்லெச் வாடிக்கையாளர்களுக்கு உதவுவதற்கான அமைப்புகள்: "
 "802.11r, 802.11k மற்றும் 802.11v"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2105
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2112
 msgid "Setup command"
 msgstr ""
 
@@ -11721,11 +11829,11 @@ msgstr ""
 msgid "Short GI"
 msgstr "குறுகிய கொடுங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1435
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
 msgid "Short Guard Interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1728
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1735
 msgid "Short Preamble"
 msgstr "குறுகிய முன்னுரை"
 
@@ -11768,9 +11876,9 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:549
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:555
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:681
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3212
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3301
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:42
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:497
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:521
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:159
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:256
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:299
@@ -11778,7 +11886,7 @@ msgstr ""
 msgid "Signal"
 msgstr "குறிகை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3656
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3745
 msgid "Signal / Noise"
 msgstr "சிக்னல் / ஒலி"
 
@@ -11790,7 +11898,7 @@ msgstr "சிக்னல் தகுதி"
 msgid "Signal Refresh Rate"
 msgstr "சிக்னல் புதுப்பிப்பு வீதம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3074
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3163
 msgid ""
 "Signal Transition Disable (WPA3 Specification v3.5 section 13) so that a "
 "client which has connected once no longer downgrades to a weaker security "
@@ -11847,6 +11955,14 @@ msgstr "மெதுவாக (ஒவ்வொரு 30 விநாடிகள
 #: modules/luci-compat/luasrc/model/network.lua:1428
 msgid "Software VLAN"
 msgstr "மென்பொருள் VLAN"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1174
+msgid ""
+"Some channels may be restricted to Indoor Only use by your Regulatory "
+"Domain. Make sure to follow this advice if a channel is reported as such."
+msgstr ""
+"சில சேனல்கள் உங்கள் ஒழுங்குமுறை களத்தால் மட்டுமே உட்புற பயன்பாட்டிற்கு கட்டுப்படுத்தப்படலாம். "
+"ஒரு சேனல் அவ்வாறு புகாரளிக்கப்பட்டால் இந்த ஆலோசனையைப் பின்பற்றுவதை உறுதிசெய்க."
 
 #: modules/luci-compat/luasrc/view/cbi/header.htm:5
 msgid "Some fields are invalid, cannot save values!"
@@ -11959,7 +12075,7 @@ msgid ""
 "is still preferred (see %s, odhcpd only)."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2053
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2060
 msgid ""
 "Specifies the RSSI margin used to determine when to replace weak peer links "
 "(Range: -3 to 30)"
@@ -12027,7 +12143,7 @@ msgid ""
 msgstr "ஓச்ட்கள் இறந்துவிட்டதாக கருதப்படும் அதிகபட்ச வினாடிகளைக் குறிப்பிடுகிறது"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1182
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1225
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1232
 msgid ""
 "Specifies the maximum transmit power the wireless radio may use. Depending "
 "on regulatory requirements and wireless usage, the actual transmit power may "
@@ -12070,13 +12186,13 @@ msgstr "உருவாக்க வேண்டிய பாதை வகைய
 msgid "Specifies the rule target routing action"
 msgstr "விதி இலக்கு ரூட்டிங் செயலைக் குறிப்பிடுகிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2061
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2068
 msgid ""
 "Specifies the time in sec during which a removed peer is not allowed "
 "conection (Range: 10 to 600)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
 msgid "Specifies the value of Mesh TTL subfield (Range: 1 to 255)"
 msgstr ""
 
@@ -12165,7 +12281,7 @@ msgid ""
 msgstr ""
 "தோல்வி நிகழ்வுக்குப் பிறகு வழங்கப்பட வேண்டிய தம அறிவிப்புகளின் எண்ணிக்கையைக் குறிப்பிடவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3516
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3605
 msgid "Specify the secret encryption key here."
 msgstr "ரகசிய குறியாக்க விசையை இங்கே குறிப்பிடவும்."
 
@@ -12212,7 +12328,7 @@ msgstr "தொடங்கு"
 msgid "Start WPS"
 msgstr "WPS ஐத் தொடங்குங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2200
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2207
 msgid "Start offset must be less than period"
 msgstr ""
 
@@ -12220,11 +12336,11 @@ msgstr ""
 msgid "Start priority"
 msgstr "முன்னுரிமையைத் தொடங்குங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3405
 msgid "Start refresh"
 msgstr "புதுப்பிக்கத் தொடங்குங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2140
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2147
 msgid "Start time (µs)"
 msgstr ""
 
@@ -12237,8 +12353,8 @@ msgstr ""
 msgid "Starting configuration apply…"
 msgstr "தொடங்கும் உள்ளமைவு பொருந்தும்…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3229
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3318
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:547
 msgid "Starting wireless scan..."
 msgstr "வயர்லெச் ச்கேன் தொடங்குகிறது ..."
 
@@ -12281,8 +12397,8 @@ msgstr ""
 "ஒதுக்க நிலையான குத்தகைகள் பயன்படுத்தப்படுகின்றன. தொடர்புடைய குத்தகையுடன் கூடிய ஓச்ட்கள் "
 "மட்டுமே வழங்கப்படும் மாறும் அல்லாத இடைமுக உள்ளமைவுகளுக்கும் அவை தேவைப்படுகின்றன."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1745
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1752
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1844
 msgid "Station inactivity limit"
 msgstr "நிலைய செயலற்ற வரம்பு"
 
@@ -12310,8 +12426,8 @@ msgstr "நிறுத்து"
 msgid "Stop WPS"
 msgstr "WPS ஐ நிறுத்துங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3227
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3321
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3410
 msgid "Stop refresh"
 msgstr "புதுப்பிப்பதை நிறுத்துங்கள்"
 
@@ -12343,11 +12459,11 @@ msgid "Submenus"
 msgstr ""
 
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:61
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3541
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3630
 msgid "Submit"
 msgstr "சமர்ப்பிக்கவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2107
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2114
 msgid "Suggest"
 msgstr ""
 
@@ -12489,7 +12605,7 @@ msgstr "கணினி பதிவு இடையக அளவு"
 msgid "System running in recovery (initramfs) mode."
 msgstr "மீட்டெடுப்பில் இயங்கும் கணினி (INITRAMFS) பயன்முறையில்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:606
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:616
 msgid "TCP"
 msgstr ""
 
@@ -12525,7 +12641,7 @@ msgstr "TCP:"
 msgid "TFTP server root"
 msgstr "TFTP சேவையக ரூட்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:616
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:626
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:58
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:97
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:145
@@ -12611,15 +12727,15 @@ msgstr "தற்காலிக இடம்"
 msgid "Terminate"
 msgstr "நிறுத்தவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1405
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1412
 msgid "Test channel"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1410
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1417
 msgid "Test channel frequency (kHz)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1388
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1395
 msgid "Test channel width"
 msgstr ""
 
@@ -12836,7 +12952,7 @@ msgstr "இந்த %s ஐ அடையக்கூடிய முகவரி
 msgid "The algorithm that is used to discover mesh routes"
 msgstr "கண்ணி வழித்தடங்களைக் கண்டறிய பயன்படுத்தப்படும் வழிமுறை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3501
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3590
 msgid ""
 "The allowed characters are: <code>A-Z</code>, <code>a-z</code>, <code>0-9</"
 "code> and <code>_</code>"
@@ -12844,7 +12960,7 @@ msgstr ""
 "அனுமதிக்கப்பட்ட எழுத்துக்கள்: <code> A-Z </code>, <code> A-Z </code>, <code> 0-9 </"
 "code> மற்றும் <code> _ </code>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1913
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
 msgid "The allowed maximum number of peer links that may be established."
 msgstr ""
 
@@ -12871,7 +12987,7 @@ msgstr ""
 msgid "The configuration file could not be loaded due to the following error:"
 msgstr "பின்வரும் பிழை காரணமாக உள்ளமைவு கோப்பை ஏற்ற முடியவில்லை:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3493
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3582
 msgid ""
 "The correct SSID must be manually specified when joining a hidden wireless "
 "network"
@@ -12890,7 +13006,7 @@ msgid ""
 "can be overridden on a per-interface basis."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1319
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1326
 msgid ""
 "The default BCF is bcf_boardtype_xxxx.bin, where xxxx is the board type in "
 "OTP, or bcf_default.bin if no OTP bits are set."
@@ -13097,7 +13213,7 @@ msgstr ""
 msgid "The netfilter components below are only regarded when running fw4."
 msgstr "கீழே உள்ள நெட்ஃபில்டர் கூறுகள் FW4 ஐ இயக்கும் போது மட்டுமே கருதப்படுகின்றன."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3507
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3596
 msgid "The network name is already used"
 msgstr "பிணைய பெயர் ஏற்கனவே பயன்படுத்தப்பட்டுள்ளது"
 
@@ -13174,7 +13290,7 @@ msgid ""
 "one is expected to be in active use on the network at any given time."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2432
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2449
 msgid "The selected %s mode is incompatible with %s encryption"
 msgstr "தேர்ந்தெடுக்கப்பட்ட %s பயன்முறை %s குறியாக்கத்துடன் பொருந்தாது"
 
@@ -13327,8 +13443,8 @@ msgstr ""
 msgid "This IPv4 address of the relay"
 msgstr "ரிலேவின் இந்த ஐபிவி 4 முகவரி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2978
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3128
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3046
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3217
 msgid "This authentication type is not applicable to the selected EAP method."
 msgstr "இந்த அங்கீகார வகை தேர்ந்தெடுக்கப்பட்ட EAP முறைக்கு பொருந்தாது."
 
@@ -13340,7 +13456,7 @@ msgid ""
 "every browser."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:855
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:896
 msgid "This device is locked to this country."
 msgstr ""
 
@@ -13364,7 +13480,7 @@ msgstr ""
 "வடிவங்களின் பட்டியல் இது. மாற்றியமைக்கப்பட்ட கோப்புகள்/etc/config/மற்றும் சில கட்டமைப்புகள் "
 "தானாகவே பாதுகாக்கப்படுகின்றன."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1301
 msgid "This is dangerous; most options here won't make sense for your module."
 msgstr ""
 
@@ -13481,8 +13597,8 @@ msgstr ""
 msgid "This option adds additional record types to the cache."
 msgstr "இந்த விருப்பம் தற்காலிக சேமிப்பிற்கு கூடுதல் பதிவு வகைகளை சேர்க்கிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2933
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2990
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3058
 msgid ""
 "This option cannot be used because the ca-bundle package is not installed."
 msgstr "CA- மூட்டை தொகுப்பு நிறுவப்படாததால் இந்த விருப்பத்தைப் பயன்படுத்த முடியாது."
@@ -13531,7 +13647,7 @@ msgstr ""
 "இது நெறிமுறை பாக்கெட் பரிமாற்றங்களில் (LACPDUS) நடிகருக்கான MAC- முகவரி "
 "குறிப்பிடுகிறது. மதிப்பு சுழிய அல்லது மல்டிகாச்டாக இருக்க முடியாது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1385
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1392
 msgid "This statistic is only available in burst mode."
 msgstr ""
 
@@ -13540,7 +13656,7 @@ msgctxt "footstrap"
 msgid "This theme is not translated on this router yet."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1275
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
 msgid "Threshold"
 msgstr ""
 
@@ -13552,7 +13668,7 @@ msgstr ""
 msgid "Time Synchronization"
 msgstr "நேர ஒத்திசைவு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2886
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2954
 msgid "Time advertisement"
 msgstr "நேர விளம்பரம்"
 
@@ -13564,11 +13680,11 @@ msgstr "மில்லி விநாடிகளில் நேரம்"
 msgid "Time in seconds to spend in listening and learning states"
 msgstr "மாநிலங்களைக் கேட்பதற்கும் கற்றுக்கொள்வதற்கும் நொடிகளில் செலவழிக்க நேரம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1736
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1743
 msgid "Time interval for rekeying GTK"
 msgstr "சி.டி.கேவை மறுபரிசீலனை செய்வதற்கான நேர இடைவெளி"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2895
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2963
 msgid "Time zone"
 msgstr "நேர மண்டலம்"
 
@@ -13692,7 +13808,7 @@ msgstr ""
 "குறிப்பிட்ட முகவரிகள் அல்லது சப்நெட்களைக் கொண்டிருக்கும் பதில்களை {nxdomain} பதில்களாக "
 "மாற்றவும்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3074
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3163
 msgid "Transition Disable"
 msgstr ""
 
@@ -13776,6 +13892,10 @@ msgstr "சுரங்கப்பாதை இணைப்பு"
 msgid "Tunnel device"
 msgstr "சுரங்கப்பாதை சாதனம்"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1218
+msgid "Tx LDPC"
+msgstr "TX LDPC"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:680
 msgid "Tx-Power"
 msgstr "டிஎக்ச்-பவர்"
@@ -13795,7 +13915,7 @@ msgstr "பணி வகை"
 msgid "UC"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:607
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:617
 msgid "UDP"
 msgstr ""
 
@@ -13864,7 +13984,7 @@ msgstr "யு.சி.பி."
 msgid "UUID"
 msgstr "Uuid"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1327
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1334
 msgid "Unable to determine BCF info:"
 msgstr ""
 
@@ -14183,7 +14303,7 @@ msgstr "DHCPV6 ஐப் பயன்படுத்தவும்"
 msgid "Use DNS servers advertised by peer"
 msgstr "பியர் விளம்பரம் செய்த டிஎன்எச் சேவையகங்களைப் பயன்படுத்தவும்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:898
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:939
 msgid "Use ISO/IEC 3166 alpha2 country codes."
 msgstr "ஐஎச்ஓ/ஐஇசி 3166 ஆல்பா 2 நாட்டு குறியீடுகளைப் பயன்படுத்தவும்."
 
@@ -14265,15 +14385,15 @@ msgctxt "nft nat flag persistent"
 msgid "Use same source and destination for each connection"
 msgstr "ஒவ்வொரு இணைப்பிற்கும் ஒரே மூலத்தையும் இலக்கையும் பயன்படுத்தவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1219
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1226
 msgid "Use standard duty cycle"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2926
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2994
 msgid "Use system certificates"
 msgstr "கணினி சான்றிதழ்களைப் பயன்படுத்தவும்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2983
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3051
 msgid "Use system certificates for inner-tunnel"
 msgstr "உள்-சுரங்கத்திற்கு கணினி சான்றிதழ்களைப் பயன்படுத்தவும்"
 
@@ -14310,11 +14430,11 @@ msgstr ""
 msgid "Used"
 msgstr "பயன்படுத்தப்பட்டது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2771
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2839
 msgid "Used Key Slot"
 msgstr "பயன்படுத்தப்பட்ட விசை ச்லாட்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2814
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2882
 msgid ""
 "Used for two different purposes: RADIUS NAS ID and 802.11r R0KH-ID. Not "
 "needed with normal WPA(2)-PSK."
@@ -14484,8 +14604,8 @@ msgstr ""
 "டிஎன்எச் பதில்களை சரிபார்க்கவும் மற்றும் கேச் டிஎன்எச்எச்இசி தரவு, டிஎன்எச்எச்இசியை ஆதரிக்க "
 "மேலோடை தேவைப்படுகிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2926
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2983
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2994
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3051
 msgid ""
 "Validate server certificate using built-in system CA bundle,<br />requires "
 "the \"ca-bundle\" package"
@@ -14514,7 +14634,7 @@ msgstr ""
 msgid "Verifying the uploaded image file."
 msgstr "பதிவேற்றிய படக் கோப்பை சரிபார்க்கிறது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1331
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1338
 msgid "Version"
 msgstr ""
 
@@ -14547,52 +14667,52 @@ msgid "Virtual dynamic interface"
 msgstr "மெய்நிகர் மாறும் இடைமுகம்"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3984
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1661
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1662
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1778
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1779
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1668
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1669
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1785
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1786
 msgid "WDS"
 msgstr "Wds"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2346
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2441
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2359
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2458
 msgid "WEP Open System"
 msgstr "திறந்த அமைப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2347
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2442
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2360
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2459
 msgid "WEP Shared Key"
 msgstr "WEP பகிரப்பட்ட விசை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3516
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3605
 msgid "WEP passphrase"
 msgstr "Wep கடவுச்சொல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1538
 msgid "WLAN roaming"
 msgstr "Wlan ரோமிங்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1699
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
 msgid "WMM Mode"
 msgstr "WMM பயன்முறை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2899
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2967
 msgid "WNM Sleep Mode"
 msgstr "WNM தூக்க முறை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2971
 msgid "WNM Sleep Mode Fixes"
 msgstr "WNM தூக்க பயன்முறை சரிசெய்கிறது"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2111
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2118
 msgid "WNM-Sleep Mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3516
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3605
 msgid "WPA passphrase"
 msgstr "WPA கடவுச்சொல்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2332
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2345
 msgid ""
 "WPA-Encryption requires wpa_supplicant (for client mode) or hostapd (for AP "
 "and ad-hoc mode) to be installed."
@@ -14608,7 +14728,7 @@ msgstr "WPS நிலை"
 msgid "Waiting for device..."
 msgstr "சாதனத்திற்காக காத்திருக்கிறது ..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2088
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2095
 msgid "Wake interval (µs)"
 msgstr ""
 
@@ -14646,7 +14766,7 @@ msgstr "மென்"
 msgid "Weight"
 msgstr "எடை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1266
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1273
 msgid "Weight factor for the exponential moving average algorithm"
 msgstr ""
 
@@ -14702,7 +14822,7 @@ msgstr ""
 "பதில்களிலிருந்து சேர்க்கப்படுகின்றன, இல்லையெனில் முன்பே இருக்கும் அட்டவணை உள்ளீடுகள் மட்டுமே "
 "புதுப்பிக்கப்படும், ஆனால் புதிய ஓச்ட்கள் எதுவும் கற்றுக்கொள்ளப்படவில்லை."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2658
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2675
 msgid ""
 "When enabling WPA3-EAP, you must specify the RADIUS server details, "
 "including its port and secret."
@@ -14722,7 +14842,7 @@ msgstr ""
 "பேட்மேன்-ஏட்வ் ஒரு முனைக்கு பல வைஃபை இடைமுகங்களில் கண்ணி இயக்கும்போது அதிகபட்ச "
 "செயல்திறனைப் பெற போக்குவரத்து ஓட்டத்தை மேம்படுத்தும் திறன் கொண்டது."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2905
 msgid ""
 "When using a PSK, the PMK can be automatically generated. When enabled, the "
 "R0/R1 key options below are not applied. Disable this to use the R0 and R1 "
@@ -14732,7 +14852,7 @@ msgstr ""
 "R0/R1 முக்கிய விருப்பங்கள் பயன்படுத்தப்படாது. R0 மற்றும் R1 முக்கிய விருப்பங்களைப் "
 "பயன்படுத்த இதை முடக்கு."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1699
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
 msgid ""
 "Where Wi-Fi Multimedia (WMM) Mode QoS is disabled, clients may be limited to "
 "802.11a/802.11g rates."
@@ -14740,7 +14860,7 @@ msgstr ""
 "வைஃபை மல்டிமீடியா (WMM) பயன்முறை QoS முடக்கப்பட்டால், வாடிக்கையாளர்கள் 802.11a/802.11g "
 "விகிதங்களுக்கு மட்டுப்படுத்தப்படலாம்."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1695
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1702
 msgid ""
 "Where the ESSID is hidden, clients may fail to roam and airtime efficiency "
 "may be significantly reduced."
@@ -14753,8 +14873,8 @@ msgstr ""
 msgid "Which is used to access this %s"
 msgstr "இந்த %s ஐ அணுக இது பயன்படுகிறது"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:610
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:628
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:651
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:669
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:194
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:249
 msgid "Width"
@@ -14805,7 +14925,7 @@ msgstr "வயர்லெச் பிணையம்"
 msgid "Wireless Overview"
 msgstr "வயர்லெச் கண்ணோட்டம்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1528
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1535
 msgid "Wireless Security"
 msgstr "வயர்லெச் பாதுகாப்பு"
 
@@ -14832,6 +14952,11 @@ msgstr "வயர்லெச் பிணையம் முடக்கப்�
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1168
 msgid "Wireless network is enabled"
 msgstr "வயர்லெச் பிணையம் இயக்கப்பட்டது"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3145
+msgid "Workaround mode can only be used when acting as an access point."
+msgstr ""
+"அணுகல் புள்ளியாக செயல்படும்போது மட்டுமே பணித்திறன் பயன்முறையைப் பயன்படுத்த முடியும்."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:758
 msgid "Write received DNS queries to syslog."
@@ -14941,7 +15066,7 @@ msgstr "ஏதேனும்"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:88
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:103
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:141
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2272
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2280
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:231
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:83
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:48
@@ -14964,11 +15089,11 @@ msgstr "தானியங்கி (முடக்கப்பட்டது)
 msgid "automatic (enabled)"
 msgstr "தானியங்கி (இயக்கப்பட்டது)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2850
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2918
 msgid "automatically derived from Mobility Domain and PSK"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2821
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2889
 msgid "automatically derived from SSID"
 msgstr ""
 
@@ -14984,8 +15109,8 @@ msgstr "இடையில்:"
 msgid "bridged"
 msgstr "பிரிட்ச்"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1042
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1409
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1083
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1450
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:35
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:99
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:31
@@ -15052,7 +15177,7 @@ msgid "default: Use the configuration options above (APN, IP Type, ...)."
 msgstr ""
 "இயல்புநிலை: மேலே உள்ள உள்ளமைவு விருப்பங்களைப் பயன்படுத்தவும் (APN, IP வகை, ...)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1642
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1649
 msgid "disable"
 msgstr "முடக்கு"
 
@@ -15081,12 +15206,12 @@ msgstr "துறைமுகம் சுமைக்கு ஏற்ப போ
 msgid "dnsmasq"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:815
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:884
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:856
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:925
 msgid "driver default"
 msgstr "இயக்கி இயல்புநிலை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1724
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
 msgid "driver default (%s)"
 msgstr "இயக்கி இயல்புநிலை (%s)"
 
@@ -15136,8 +15261,8 @@ msgstr "ஆற்றல்"
 msgid "forced"
 msgstr "கட்டாயப்படுத்தப்பட்டது"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:981
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1092
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1022
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1133
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:61
 msgid "forward"
 msgstr "முன்னோக்கி"
@@ -15160,8 +15285,8 @@ msgstr "அரை-இரட்டை"
 msgid "hexadecimal encoded value"
 msgstr "எக்சாடெசிமல் குறியிடப்பட்ட மதிப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3289
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:392
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3378
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:416
 msgid "hidden"
 msgstr "மறைக்கப்பட்ட"
 
@@ -15195,11 +15320,15 @@ msgstr "உட்பட:"
 msgid "infinite (lease does not expire)"
 msgstr "எல்லையற்ற (குத்தகை காலாவதியாகாது)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:965
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1088
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1006
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1129
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "input"
 msgstr "உள்ளீடு"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2730
+msgid "integer"
+msgstr "முழு எண்"
 
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:956
 msgid "key between 8 and 63 characters"
@@ -15235,7 +15364,7 @@ msgstr "நிர்வகிக்கப்பட்ட கட்டமைப�
 msgid "maximum one \"%\""
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2469
 msgid "medium security"
 msgstr "நடுத்தர பாதுகாப்பு"
 
@@ -15248,7 +15377,7 @@ msgctxt "nft unit"
 msgid "minute"
 msgstr "நிமிடங்கள்"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
 msgid "minutes"
 msgstr "நிமிடங்கள்"
 
@@ -15260,7 +15389,7 @@ msgstr "மொபைல் வீட்டு முகவர் (எச்)"
 msgid "no"
 msgstr "இல்லை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1373
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1380
 msgid "no limit"
 msgstr ""
 
@@ -15270,7 +15399,7 @@ msgstr ""
 msgid "no link"
 msgstr "இணைப்பு இல்லை"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1724
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
 msgid "no override"
 msgstr "மேல்நோக்கி இல்லை"
 
@@ -15300,6 +15429,10 @@ msgstr "எதுவுமில்லை: ஆரம்ப இபிஎச் �
 msgid "not present"
 msgstr "இல்லை"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2730
+msgid "octet string"
+msgstr "ஆக்டெட் சரம்"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:814
 msgid "odhcpd"
 msgstr ""
@@ -15308,7 +15441,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch.js:347
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1206
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1210
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1449
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:283
 msgid "off"
 msgstr "அணை"
@@ -15332,7 +15465,7 @@ msgctxt "footstrap"
 msgid "on the canvas"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2453
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2470
 msgid "open network"
 msgstr "திறந்த பிணையம்"
 
@@ -15344,7 +15477,7 @@ msgstr ""
 msgid "other config (O)"
 msgstr "பிற கட்டமைப்பு (ஓ)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:965
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1006
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "output"
 msgstr "வெளியீடு"
@@ -15385,7 +15518,7 @@ msgstr ""
 msgid "random"
 msgstr "சீரற்ற"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1725
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1732
 msgid "randomly generated"
 msgstr "தோராயமாக உருவாக்கப்படுகிறது"
 
@@ -15411,7 +15544,7 @@ msgstr "திசைதிருப்பப்பட்டது"
 msgid "searching"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1736
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1743
 msgid "sec"
 msgstr "நொடி"
 
@@ -15433,11 +15566,15 @@ msgstr "SSTPC பதிவு-நிலை"
 msgid "stderr"
 msgstr "ச்டைடர்"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2730
+msgid "string (UTF-8)"
+msgstr "சரம் (யுடிஎஃப் -8)"
+
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:1308
 msgid "string: \"%s\""
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2451
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2468
 msgid "strong security"
 msgstr "வலுவான பாதுகாப்பு"
 
@@ -15474,7 +15611,7 @@ msgid ""
 "the uploaded file could not be removed either; it is still on the router."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2825
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2893
 msgid "time units (TUs / 1.024 ms) [1000-65535]"
 msgstr "நேர அலகுகள் (TUS / 1.024 MS) [1000-65535]"
 
@@ -15497,7 +15634,7 @@ msgstr ""
 msgid "unique value"
 msgstr "தனித்துவமான மதிப்பு"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:830
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:871
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:312
 msgid "unknown"
 msgstr "தெரியவில்லை"
@@ -15514,16 +15651,16 @@ msgid "unlimited"
 msgstr "வரம்பற்றது"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4542
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:972
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1033
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1263
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1292
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1322
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1374
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1400
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1435
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1472
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1580
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1013
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1074
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1304
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1333
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1363
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1415
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1441
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1476
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1513
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1621
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:38
 msgid "unspecified"
@@ -15752,7 +15889,7 @@ msgstr "குறைந்தது %d எழுத்துக்கள் க�
 msgid "value with at most %d characters"
 msgstr "அதிகபட்சம் %d எழுத்துக்களுடன் மதிப்பு"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2453
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2470
 msgid "weak security"
 msgstr "பலவீனமான பாதுகாப்பு"
 

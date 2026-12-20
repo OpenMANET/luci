@@ -115,16 +115,16 @@ msgstr "(ຊ່ວງເວລາ %d ນາທີ, ໄລຍະຫ່າງ %d �
 msgid "(Max 1h == 3600)"
 msgstr "(ສູງສຸດ 1 ຊົ່ວໂມງ == 3600)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1013
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1019
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1156
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1180
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1054
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1060
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1197
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1221
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:88
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:91
 msgid "(empty)"
 msgstr "(ຫວ່າງເປົ່າ)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1356
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1397
 #: modules/luci-compat/luasrc/view/cbi/network_netinfo.htm:23
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:58
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:344
@@ -140,7 +140,7 @@ msgstr "+ ອີກ %d"
 msgid "-- Additional Field --"
 msgstr "-- ຊ່ອງຂໍ້ມູນເພີ່ມເຕີມ --"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1832
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1839
 msgid "-- Not set --"
 msgstr ""
 
@@ -183,11 +183,11 @@ msgctxt "sstp log level value"
 msgid "0"
 msgstr "0"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
 msgid "0 = not using RSSI threshold"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1763
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1770
 msgid "0 = not using RSSI threshold, 1 = do not change driver default"
 msgstr "0 = ບໍ່ໃຊ້ລະດັບ RSSI, 1 = ບໍ່ປ່ຽນຄ່າເລີ່ມຕົ້ນຂອງໄດເວີ"
 
@@ -396,11 +396,11 @@ msgctxt "sstp log level value"
 msgid "4"
 msgstr "4"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2819
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2887
 msgid "4-character hexadecimal ID"
 msgstr "ID ເລກຖານສິບຫົກ 4 ໂຕ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1466
 msgid "4.3V VFEM"
 msgstr ""
 
@@ -431,7 +431,7 @@ msgstr "ໂຫຼດ 5 ນາທີ:"
 msgid "5m (5 minutes)"
 msgstr "5 ນາທີ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2848
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2916
 msgid "6-octet identifier as a hex string - no colons"
 msgstr "ຕົວລະບຸ 6-octet ເປັນສະຕຣິງເລກຖານສິບຫົກ - ບໍ່ມີຈຸດສອງຈຸດ"
 
@@ -441,49 +441,49 @@ msgstr "ຕົວລະບຸ 6-octet ເປັນສະຕຣິງເລກຖ
 msgid "7d (7 days)"
 msgstr "7 ວັນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2871
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2939
 msgid "802.11k RRM"
 msgstr "802.11k RRM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2880
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2948
 msgid "802.11k: Enable beacon report via radio measurements."
 msgstr "802.11k: ເປີດໃຊ້ງານລາຍງານບີຄອນຜ່ານການວັດແທກທາງວິທະຍຸ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2944
 msgid "802.11k: Enable neighbor report via radio measurements."
 msgstr "802.11k: ເປີດໃຊ້ງານລາຍງານເພື່ອນບ້ານຜ່ານການວັດແທກທາງວິທະຍຸ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2808
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
 msgid "802.11r Fast Transition"
 msgstr "802.11r ການປ່ຽນຜ່ານຢ່າງໄວວາ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1537
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1544
 msgid "802.11s? Install mesh wpad"
 msgstr "802.11s? ຕິດຕັ້ງ mesh wpad"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1745
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1752
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1844
 msgid "802.11v: BSS Max Idle. Units: seconds."
 msgstr "802.11v: BSS Max Idle. ໜ່ວຍ: ວິນາທີ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2906
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2974
 msgid "802.11v: Basic Service Set (BSS) transition management."
 msgstr "802.11v: ການຈັດການການປ່ຽນຜ່ານ Basic Service Set (BSS)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2895
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2963
 msgid "802.11v: Local Time Zone Advertisement in management frames."
 msgstr "802.11v: ການປະກາດເຂດເວລາທ້ອງຖິ່ນໃນເຟຣມການຈັດການ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2978
 msgid ""
 "802.11v: Proxy ARP enables non-AP STA to remain in power-save for longer."
 msgstr "802.11v: Proxy ARP ຊ່ວຍໃຫ້ non-AP STA ຢູ່ໃນໂໝດປະຢັດພະລັງງານໄດ້ດົນຂຶ້ນ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2886
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2954
 msgid "802.11v: Time Advertisement in management frames."
 msgstr "802.11v: ການປະກາດເວລາໃນເຟຣມການຈັດການ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2899
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2967
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode (extended sleep mode "
 "for stations)."
@@ -491,7 +491,7 @@ msgstr ""
 "802.11v: ໂໝດນອນຫຼັບ Wireless Network Management (WNM) "
 "(ໂໝດນອນຫຼັບແບບຂະຫຍາຍສຳລັບສະຖານີ)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2971
 msgid ""
 "802.11v: Wireless Network Management (WNM) Sleep Mode Fixes: Prevents "
 "reinstallation attacks."
@@ -499,28 +499,28 @@ msgstr ""
 "802.11v: ການແກ້ໄຂໂໝດນອນຫຼັບ Wireless Network Management (WNM): "
 "ປ້ອງກັນການໂຈມຕີແບບຕິດຕັ້ງຊ້ຳ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3049
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3173
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3117
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3262
 msgid "802.11w Association SA Query maximum timeout"
 msgstr "802.11w ເວລາໝົດອາຍຸສູງສຸດຂອງ SA Query ການເຊື່ອມຕໍ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3056
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3180
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3269
 msgid "802.11w Association SA Query retry timeout"
 msgstr "802.11w ເວລາລອງໃໝ່ຂອງ SA Query ການເຊື່ອມຕໍ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3030
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3154
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3098
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3243
 msgid "802.11w Management Frame Protection"
 msgstr "802.11w ການປ້ອງກັນເຟຣມການຈັດການ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3049
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3173
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3117
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3262
 msgid "802.11w maximum timeout"
 msgstr "802.11w ເວລາໝົດອາຍຸສູງສຸດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3056
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3180
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3269
 msgid "802.11w retry timeout"
 msgstr "802.11w ເວລາລອງໃໝ່"
 
@@ -540,11 +540,11 @@ msgstr "90 ນາທີ (ຄ່າເລີ່ມຕົ້ນ)"
 msgid "; invalid MAC:"
 msgstr "; MAC ບໍ່ຖືກຕ້ອງ:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1575
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1582
 msgid "<abbr title=\"Basic Service Set Identifier\">BSSID</abbr>"
 msgstr "<abbr title=\"Basic Service Set Identifier\">BSSID</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1565
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1572
 msgid "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 
@@ -736,7 +736,7 @@ msgstr ""
 "ດັດຊະນີຕາຕະລາງແບບຕົວເລກ, ຫຼືນາມແຝງສັນຍະລັກທີ່ປະກາດໄວ້ໃນ %s. ນາມແຝງພິເສດ local (255), "
 "main (254) ແລະ default (253) ກໍສາມາດໃຊ້ໄດ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1275
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
 msgid ""
 "A quality improvement percentage for a channel to be considered \"better\""
 msgstr ""
@@ -827,7 +827,7 @@ msgstr "ADSL2+ (G.992.5) Annex B"
 msgid "ADSL2+ (G.992.5) Annex M"
 msgstr "ADSL2+ (G.992.5) Annex M"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1444
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1451
 msgid "AMPDU"
 msgstr ""
 
@@ -876,7 +876,7 @@ msgstr "ຕາຕະລາງການຈະລາຈອນ ARP \"%h\""
 msgid "ARP validation policy"
 msgstr "ນະໂຍບາຍການຢືນຢັນ ARP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
 msgid ""
 "ARP, IPv4 and IPv6 (even 802.1Q) with multicast destination MACs are unicast "
 "to the STA MAC address. Note: This is not Directed Multicast Service (DMS) "
@@ -922,9 +922,9 @@ msgstr "ໝາຍເລກອຸປະກອນ ATM"
 msgid "Absent"
 msgstr "ບໍ່ມີ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1163
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1562
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1566
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1204
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1603
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1607
 msgid "Absent Interface"
 msgstr "ອິນເຕີເຟສທີ່ບໍ່ມີ"
 
@@ -960,9 +960,9 @@ msgid "Access Concentrator"
 msgstr "Access Concentrator"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3979
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1538
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1661
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1778
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1545
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1668
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1785
 msgid "Access Point"
 msgstr "ຈຸດກະຈາຍສັນຍານ"
 
@@ -1038,7 +1038,7 @@ msgid "Active peers"
 msgstr "Peers ທີ່ເປີດໃຊ້ງານ"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3980
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1540
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1547
 #: protocols/luci-proto-hnet/htdocs/luci-static/resources/protocol/hnet.js:23
 msgid "Ad-Hoc"
 msgstr "Ad-Hoc"
@@ -1255,7 +1255,7 @@ msgstr "ການຈັດການ"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:42
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:135
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1157
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1530
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1537
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:220
 msgid "Advanced Settings"
 msgstr "ການຕັ້ງຄ່າຂັ້ນສູງ"
@@ -1264,13 +1264,13 @@ msgstr "ການຕັ້ງຄ່າຂັ້ນສູງ"
 msgid "Advanced device options"
 msgstr "ທາງເລືອກອຸປະກອນຂັ້ນສູງ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1951
 msgid ""
 "Advertise that this mesh station has access to a broader network beyond the "
 "MBSS"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3155
 msgid ""
 "Advertise the GCMP-256 pairwise cipher. Mandatory for Wi-Fi 7 (EHT) and "
 "recommended otherwise, but some clients and chipsets fail to associate when "
@@ -1282,7 +1282,7 @@ msgstr ""
 "ເປີດໃຊ້ໂດຍເລີ່ມຕົ້ນສະເພາະໃນໂໝດເຂົ້າກັນໄດ້ (Compatibility Mode) ຂອງຄື້ນວິທະຍຸ Wi-Fi 7 (EHT) "
 "ເທົັ້ນັ້ນ, ນອກນັ້ນແມ່ນປິດໄວ້."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3070
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3159
 msgid ""
 "Advertise the SAE-EXT-KEY AKM (SAE using a group-dependent hash). Mandatory "
 "for Wi-Fi 7 (EHT) and recommended otherwise, but some clients misbehave when "
@@ -1329,7 +1329,7 @@ msgstr "ພອດລວມ (Aggregation)"
 msgid "Alert"
 msgstr "ແຈ້ງເຕືອນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1261
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1268
 msgid "Algorithm"
 msgstr ""
 
@@ -1389,7 +1389,7 @@ msgstr ""
 msgid "Allow <abbr title=\"Secure Shell\">SSH</abbr> password authentication"
 msgstr "ອະນຸຍາດການຢືນຢັນຕົວຕົນດ້ວຍລະຫັດຜ່ານ <abbr title=\"Secure Shell\">SSH</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1755
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1762
 msgid "Allow AP mode to disconnect STAs based on low ACK condition"
 msgstr "ອະນຸຍາດໃຫ້ໂໝດ AP ຕັດການເຊື່ອມຕໍ່ STA ໂດຍອີງໃສ່ສະພາບ ACK ຕໍ່າ"
 
@@ -1401,7 +1401,7 @@ msgstr ""
 "ອະນຸຍາດໃຫ້ Yggdrasil Jumper ຕັ້ງຄ່າ Yggdrasil ດ້ວຍທີ່ຢູ່ທີ່ລໍຟັງທີ່ເໝາະສົມ "
 "ແລະພອດແບບສຸ່ມໂດຍອັດຕະໂນມັດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1644
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1651
 msgid "Allow all except listed"
 msgstr "ອະນຸຍາດທັງໝົດຍົກເວັ້ນທີ່ຢູ່ໃນລາຍການ"
 
@@ -1413,7 +1413,7 @@ msgstr "ອະນຸຍາດການເຂົ້າເຖິງ UCI ເຕັ�
 msgid "Allow legacy 802.11b rates"
 msgstr "ອະນຸຍາດອັດຕາ 802.11b ແບບເກົ່າ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1643
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1650
 msgid "Allow listed only"
 msgstr "ອະນຸຍາດສະເພາະທີ່ຢູ່ໃນລາຍການເທົ່ານັ້ນ"
 
@@ -1553,7 +1553,7 @@ msgid ""
 "default route is present."
 msgstr "ປະກາດອຸປະກອນນີ້ເປັນເຣົາເຕີເລີ່ມຕົ້ນ ໂດຍບໍ່ສົນໃຈວ່າຈະມີ prefix ຫຼື ເສັ້ນທາງເລີ່ມຕົ້ນຫຼືບໍ່."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3022
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3090
 msgid "Anonymous Identity"
 msgstr "ຕົວຕົນນິລະນາມ"
 
@@ -1575,9 +1575,9 @@ msgctxt "nft match any traffic"
 msgid "Any packet"
 msgstr "ແພັກເກັດໃດໆ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:980
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1070
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1092
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1021
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1111
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1133
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:60
 msgid "Any zone"
 msgstr "ໂຊນໃດກໍໄດ້"
@@ -1634,7 +1634,7 @@ msgid ""
 "Assign prefix parts using this hexadecimal subprefix ID for this interface."
 msgstr "ຈັດສັນສ່ວນຂອງ prefix ໂດຍໃຊ້ ID subprefix ເລກຖານສິບຫົກສຳລັບອິນເຕີເຟສນີ້."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3664
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3753
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:405
 msgid "Associated Stations"
 msgstr "ສະຖານີທີ່ເຊື່ອມຕໍ່ຢູ່"
@@ -1665,6 +1665,11 @@ msgstr ""
 msgid "Attempt to enable configured mount points for attached devices"
 msgstr "ພະຍາຍາມເປີດໃຊ້ຈຸດເມົາທ໌ທີ່ຕັ້ງໄວ້ສຳລັບອຸປະກອນທີ່ເຊື່ອມຕໍ່ຢູ່"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2734
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2741
+msgid "Attributes to add/replace in each request."
+msgstr "ຄຸນລັກສະນະທີ່ຈະເພີ່ມ/ປ່ຽນແທນໃນແຕ່ລະຄຳຮ້ອງຂໍ."
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:38
 msgid "Auth"
 msgstr "ການຢືນຢັນ"
@@ -1678,8 +1683,8 @@ msgstr "ກຸ່ມການຢືນຢັນ"
 msgid "Auth Priv"
 msgstr "Auth Priv"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2962
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3116
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3030
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3205
 msgid "Authentication"
 msgstr "ການຢືນຢັນຕົວຕົນ"
 
@@ -1785,7 +1790,7 @@ msgstr "Avahi IPv4LL"
 msgid "Available"
 msgstr "ມີຢູ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1910
 msgid "Available B.A.T.M.A.N. networks are: %s"
 msgstr ""
 
@@ -1821,18 +1826,18 @@ msgstr "B43 + B43C + V43"
 msgid "BR / DMR / AFTR"
 msgstr "BR / DMR / AFTR"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1830
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1837
 msgid "BSS Color"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2906
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2974
 msgid "BSS Transition"
 msgstr "ການປ່ຽນຜ່ານ BSS"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:651
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:677
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3216
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:502
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3305
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:526
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:162
 msgid "BSSID"
 msgstr "BSSID"
@@ -1846,7 +1851,7 @@ msgstr "ກັບໄປພາບລວມ"
 msgid "Back to peer configuration"
 msgstr "ກັບໄປການຕັ້ງຄ່າ peer"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2635
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2652
 msgid "Back to settings"
 msgstr "ກັບໄປການຕັ້ງຄ່າ"
 
@@ -1869,7 +1874,7 @@ msgstr "ສຳຮອງ / ແຟລຊເຟີມແວ"
 msgid "Backup file list"
 msgstr "ລາຍການໄຟລ໌ສຳຮອງ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:588
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:629
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:186
 msgid "Band"
 msgstr "ແຖບສັນຍານ"
@@ -1922,24 +1927,24 @@ msgstr ""
 "ຈະແຍກແພັກເກັດຂະໜາດໃຫຍ່ໂດຍອັດຕະໂນມັດ ແລະລວມສ່ວນທີ່ອີກຝ່າຍ. ໂດຍຄ່າເລີ່ມຕົ້ນ "
 "ການແຍກສ່ວນຈະຖືກເປີດໃຊ້ງານ ແລະບໍ່ເຮັດວຽກຖ້າແພັກເກັດມີຂະໜາດພໍດີ ແຕ່ສາມາດປິດການແຍກສ່ວນໄດ້ຢ່າງສົມບູນ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1769
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1857
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1776
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1864
 msgid "Beacon Interval"
 msgstr "ໄລຍະຫ່າງ Beacon"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2880
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2948
 msgid "Beacon Report"
 msgstr "ລາຍງານ Beacon"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2163
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2170
 msgid "Beacon max spread"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2179
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2186
 msgid "Beacon spreading cannot be used with periodic RAW"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1220
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1227
 msgid ""
 "Before disabling this in EU/GB, please check the relevant local regulatory "
 "requirements."
@@ -1958,7 +1963,7 @@ msgstr ""
 msgid "Better"
 msgstr "ດີກວ່າ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:618
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:628
 msgid "Bidir"
 msgstr ""
 
@@ -2018,7 +2023,7 @@ msgstr "ຜູກມັດກັບອິນເຕີເຟສ"
 msgid "Bitrate"
 msgstr "ອັດຕາບິດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:622
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:632
 msgid "Bitrate (#[KMG][/#])"
 msgstr ""
 
@@ -2026,7 +2031,7 @@ msgstr ""
 msgid "Bitrate (Kbits/sec)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2061
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2068
 msgid "Blacklist timeout"
 msgstr ""
 
@@ -2035,16 +2040,16 @@ msgctxt "footstrap"
 msgid "Blur"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1332
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1339
 msgid "Board"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1292
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1310
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1299
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1317
 msgid "Board Configuration File"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1350
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1357
 msgid "Board Configuration File Info"
 msgstr ""
 
@@ -2138,7 +2143,7 @@ msgstr "ເລືອກ…"
 msgid "Buffered"
 msgstr "บัຟເຟີ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1333
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1340
 msgid "Build"
 msgstr ""
 
@@ -2216,7 +2221,7 @@ msgstr "ອາດມີປະໂຫຍດຖ້າ ISP ມີເຊີບເວ�
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:52
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:185
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1411
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3537
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3626
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:155
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:327
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:73
@@ -2290,28 +2295,28 @@ msgstr "ຕຳແໜ່ງ Cell"
 msgid "Cellular Network"
 msgstr "ເຄືອຂ່າຍມືຖື"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1849
 msgid "Centralised authentication control"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2946
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3014
 msgid "Certificate constraint (Domain)"
 msgstr "ຂໍ້ຈຳກັດໃບຢັ້ງຢືນ (ໂດເມນ)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2943
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3011
 msgid "Certificate constraint (SAN)"
 msgstr "ຂໍ້ຈຳກັດໃບຢັ້ງຢືນ (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2940
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3008
 msgid "Certificate constraint (Subject)"
 msgstr "ຂໍ້ຈຳກັດໃບຢັ້ງຢືນ (Subject)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2949
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3017
 msgid "Certificate constraint (Wildcard)"
 msgstr "ຂໍ້ຈຳກັດໃບຢັ້ງຢືນ (Wildcard)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2940
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2998
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3008
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
 msgid ""
 "Certificate constraint substring - e.g. /CN=wifi.mycompany.com<br />See "
 "`logread -f` during handshake for actual values"
@@ -2319,22 +2324,22 @@ msgstr ""
 "ຂໍ້ຄວາມຍ່ອຍຂໍ້ຈຳກັດໃບຢັ້ງຢືນ - ເຊັ່ນ: /CN=wifi.mycompany.com<br />ເບິ່ງ `logread -f` "
 "ລະຫວ່າງການເຮັດ Handshake ເພື່ອເບິ່ງຄ່າຈິງ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2946
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3004
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3014
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3072
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (exact match)"
 msgstr "ຂໍ້ຈຳກັດໃບຢັ້ງຢືນທຽບກັບຄ່າ DNS SAN (ຖ້າມີ)<br />ຫຼື Subject CN (ຕ້ອງກົງກັນທຸກຕົວອັກສອນ)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2949
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3007
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3017
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3075
 msgid ""
 "Certificate constraint(s) against DNS SAN values (if available)<br />or "
 "Subject CN (suffix match)"
 msgstr "ຂໍ້ຈຳກັດໃບຢັ້ງຢືນທຽບກັບຄ່າ DNS SAN (ຖ້າມີ)<br />ຫຼື Subject CN (ຕ້ອງກົງກັນສ່ວນທ້າຍ)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2943
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3011
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3069
 msgid ""
 "Certificate constraint(s) via Subject Alternate Name values<br />(supported "
 "attributes: EMAIL, DNS, URI) - e.g. DNS:wifi.mycompany.com"
@@ -2375,35 +2380,35 @@ msgstr "ການປ່ຽນແປງໄດ້ຖືກຍົກເລີກແ
 msgid "Changes the administrator password for accessing the device"
 msgstr "ປ່ຽນລະຫັດຜ່ານຜູ້ເບິ່ງແຍງລະບົບເພື່ອເຂົ້າເຖິງອຸປະກອນ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:619
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:660
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:190
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:410
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:621
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:679
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3214
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:499
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3303
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:523
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:188
 msgid "Channel"
 msgstr "ຊ່ອງສັນຍານ"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:448
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:472
 #: modules/luci-mod-status/root/usr/share/luci/menu.d/luci-mod-status.json:153
 msgid "Channel Analysis"
 msgstr "ວິເຄາະຊ່ອງສັນຍານ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1362
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
 msgid "Channel Test"
 msgstr ""
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:500
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:524
 msgid "Channel Width"
 msgstr "ຄວາມກວ້າງຂອງຊ່ອງສັນຍານ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:600
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:641
 msgid "Channelization"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:599
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:640
 msgid ""
 "Channelization standard; this will affect available channels and hence "
 "interoperability"
@@ -2413,7 +2418,7 @@ msgstr ""
 msgid "Check filesystems before mount"
 msgstr "ກວດສອບລະບົບໄຟລ໌ກ່ອນ Mount"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3497
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3586
 msgid "Check this option to delete the existing networks from this radio."
 msgstr "ໝາຍຕົວເລືອກນີ້ເພື່ອລຶບເຄືອຂ່າຍທີ່ມີຢູ່ອອກຈາກວິທະຍຸນີ້."
 
@@ -2426,12 +2431,12 @@ msgstr "ກຳລັງກວດສອບແຟ້ມເກັບຂໍ້ມູ
 msgid "Checking image…"
 msgstr "ກຳລັງກວດສອບຮູບພາບ…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1334
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1341
 msgid "Chips"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3189
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3197
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3278
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3286
 msgid "Choose (if empty, default)"
 msgstr ""
 
@@ -2454,7 +2459,7 @@ msgid "Choose mtdblock"
 msgstr "ເລືອກ mtdblock"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:623
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3527
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3616
 msgid ""
 "Choose the firewall zone you want to assign to this interface. Select "
 "<em>unspecified</em> to remove the interface from the associated zone or "
@@ -2465,7 +2470,7 @@ msgstr ""
 "ເພື່ອເອົາ Interface ອອກຈາກ Zone ຫຼື ຕື່ມໃສ່ຊ່ອງ <em>custom</em> ເພື່ອກຳນົດ Zone ໃໝ່ ແລະ "
 "ຜູກ Interface ໃສ່ມັນ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1578
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1585
 msgid ""
 "Choose the network(s) you want to attach to this wireless interface or fill "
 "out the <em>custom</em> field to define a new network."
@@ -2473,7 +2478,7 @@ msgstr ""
 "ເລືອກເຄືອຂ່າຍທີ່ຕ້ອງການຜູກໃສ່ Wireless interface ນີ້ ຫຼື ຕື່ມໃສ່ຊ່ອງ <em>custom</em> "
 "ເພື່ອສ້າງເຄືອຂ່າຍໃໝ່."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2270
 msgid "Cipher"
 msgstr "Cipher"
 
@@ -2503,9 +2508,9 @@ msgstr ""
 "ຄຸນສົມບັດນີ້ແມ່ນສຳລັບຜູ້ຊ່ຽວຊານ!)"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3981
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1539
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1662
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1779
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1546
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1669
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1786
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv.js:88
 msgid "Client"
 msgstr "ລູກຄ້າ"
@@ -2550,7 +2555,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:64
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:85
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3661
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3750
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:518
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/index.js:27
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:355
@@ -2605,7 +2610,7 @@ msgctxt "footstrap"
 msgid "Compact"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3063
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3152
 msgid ""
 "Complicates key reinstallation attacks on the client side by disabling "
 "retransmission of EAPOL-Key frames that are used to install keys. This "
@@ -2844,7 +2849,7 @@ msgid "Country"
 msgstr "ປະເທດ"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1185
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1216
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1223
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:189
 msgid "Country Code"
 msgstr "ລະຫັດປະເທດ"
@@ -2858,7 +2863,7 @@ msgid "Create"
 msgstr "ສ້າງ"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:623
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3527
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3616
 msgid "Create / Assign firewall-zone"
 msgstr "ສ້າງ / ມອບໝາຍ Firewall-zone"
 
@@ -2890,19 +2895,19 @@ msgstr "ລະດັບ Log ຂອງ Cron"
 msgid "Cross Pass (Japan only)"
 msgstr "Cross Pass (ຍີ່ປຸ່ນເທົ່ານັ້ນ)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2158
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2165
 msgid "Cross slot"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1293
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1311
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1300
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1318
 msgid ""
 "Current Board Configuration File. If unset, will default to "
 "bcf_boardtype_xxxx.bin, where xxxx is the board type in OTP, or bcf_default."
 "bin if no OTP bits are set."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:829
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:870
 msgid "Current power"
 msgstr "ພະລັງງານປັດຈຸບັນ"
 
@@ -2916,13 +2921,13 @@ msgctxt "nft meta day"
 msgid "Current weekday"
 msgstr "ມື້ຂອງອາທິດປັດຈຸບັນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3187
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3195
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3276
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3284
 msgid "Custom Diffie-Hellman Groups"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1587
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1589
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1628
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1630
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:51
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_ifacelist.htm:82
@@ -2954,15 +2959,15 @@ msgstr ""
 msgid "DAD transmits"
 msgstr "DAD transmits"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2728
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2786
 msgid "DAE-Client"
 msgstr "DAE-Client"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2733
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2791
 msgid "DAE-Port"
 msgstr "DAE-Port"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2739
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2797
 msgid "DAE-Secret"
 msgstr "DAE-Secret"
 
@@ -3053,7 +3058,7 @@ msgstr "DNS Servers"
 msgid "DNS query port"
 msgstr "ພອດສອບຖາມ DNS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:721
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:731
 msgid "DNS server"
 msgstr ""
 
@@ -3119,8 +3124,8 @@ msgstr "ສະຖານະ DSL"
 msgid "DSL line mode"
 msgstr "ໂໝດສາຍ DSL"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1821
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1738
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1828
 msgid "DTIM Interval"
 msgstr "ໄລຍະເວລາ DTIM"
 
@@ -3283,8 +3288,8 @@ msgstr "ການຮ້ອງຂໍລຶບລົ້ມເຫຼວ: %s"
 msgid "Delete this network"
 msgstr "ລຶບເຄືອຂ່າຍນີ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1821
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1738
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1828
 msgid "Delivery Traffic Indication Message Interval"
 msgstr "ໄລຍະເວລາ Delivery Traffic Indication Message"
 
@@ -3353,13 +3358,13 @@ msgctxt "nft ip dport"
 msgid "Destination port"
 msgstr "ພອດປາຍທາງ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:955
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1061
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:996
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1102
 msgid "Destination zone"
 msgstr "ໂຊນປາຍທາງ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:963
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1088
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1004
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1129
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:43
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:54
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -3432,7 +3437,7 @@ msgstr "ອຸປະກອນ"
 msgid "Devices &amp; Ports"
 msgstr "ອຸປະກອນ &amp; ພອດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:762
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:772
 #: modules/luci-mod-network/root/usr/share/luci/menu.d/luci-mod-network.json:93
 msgid "Diagnostics"
 msgstr "ການວິນິດໄສ"
@@ -3516,11 +3521,11 @@ msgstr "ປິດໃຊ້ງານການຊອກຫາ DNS"
 msgid "Disable Encryption"
 msgstr "ປິດໃຊ້ງານການເຂົ້າລະຫັດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1741
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1748
 msgid "Disable Inactivity Polling"
 msgstr "ປິດໃຊ້ງານ Inactivity Polling"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1950
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1957
 msgid "Disable Mesh Path Learning"
 msgstr ""
 
@@ -3536,11 +3541,12 @@ msgstr "ປິດໃຊ້ງານເຄືອຂ່າຍນີ້"
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1144
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1795
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1195
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1935
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2696
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2887
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3031
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3155
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1942
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2750
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2955
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3099
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3133
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3244
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:14
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:200
@@ -3562,7 +3568,7 @@ msgctxt "Label indicating that WireGuard peer is disabled"
 msgid "Disabled"
 msgstr "ປິດໃຊ້ງານແລ້ວ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1950
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1957
 msgid ""
 "Disables automatic HWMP path discovery which reduces the control overhead. "
 "Recommended for large fixed mesh networks where self-healing is not critical."
@@ -3572,7 +3578,7 @@ msgstr ""
 msgid "Disables this interface for MPTCP"
 msgstr "ປິດໃຊ້ງານ Interface ນີ້ສຳລັບ MPTCP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1755
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1762
 msgid "Disassociate On Low Acknowledgement"
 msgstr "Disassociate ເມື່ອການຕອບຮັບຕ່ຳ"
 
@@ -3613,7 +3619,7 @@ msgstr "ພື້ນທີ່ດິດ"
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3927
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:4432
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5384
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3239
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3328
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:390
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:54
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:75
@@ -3858,11 +3864,11 @@ msgstr "Dual-Stack Lite (RFC6333)"
 msgid "Dump cache on SIGUSR1, include requesting IP."
 msgstr "Dump cache ເມື່ອໄດ້ຮັບ SIGUSR1, ລວມທັງ IP ທີ່ຮ້ອງຂໍ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2146
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2153
 msgid "Duration (µs)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1369
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1376
 msgid "Duty cycle"
 msgstr ""
 
@@ -3871,19 +3877,19 @@ msgid "Dynamic <abbr title=\"Dynamic Host Configuration Protocol\">DHCP</abbr>"
 msgstr ""
 "Dynamic <abbr title=\"Dynamic Host Configuration Protocol\">DHCP</abbr>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2728
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2786
 msgid "Dynamic Authorization Extension client."
 msgstr "Dynamic Authorization Extension client."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2733
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2791
 msgid "Dynamic Authorization Extension port."
 msgstr "Dynamic Authorization Extension port."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2739
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2797
 msgid "Dynamic Authorization Extension secret."
 msgstr "Dynamic Authorization Extension secret."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1240
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1247
 msgid "Dynamic Channel Selection"
 msgstr ""
 
@@ -3895,7 +3901,7 @@ msgstr "Dynamic load balance"
 msgid "Dynamic tunnel"
 msgstr "Dynamic tunnel"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1849
 msgid ""
 "Dynamically adjusts the portion of stations which can send AuthReq messages"
 msgstr ""
@@ -3908,11 +3914,11 @@ msgstr ""
 "ຈັດສັນທີ່ຢູ່ DHCP ແບບ Dynamic ໃຫ້ລູກຄ້າ. ຖ້າປິດໃຊ້ງານ, ມີພຽງລູກຄ້າທີ່ມີ Static leases "
 "ເທົ່ານັ້ນທີ່ຈະຖືກໃຫ້ບໍລິການ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2723
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "E.g. <code>br-vlan</code> or <code>brvlan</code>."
 msgstr "ເຊັ່ນ: <code>br-vlan</code> ຫຼື <code>brvlan</code>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2769
 msgid "E.g. eth0, eth1"
 msgstr "ເຊັ່ນ: eth0, eth1"
 
@@ -3920,20 +3926,20 @@ msgstr "ເຊັ່ນ: eth0, eth1"
 msgid "EA-bits length"
 msgstr "ຄວາມຍາວ EA-bits"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2919
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3097
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2987
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3186
 msgid "EAP-Method"
 msgstr "EAP-Method"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1262
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1269
 msgid "EWMA"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1266
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1273
 msgid "EWMA Alpha"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2703
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2757
 msgid "Each STA is assigned its own AP_VLAN interface."
 msgstr "STA ແຕ່ລະອັນຈະຖືກມອບໝາຍ Interface AP_VLAN ຂອງຕົນເອງ."
 
@@ -4121,7 +4127,7 @@ msgstr "ເປີດໃຊ້ງານການຊອກຫາ DNS"
 msgid "Enable Debugmode"
 msgstr "ເປີດໃຊ້ງານໂໝດດີບັກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1251
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1258
 msgid "Enable Dynamic Channel Selection"
 msgstr ""
 
@@ -4163,11 +4169,15 @@ msgstr "ເປີດໃຊ້ງານ MAC address learning"
 msgid "Enable NTP client"
 msgstr "ເປີດໃຊ້ງານ NTP client"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2069
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2076
 msgid "Enable Powersave"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2678
+msgid "Enable Private PSK (PPSK)"
+msgstr "ເປີດໃຊ້ງານ Private PSK (PPSK)"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
 msgid "Enable RAW"
 msgstr ""
 
@@ -4175,11 +4185,11 @@ msgstr ""
 msgid "Enable Single DES"
 msgstr "ເປີດໃຊ້ງານ Single DES"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1959
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1966
 msgid "Enable TBTT selection and Adjustment"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1958
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1965
 msgid "Enable TBTT selection only"
 msgstr ""
 
@@ -4187,7 +4197,7 @@ msgstr ""
 msgid "Enable TFTP server"
 msgstr "ເປີດໃຊ້ງານ TFTP server"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2081
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2088
 msgid "Enable TWT"
 msgstr ""
 
@@ -4199,7 +4209,7 @@ msgstr "ເປີດໃຊ້ງານ VLAN filtering"
 msgid "Enable VLAN functionality"
 msgstr "ເປີດໃຊ້ງານການເຮັດວຽກຂອງ VLAN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3083
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3172
 msgid "Enable WPS pushbutton, requires WPA(2)-PSK/WPA3-SAE"
 msgstr "ເປີດໃຊ້ງານ WPS pushbutton, ຕ້ອງການ WPA(2)-PSK/WPA3-SAE"
 
@@ -4217,7 +4227,7 @@ msgstr ""
 "Protocol\">HTTP</abbr> ຫາພອດ <abbr title=\"Hypertext Transfer Protocol "
 "Secure\">HTTPS</abbr>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1364
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1371
 msgid "Enable channel test mode"
 msgstr ""
 
@@ -4226,7 +4236,7 @@ msgid ""
 "Enable downstream delegation of IPv6 prefixes available on this interface"
 msgstr "ເປີດໃຊ້ງານ Downstream delegation ຂອງ IPv6 prefixes ທີ່ມີໃນ Interface ນີ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3063
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3152
 msgid "Enable key reinstallation (KRACK) countermeasures"
 msgstr "ເປີດໃຊ້ງານມາດຕະການປ້ອງກັນການຕິດຕັ້ງຄີຊ້ຳ (KRACK)"
 
@@ -4234,12 +4244,12 @@ msgstr "ເປີດໃຊ້ງານມາດຕະການປ້ອງກັ
 msgid "Enable learning and aging"
 msgstr "ເປີດໃຊ້ງານ learning ແລະ aging"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1973
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1980
 msgid ""
 "Enable mesh beaconless mode. Cannot be selected alongside dynamic peering."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1987
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1994
 msgid ""
 "Enable mesh dynamic peering. Cannot be selected alongside beaconless mode."
 msgstr ""
@@ -4336,7 +4346,8 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1137
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1143
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1796
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2888
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3134
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:222
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:330
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/startup.js:65
@@ -4349,25 +4360,29 @@ msgstr "ເປີດໃຊ້ງານ"
 msgid "Enabled (all CPUs)"
 msgstr "ເປີດໃຊ້ງານ (ທຸກ CPUs)"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3135
+msgid "Enabled (workaround mode)"
+msgstr "ເປີດໃຊ້ງານ (ໂໝດ Workaround)"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1048
 msgid "Enables IGMP snooping on this bridge"
 msgstr "ເປີດໃຊ້ງານ IGMP snooping ໃນ Bridge ນີ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2124
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2131
 msgid "Enables Restricted Access Window for this AP interface."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1466
 msgid "Enables a 4.3V VFEM on the HaLow module"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2111
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2118
 msgid ""
 "Enables extended sleep mode for stations. Prevents deauthentication if a "
 "station goes to sleep for multiple DTIM periods."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2808
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
 msgid ""
 "Enables fast roaming among access points that belong to the same Mobility "
 "Domain"
@@ -4403,8 +4418,8 @@ msgstr "ໂໝດ Encapsulation"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:652
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:678
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2229
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3217
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2236
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3306
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:163
 msgid "Encryption"
 msgstr "ການເຂົ້າລະຫັດ"
@@ -4510,7 +4525,7 @@ msgstr ""
 msgid "Exclude interfaces"
 msgstr "ຍົກເວັ້ນອິນເຕີເຟສ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:763
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:773
 msgid ""
 "Execution of various network commands to check the connection and name "
 "resolution to other systems."
@@ -4558,7 +4573,7 @@ msgstr "ຄາດຫວັງໝາຍເລກພອດ."
 msgid "Expecting a hexadecimal assignment hint"
 msgstr "ຄາດຫວັງຄຳແນະນຳການມອບໝາຍໃນຮູບແບບເລກຖານສິບຫົກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1378
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1385
 msgid "Expecting a percentage with at most two decimal places"
 msgstr ""
 
@@ -4615,11 +4630,11 @@ msgstr "ຂະຫຍາຍຄ່າ TTL ທີ່ສັ້ນໃຫ້ເປັ�
 msgid "External"
 msgstr "ພາຍນອກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2859
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2927
 msgid "External R0 Key Holder List"
 msgstr "ລາຍການ R0 Key Holder ພາຍນອກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2863
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2931
 msgid "External R1 Key Holder List"
 msgstr "ລາຍການ R1 Key Holder ພາຍນອກ"
 
@@ -4673,15 +4688,15 @@ msgstr "ອາຍຸຂອງລາຍການ FDB"
 msgid "FQDN"
 msgstr "FQDN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2834
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2902
 msgid "FT over DS"
 msgstr "FT ຜ່ານ DS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2833
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2901
 msgid "FT over the Air"
 msgstr "FT ແບບໄຮ້ສາຍ (Over the Air)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2831
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2899
 msgid "FT protocol"
 msgstr "ໂປຣໂຕຄອນ FT"
 
@@ -4895,7 +4910,7 @@ msgstr "ເຄື່ອງໝາຍໄຟວໍ"
 msgid "Firmware File"
 msgstr "ໄຟລ໌ເຟີມແວ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1495
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1502
 msgid "Firmware Type"
 msgstr ""
 
@@ -4972,7 +4987,7 @@ msgstr "ສຳລັບ VRF, ໃຫ້ຕິດຕັ້ງ %s"
 msgid "For bonding, install %s"
 msgstr "ສຳລັບ Bonding, ໃຫ້ຕິດຕັ້ງ %s"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1883
 msgid "For mesh mode, must be between 1000 and 2000 ms."
 msgstr ""
 
@@ -4999,9 +5014,13 @@ msgstr "ບັງຄັບ"
 msgid "Force 40MHz mode"
 msgstr "ບັງຄັບໂໝດ 40MHz"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2273
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2281
 msgid "Force CCMP (AES)"
 msgstr "ບັງຄັບ CCMP (AES)"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2283
+msgid "Force CCMP-256 (AES)"
+msgstr "ບັງຄັບ CCMP-256 (AES)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:733
 msgid ""
@@ -5012,6 +5031,14 @@ msgstr "ບັງຄັບ DHCP ໃນເຄືອຂ່າຍນີ້ເຖິ
 msgid "Force DHCP-Options"
 msgstr "ບັງຄັບ DHCP-Options"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2284
+msgid "Force GCMP (AES)"
+msgstr "ບັງຄັບ GCMP (AES)"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2285
+msgid "Force GCMP-256 (AES)"
+msgstr "ບັງຄັບ GCMP-256 (AES)"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1233
 msgid "Force IGMP version"
 msgstr "ບັງຄັບເວີຊັ່ນ IGMP"
@@ -5020,11 +5047,11 @@ msgstr "ບັງຄັບເວີຊັ່ນ IGMP"
 msgid "Force MLD version"
 msgstr "ບັງຄັບເວີຊັ່ນ MLD"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2274
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2287
 msgid "Force TKIP"
 msgstr "ບັງຄັບ TKIP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2275
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2288
 msgid "Force TKIP and CCMP (AES)"
 msgstr "ບັງຄັບ TKIP ແລະ CCMP (AES)"
 
@@ -5044,11 +5071,11 @@ msgstr "ບັງຄັບອັບເກຣດ"
 msgid "Force use of NAT-T"
 msgstr "ບັງຄັບໃຫ້ໃຊ້ NAT-T"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
 msgid "Forced listen interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1448
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1455
 msgid ""
 "Forces the listen interval in all cases (unlike max_listen_interval, which "
 "is a cap that only applies to the AP). The unified scaling factor and "
@@ -5058,6 +5085,10 @@ msgstr ""
 #: modules/luci-base/ucode/template/csrftoken.ut:8
 msgid "Form token mismatch"
 msgstr "Form token ບໍ່ກົງກັນ"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2729
+msgid "Format:"
+msgstr "ຮູບແບບ:"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1179
 msgid ""
@@ -5098,8 +5129,8 @@ msgstr "ສົ່ງຕໍ່ທຣາຟຟິກບຣອດແຄສ"
 msgid "Forward delay"
 msgstr "ການໜ່ວງເວລາສົ່ງຕໍ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1758
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1907
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1765
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1914
 msgid "Forward mesh peer traffic"
 msgstr "ສົ່ງຕໍ່ທຣາຟຟິກ Mesh peer"
 
@@ -5133,11 +5164,11 @@ msgid "Fragmentation"
 msgstr "ການແຕກແພັກເກັດ (Fragmentation)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1204
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1440
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1447
 msgid "Fragmentation Threshold"
 msgstr "ຂີດຈຳກັດການແຕກແພັກເກັດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1396
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1403
 msgid "Frequency"
 msgstr ""
 
@@ -5181,7 +5212,7 @@ msgstr "Fwmark"
 msgid "GBP"
 msgstr "GBP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3155
 msgid "GCMP-256 pairwise cipher"
 msgstr "ລະຫັດການເຂົ້າລະຫັດແບບຄູ່ GCMP-256"
 
@@ -5210,7 +5241,7 @@ msgstr "GRETAP tunnel ຜ່ານ IPv4"
 msgid "GRETAP tunnel over IPv6"
 msgstr "GRETAP tunnel ຜ່ານ IPv6"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1851
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1858
 msgid "GTK rekey period"
 msgstr ""
 
@@ -5257,7 +5288,7 @@ msgstr "ການຕັ້ງຄ່າທົ່ວໄປ"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:672
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1901
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1156
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1527
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1534
 msgid "General Setup"
 msgstr "ການຕັ້ງຄ່າທົ່ວໄປ"
 
@@ -5269,15 +5300,15 @@ msgstr "ຕົວເລືອກອຸປະກອນທົ່ວໄປ"
 msgid "Generate Config"
 msgstr "ສ້າງການຕັ້ງຄ່າ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2905
 msgid "Generate PMK locally"
 msgstr "ສ້າງ PMK ພາຍໃນອຸປະກອນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2650
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2667
 msgid "Generate QR…"
 msgstr "ສ້າງ QR…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2615
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2632
 msgid "Generate WiFi QR…"
 msgstr "ສ້າງ WiFi QR…"
 
@@ -5558,7 +5589,7 @@ msgstr "Hexdata ຈະຖືກເຂົ້າ/ຖອດລະຫັດອັດ
 msgid "Hide"
 msgstr "ຊ່ອນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1695
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1702
 msgid "Hide <abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 msgstr "ຊ່ອນ <abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
 
@@ -5570,7 +5601,7 @@ msgstr "ຊ່ອນ Chain ທີ່ຫວ່າງເປົ່າ"
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1156
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:902
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1197
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2569
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2586
 msgid "High"
 msgstr "ສູງ"
 
@@ -5587,10 +5618,10 @@ msgstr "Hook: <strong>%h</strong> (%h), ຄວາມສຳຄັນ: <strong>%d<
 msgid "Hop Penalty"
 msgstr "ຄ່າປັບ Hop"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:577
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:688
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3655
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:587
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:698
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:719
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3744
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:255
 msgid "Host"
 msgstr "ໂຮສ (Host)"
@@ -6082,8 +6113,8 @@ msgstr "IPv6-over-IPv4 (6rd)"
 msgid "IPv6-over-IPv4 (6to4)"
 msgstr "IPv6-over-IPv4 (6to4)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3020
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3146
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3088
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3235
 msgid "Identity"
 msgstr "ອັດຕະລັກ"
 
@@ -6329,6 +6360,10 @@ msgstr "Key ຂາເຂົ້າ"
 msgid "Incoming serialization"
 msgstr "Serialization ຂາເຂົ້າ"
 
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:617
+msgid "Indoor Only Channel Selected"
+msgstr "ເລືອກຊ່ອງສັນຍານສຳລັບໃຊ້ພາຍໃນອາຄານເທົ່ານັ້ນ"
+
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:68
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:852
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:28
@@ -6398,19 +6433,19 @@ msgstr "Initscript"
 msgid "Initscripts"
 msgstr "Initscripts"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3004
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3072
 msgid "Inner certificate constraint (Domain)"
 msgstr "ຂໍ້ຈຳກັດ Inner certificate (ໂດເມນ)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3069
 msgid "Inner certificate constraint (SAN)"
 msgstr "ຂໍ້ຈຳກັດ Inner certificate (SAN)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2998
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3066
 msgid "Inner certificate constraint (Subject)"
 msgstr "ຂໍ້ຈຳກັດ Inner certificate (Subject)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3007
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3075
 msgid "Inner certificate constraint (Wildcard)"
 msgstr "ຂໍ້ຈຳກັດ Inner certificate (Wildcard)"
 
@@ -6442,7 +6477,7 @@ msgstr "ອິນສະແຕນ \"%q\""
 msgid "Instance Details"
 msgstr "ລາຍລະອຽດອິນສະແຕນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3612
 msgid ""
 "Instead of joining any network with a matching SSID, only connect to the "
 "BSSID <code>%h</code>."
@@ -6459,7 +6494,7 @@ msgstr "ຕົວລະບຸບັດວົງຈອນປະສົມ (ICCID)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:55
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:77
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:741
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:751
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:44
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:109
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:168
@@ -6485,7 +6520,7 @@ msgstr "ອິນເຕີເຟດ \"%h\" ຖືກໝາຍເປັນ Master
 msgid "Interface %q device auto-migrated from %q to %q."
 msgstr "ອຸປະກອນອິນເຕີເຟດ %q ຖືກຍົກຍ້າຍອັດຕະໂນມັດຈາກ %q ໄປ %q."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1530
 msgid "Interface Configuration"
 msgstr "ການຕັ້ງຄ່າອິນເຕີເຟດ"
 
@@ -6528,7 +6563,7 @@ msgstr "ອິນເຕີເຟດກຳລັງເລີ່ມເຮັດວ
 msgid "Interface is stopping..."
 msgstr "ອິນເຕີເຟດກຳລັງຢຸດເຮັດວຽກ..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1715
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1722
 msgid "Interface name"
 msgstr "ຊື່ອິນເຕີເຟດ"
 
@@ -6559,11 +6594,11 @@ msgstr "ເລກລະບຸຕົວຕົນຜູ້ໃຊ້ງານເຄ
 msgid "Interval"
 msgstr "ໄລຍະຫ່າງ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1283
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
 msgid "Interval between quality assessment rounds"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1279
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1286
 msgid "Interval between subsequent channel scans in a round"
 msgstr ""
 
@@ -6695,12 +6730,12 @@ msgctxt "VLAN port state"
 msgid "Is Primary VLAN"
 msgstr "ເປັນ VLAN ຫຼັກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1720
 msgid "Isolate Bridge Port"
 msgstr "ແຍກພອດ Bridge"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1817
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1716
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1824
 msgid "Isolate Clients"
 msgstr "ແຍກລູກຂ່າຍ"
 
@@ -6728,15 +6763,15 @@ msgstr ""
 msgid "JavaScript required!"
 msgstr "ຈຳເປັນຕ້ອງໃຊ້ JavaScript!"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3297
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3386
 msgid "Join Network"
 msgstr "ເຂົ້າຮ່ວມເຄືອຂ່າຍ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3231
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3320
 msgid "Join Network: Wireless Scan"
 msgstr "ເຂົ້າຮ່ວມເຄືອຂ່າຍ: ສະແກນໄຮ້ສາຍ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3620
 msgid "Joining Network: %q"
 msgstr "ກຳລັງເຂົ້າຮ່ວມເຄືອຂ່າຍ: %q"
 
@@ -6752,7 +6787,7 @@ msgstr "ຈຳເປີ"
 msgid "Jumps to another rule specified by its priority value"
 msgstr "ກະໂດດໄປຍັງກົດລະບຽບອື່ນທີ່ລະບຸໂດຍຄ່າບູລິມະສິດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid "Keep alive offload"
 msgstr ""
 
@@ -6782,16 +6817,16 @@ msgstr "ບັນທຶກການເຮັດວຽກຂອງເຄີເນ
 msgid "Kernel Version"
 msgstr "ເວີຊັນເຄີເນລ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2745
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2807
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:238
 msgid "Key"
 msgstr "ກະແຈ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2774
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2775
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2776
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2777
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2789
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2843
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2844
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2845
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2857
 msgid "Key #%d"
 msgstr "ກະແຈ #%d"
 
@@ -7103,23 +7138,31 @@ msgid ""
 msgstr ""
 "ລາຍການຂອງ IP sets ທີ່ຈະຕື່ມຂໍ້ມູນດ້ວຍ IPs ຂອງຜົນການຊອກຫາ DNS ຂອງ FQDNs ທີ່ລະບຸໄວ້ທີ່ນີ້ດ້ວຍ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2859
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2927
 msgid ""
 "List of R0KHs in the same Mobility Domain. <br />Format: MAC-address,NAS-"
-"Identifier,128-bit key as hex string. <br />This list is used to map R0KH-ID "
+"Identifier,256-bit key as hex string. <br />This list is used to map R0KH-ID "
 "(NAS Identifier) to a destination MAC address when requesting PMK-R1 key "
 "from the R0KH that the STA used during the Initial Mobility Domain "
 "Association."
 msgstr ""
+"ລາຍການ R0KHs ໃນ Mobility Domain ດຽວກັນ. <br />ຮູບແບບ: ທີ່ຢູ່ MAC, NAS-Identifier, "
+"ກະແຈ 256-bit ເປັນສະຕຣິງເລກຖານສິບຫົກ. <br />ລາຍການນີ້ໃຊ້ເພື່ອຈັບຄູ່ R0KH-ID (NAS "
+"Identifier) ກັບທີ່ຢູ່ MAC ປາຍທາງ ເມື່ອຮ້ອງຂໍກະແຈ PMK-R1 ຈາກ R0KH ທີ່ STA "
+"ໃຊ້ໃນລະຫວ່າງການເຊື່ອມຕໍ່ Initial Mobility Domain."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2863
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2931
 msgid ""
 "List of R1KHs in the same Mobility Domain. <br />Format: MAC-address,R1KH-ID "
-"as 6 octets with colons,128-bit key as hex string. <br />This list is used "
+"as 6 octets with colons,256-bit key as hex string. <br />This list is used "
 "to map R1KH-ID to a destination MAC address when sending PMK-R1 key from the "
 "R0KH. This is also the list of authorized R1KHs in the MD that can request "
 "PMK-R1 keys."
 msgstr ""
+"ລາຍການ R1KHs ໃນ Mobility Domain ດຽວກັນ. <br />ຮູບແບບ: ທີ່ຢູ່ MAC, R1KH-ID 6 octets "
+"ທີ່ມີຈ້ຳສອງຈຸດ, ກະແຈ 256-bit ເປັນສະຕຣິງເລກຖານສິບຫົກ. <br />ລາຍການນີ້ໃຊ້ເພື່ອຈັບຄູ່ R1KH-ID "
+"ກັບທີ່ຢູ່ MAC ປາຍທາງ ເມື່ອສົ່ງກະແຈ PMK-R1 ຈາກ R0KH. ນີ້ຍັງເປັນລາຍການຂອງ R1KHs "
+"ທີ່ໄດ້ຮັບອະນຸຍາດໃນ MD ເຊິ່ງສາມາດຮ້ອງຂໍກະແຈ PMK-R1 ໄດ້."
 
 #: protocols/luci-proto-pppossh/htdocs/luci-static/resources/protocol/pppossh.js:82
 msgid "List of SSH key files for auth"
@@ -7207,7 +7250,7 @@ msgid "Load configuration…"
 msgstr "ໂຫຼດການຕັ້ງຄ່າ…"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1439
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3460
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3549
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:182
 msgid "Loading data…"
 msgstr "ກຳລັງໂຫຼດຂໍ້ມູນ…"
@@ -7343,7 +7386,7 @@ msgstr "ເຮັດໃຫ້ຄຳສອບຖາມເປັນແບບທ້
 msgid "Location Area Code"
 msgstr "ລະຫັດພື້ນທີ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3612
 msgid "Lock to BSSID"
 msgstr "ລັອກທີ່ BSSID"
 
@@ -7399,7 +7442,7 @@ msgstr "ລະດັບການບັນທຶກ (Log)"
 msgid "Log level of the <code>odhcpd</code> daemon."
 msgstr "ລະດັບການບັນທຶກຂອງ <code>odhcpd</code> daemon."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1259
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1266
 msgid "Log metrics to /var/log/[startdate]/dcs.log"
 msgstr ""
 
@@ -7446,9 +7489,13 @@ msgstr "ການກັ່ນຕອງແບບຫຼວມໆ"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1157
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:900
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2566
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2583
 msgid "Low"
 msgstr "ຕ່ຳ"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1215
+msgid "Low-Density Parity-Check"
+msgstr "ການກວດສອບຄວາມສະເໝີພາບຄວາມໜາແໜ້ນຕ່ຳ"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:763
 msgid "Lowest leased address as offset from the network address."
@@ -7469,7 +7516,7 @@ msgstr "MAC"
 msgid "MAC Address"
 msgstr "ທີ່ຢູ່ MAC"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1646
 msgid "MAC Address Filter"
 msgstr "ຕົວການກັ່ນຕອງທີ່ຢູ່ MAC"
 
@@ -7484,8 +7531,8 @@ msgstr "MAC VLAN"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1101
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:58
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1723
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3654
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1730
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3743
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:72
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:112
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:254
@@ -7504,11 +7551,11 @@ msgstr "ທີ່ຢູ່ MAC ສຳລັບ LACPDUs"
 msgid "MAC address selection policy"
 msgstr "ນະໂຍບາຍການເລືອກທີ່ຢູ່ MAC"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1529
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1536
 msgid "MAC-Filter"
 msgstr "ການກັ່ນຕອງ MAC"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1646
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1653
 msgid "MAC-List"
 msgstr "ລາຍການ MAC"
 
@@ -7522,7 +7569,7 @@ msgstr "MAP / LW4over6"
 msgid "MAP rule is invalid"
 msgstr "ກົດລະບຽບ MAP ບໍ່ຖືກຕ້ອງ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1956
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1963
 msgid "MBCA Configuration"
 msgstr ""
 
@@ -7712,7 +7759,7 @@ msgstr "ຄຳສອບຖາມພ້ອມກັນສູງສຸດ"
 msgid "Maximum age"
 msgstr "ອາຍຸສູງສຸດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1750
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1757
 msgid "Maximum allowed Listen Interval"
 msgstr "ໄລຍະຫ່າງການຟັງສູງສຸດທີ່ອະນຸຍາດ"
 
@@ -7743,7 +7790,7 @@ msgstr "ຈຳນວນລາຍການ FDB ສູງສຸດ"
 msgid "Maximum number of leased addresses."
 msgstr "ຈຳນວນທີ່ຢູ່ເຊົ່າສູງສຸດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1913
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
 msgid "Maximum number of mesh peers"
 msgstr ""
 
@@ -7774,7 +7821,7 @@ msgstr ""
 "134\">RA</abbr> ໂດຍບໍ່ໄດ້ຮ້ອງຂໍ. ຄ່າເລີ່ມຕົ້ນແມ່ນ 600 ວິນາທີ."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1182
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1225
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1232
 msgid "Maximum transmit power"
 msgstr "ພະລັງງານສົ່ງສູງສຸດ"
 
@@ -7801,7 +7848,7 @@ msgid "Mbit/s"
 msgstr "Mbit/s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:901
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2567
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2584
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:35
 msgid "Medium"
 msgstr "ປານກາງ"
@@ -7825,7 +7872,7 @@ msgctxt "footstrap"
 msgid "Menu opacity"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1951
 msgid "Mesh Gate"
 msgstr ""
 
@@ -7834,7 +7881,7 @@ msgstr ""
 msgid "Mesh ID"
 msgstr "Mesh ID"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1562
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1569
 msgid "Mesh Id"
 msgstr "Mesh Id"
 
@@ -7842,7 +7889,7 @@ msgstr "Mesh Id"
 msgid "Mesh Point"
 msgstr "Mesh Point"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1941
 msgid "Mesh Root Mode"
 msgstr ""
 
@@ -7850,11 +7897,11 @@ msgstr ""
 msgid "Mesh Routing"
 msgstr "Mesh Routing"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1533
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1540
 msgid "Mesh Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
 msgid "Mesh TTL"
 msgstr ""
 
@@ -7862,17 +7909,17 @@ msgstr ""
 msgid "Mesh and routing related options"
 msgstr "ທາງເລືອກທີ່ກ່ຽວຂ້ອງກັບ Mesh ແລະ routing"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1972
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1979
 msgid "Mesh beaconless mode (Beta)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1965
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1972
 msgid ""
 "Mesh beaconless mode (Beta) and Mesh dynamic peering (Beta) cannot be "
 "enabled at the same time."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1986
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1993
 msgid "Mesh dynamic peering (Beta)"
 msgstr ""
 
@@ -7945,7 +7992,7 @@ msgstr ""
 "ເວລາຕ່ຳສຸດທີ່ອະນຸຍາດລະຫວ່າງການສົ່ງ <abbr title=\"Router Advertisement, ICMPv6 Type "
 "134\">RA</abbr> ໂດຍບໍ່ໄດ້ຮ້ອງຂໍ. ຄ່າເລີ່ມຕົ້ນແມ່ນ 200 ວິນາທີ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2100
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2107
 msgid "Minimum wake duration (µs)"
 msgstr ""
 
@@ -7973,19 +8020,19 @@ msgstr "ລະຫັດເຄືອຂ່າຍເຄື່ອນທີ່"
 msgid "Mobile Number"
 msgstr "ເບີໂທລະສັບເຄື່ອນທີ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2819
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2887
 msgid "Mobility Domain"
 msgstr "Mobility Domain"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:579
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:620
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:182
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:546
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:87
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:650
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:675
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1536
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3215
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:501
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1543
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3304
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:525
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:161
 msgid "Mode"
 msgstr "ໂໝດ"
@@ -8039,8 +8086,8 @@ msgid "ModemManager"
 msgstr "ModemManager"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3982
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1633
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1780
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1640
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1787
 msgid "Monitor"
 msgstr "ຕິດຕາມ"
 
@@ -8120,7 +8167,7 @@ msgstr "ຍ້າຍລົງ"
 msgid "Move up"
 msgstr "ຍ້າຍຂຶ້ນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
 msgid "Multi To Unicast"
 msgstr "Multi ເປັນ Unicast"
 
@@ -8153,20 +8200,24 @@ msgstr "ກົດລະບຽບ Multicast"
 msgid "Multicast to unicast"
 msgstr "Multicast ເປັນ unicast"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1870
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1877
 msgid "Must be a valid integer"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1879
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1886
 msgid "Must be between 21 and 10000 ms."
 msgstr ""
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2724
+msgid "Must be in %s format."
+msgstr "ຕ້ອງຢູ່ໃນຮູບແບບ %s."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
 msgid "My Peer"
 msgstr "Peer ຂອງຂ້ອຍ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2814
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2882
 msgid "NAS ID"
 msgstr "NAS ID"
 
@@ -8234,13 +8285,13 @@ msgstr "ຊື່"
 msgid "Name already exists."
 msgstr "ມີຊື່ນີ້ຢູ່ແລ້ວ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3500
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3589
 msgid ""
 "Name for OpenWrt network configuration. (No relation to wireless network "
 "name/SSID)"
 msgstr "ຊື່ສຳລັບການຕັ້ງຄ່າເຄືອຂ່າຍ OpenWrt. (ບໍ່ກ່ຽວຂ້ອງກັບຊື່ເຄືອຂ່າຍໄຮ້ສາຍ/SSID)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3499
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3588
 msgid "Name of the new network"
 msgstr "ຊື່ຂອງເຄືອຂ່າຍໃໝ່"
 
@@ -8271,7 +8322,7 @@ msgstr "ການນຳທາງ"
 msgid "Nebula Network"
 msgstr "ເຄືອຂ່າຍ Nebula"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2876
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2944
 msgid "Neighbour Report"
 msgstr "ລາຍງານເພື່ອນບ້ານ"
 
@@ -8284,8 +8335,8 @@ msgid "Netfilter table name"
 msgstr "ຊື່ຕາຕະລາງ Netfilter"
 
 #: modules/luci-base/root/usr/share/luci/menu.d/luci-base.json:45
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1578
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3653
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1585
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3742
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/connections.js:510
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/30_network.js:79
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:253
@@ -8304,7 +8355,7 @@ msgstr "ໂໝດເຄືອຂ່າຍ"
 msgid "Network Registration"
 msgstr "ການລົງທະບຽນເຄືອຂ່າຍ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3493
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3582
 msgid "Network SSID"
 msgstr "SSID ເຄືອຂ່າຍ"
 
@@ -8420,7 +8471,7 @@ msgstr "ບໍ່ມີເຊີບເວີ DHCP ທີ່ຕັ້ງຄ່າ
 msgid "No Data"
 msgstr "ບໍ່ມີຂໍ້ມູນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2446
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2463
 msgid "No Encryption"
 msgstr "ບໍ່ມີການເຂົ້າລະຫັດ"
 
@@ -8519,7 +8570,7 @@ msgstr ""
 msgid "No host route"
 msgstr "ບໍ່ມີ host route"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1324
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1331
 msgid "No information about current BCF available."
 msgstr ""
 
@@ -8625,7 +8676,7 @@ msgstr "ຂອບສັນຍານລົບກວນ"
 msgid "Noise:"
 msgstr "ສັນຍານລົບກວນ:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2169
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2176
 msgid "Nominal STAs per beacon"
 msgstr ""
 
@@ -8709,11 +8760,19 @@ msgstr ""
 msgid "Note: IPv4 only."
 msgstr "ໝາຍເຫດ: IPv4 ເທົ່ານັ້ນ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3030
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3098
 msgid ""
 "Note: Some wireless drivers do not fully support 802.11w. E.g. mwlwifi may "
 "have problems"
 msgstr "ໝາຍເຫດ: ໄດເວີໄຮໄຣ້ບາງອັນບໍ່ຮອງຮັບ 802.11w ຢ່າງເຕັມທີ່. ເຊັ່ນ: mwlwifi ອາດມີບັນຫາ"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3132
+msgid ""
+"Note: Workaround mode allows a STA that claims OCV capability to connect "
+"even if the STA doesn't send OCI or negotiate PMF."
+msgstr ""
+"ໝາຍເຫດ: ໂໝດແກ້ໄຂບັນຫາຊົ່ວຄາວ (Workaround) ອະນຸຍາດໃຫ້ STA ທີ່ອ້າງວ່າຮອງຮັບ OCV "
+"ສາມາດເຊື່ອມຕໍ່ໄດ້ເຖິງແມ່ນວ່າ STA ຈະບໍ່ສົ່ງ OCI ຫຼື ເຈລະຈາ PMF."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1131
 msgid ""
@@ -8761,7 +8820,7 @@ msgstr ""
 "ຈຳນວນແພັກເກັດທີ່ຈະສົ່ງຜ່ານສະເລບ (slave) ກ່ອນຍ້າຍໄປອັນຖັດໄປ. ສະເລບຈະຖືກເລືອກແບບສຸ່ມເມື່ອຕັ້ງເປັນ "
 "0."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1271
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid ""
 "Number of scans before determining if a channel switch should be triggered."
 msgstr ""
@@ -8770,7 +8829,7 @@ msgstr ""
 msgid "Number of seconds between sent learning packets"
 msgstr "ຈຳນວນວິນາທີລະຫວ່າງການສົ່ງແພັກເກັດການຮຽນຮູ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2152
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2159
 msgid "Number of slots"
 msgstr ""
 
@@ -8818,7 +8877,7 @@ msgstr "ປິດໝາຍເຖິງການຈະລາຈອນ VRF ຈະ�
 msgid "Off-State Delay"
 msgstr "ດີເລສຖານະປິດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2707
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2762
 msgid ""
 "Off: <code>vlanXXX</code>, e.g., <code>vlan1</code>. On: "
 "<code>vlan_tagged_interface.XXX</code>, e.g. <code>eth0.1</code>."
@@ -8832,7 +8891,7 @@ msgid ""
 "file"
 msgstr "ປິດ: ໃຊ້ທຸກໄຟລ໌ໃນໄດເລັກທໍຣີ ລວມທັງໄຟລ໌ໂຮສສະເພາະອິນສະແຕນສ໌"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1459
 msgid "Offload IPv4 keep alive frames to hardware"
 msgstr ""
 
@@ -8845,7 +8904,7 @@ msgid ""
 "is limited or can be temporarily turned off."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:645
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:655
 msgid "Omit (secs)"
 msgstr ""
 
@@ -8989,12 +9048,16 @@ msgstr ""
 "ເຮັດວຽກໃນ <em>ໂໝດຣີເລ (relay mode)</em> ຖ້າມີພຣີຟິກ IPv6 ຈາກອັບສະຕຣີມ (upstream), "
 "ຖ້າບໍ່ດັ່ງນັ້ນໃຫ້ປິດການໃຊ້ງານບໍລິການ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1395
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3132
+msgid "Operating Channel Validation"
+msgstr "ການກວດສອບຊ່ອງສັນຍານທີ່ໃຊ້ງານ (Operating Channel Validation)"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1402
 msgid "Operating class"
 msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1174
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1228
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1235
 msgid "Operating frequency"
 msgstr "ຄວາມຖີ່ທີ່ໃຊ້ງານ"
 
@@ -9027,9 +9090,9 @@ msgstr "ຕົວເລືອກຖືກປ່ຽນແປງ"
 msgid "Option removed"
 msgstr "ຕົວເລືອກຖືກລຶບ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2697
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3032
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3156
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2751
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3100
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3245
 msgid "Optional"
 msgstr "ທາງເລືອກ"
 
@@ -9212,8 +9275,8 @@ msgstr "ການຈັດລຳດັບຂາອອກ"
 msgid "Output Interface"
 msgstr "ອິນເຕີເຟສຂາອອກ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:955
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1061
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:996
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1102
 msgid "Output zone"
 msgstr "ໂຊນຂາອອກ"
 
@@ -9267,13 +9330,13 @@ msgstr "ແທນທີ່ TOS"
 msgid "Override TTL"
 msgstr "ແທນທີ່ TTL"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1723
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1730
 msgid ""
 "Override default MAC address - the range of usable addresses might be "
 "limited by the driver"
 msgstr "ແທນທີ່ທີ່ຢູ່ MAC ເລີ່ມຕົ້ນ - ຊ່ວງຂອງທີ່ຢູ່ທີ່ໃຊ້ງານໄດ້ອາດຖືກຈຳກັດໂດຍໄດເວີ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1715
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1722
 msgid "Override default interface name"
 msgstr "ແທນທີ່ຊື່ອິນເຕີເຟສເລີ່ມຕົ້ນ"
 
@@ -9379,7 +9442,7 @@ msgstr "ລະຫັດ PIN ຖືກປະຕິເສດ"
 msgid "PIO directory"
 msgstr "ໄດເລັກທໍຣີ PIO"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2854
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2922
 msgid "PMK R1 Push"
 msgstr "PMK R1 Push"
 
@@ -9495,8 +9558,8 @@ msgid "Pass-through (Mirror physical device to single MAC VLAN)"
 msgstr "Pass-through (ສະທ້ອນອຸປະກອນກາຍະພາບໄປຫາ MAC VLAN ອັນດຽວ)"
 
 #: modules/luci-base/ucode/template/sysauth.ut:29
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3024
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3149
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3092
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3238
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/password.js:51
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:145
 #: protocols/luci-proto-openfortivpn/htdocs/luci-static/resources/protocol/openfortivpn.js:103
@@ -9511,13 +9574,13 @@ msgstr "ລະຫັດຜ່ານ"
 msgid "Password authentication"
 msgstr "ການຢືນຢັນຕົວຕົນດ້ວຍລະຫັດຜ່ານ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2958
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3112
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3026
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3201
 msgid "Password of Private Key"
 msgstr "ລະຫັດຜ່ານຂອງ Private Key"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3016
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3142
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3084
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3231
 msgid "Password of inner Private Key"
 msgstr "ລະຫັດຜ່ານຂອງ Private Key ພາຍໃນ"
 
@@ -9565,18 +9628,18 @@ msgstr "ວາງ ຫຼື ລາກພັບບລິກຄີຂອງ reposi
 msgid "Paste or drag supplied WireGuard configuration file…"
 msgstr "ວາງ ຫຼື ລາກໄຟລ໌ການຕັ້ງຄ່າ WireGuard ທີ່ກ່ຽວຂ້ອງ…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2938
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3103
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3006
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3192
 msgid "Path to CA-Certificate"
 msgstr "ເສັ້ນທາງໄປຫາໃບຢັ້ງຢືນ CA (CA-Certificate)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2952
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3106
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3020
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3195
 msgid "Path to Client-Certificate"
 msgstr "ເສັ້ນທາງໄປຫາໃບຢັ້ງຢືນໄຄລ໌ເອນທ໌ (Client-Certificate)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2955
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3109
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3023
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3198
 msgid "Path to Private Key"
 msgstr "ເສັ້ນທາງໄປຫາ Private Key"
 
@@ -9584,18 +9647,18 @@ msgstr "ເສັ້ນທາງໄປຫາ Private Key"
 msgid "Path to a script to run each time the lease file changes."
 msgstr "ເສັ້ນທາງໄປຫາສະຄຣິບທີ່ຈະເຮັດວຽກທຸກຄັ້ງທີ່ໄຟລ໌ lease ປ່ຽນແປງ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2995
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3133
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3063
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3222
 msgid "Path to inner CA-Certificate"
 msgstr "ເສັ້ນທາງໄປຫາໃບຢັ້ງຢືນ CA ພາຍໃນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3010
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3136
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3078
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3225
 msgid "Path to inner Client-Certificate"
 msgstr "ເສັ້ນທາງໄປຫາໃບຢັ້ງຢືນໄຄລ໌ເອນທ໌ພາຍໃນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3013
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3139
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3081
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3228
 msgid "Path to inner Private Key"
 msgstr "ເສັ້ນທາງໄປຫາ Private Key ພາຍໃນ"
 
@@ -9703,20 +9766,20 @@ msgstr "ດຳເນີນການຣີບູດ"
 msgid "Perform reset"
 msgstr "ດຳເນີນການຣີເຊັດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2197
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2218
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2204
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2225
 msgid "Periodic RAW cannot be used with beacon spreading"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2206
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2213
 msgid "Periodic RAW period"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2185
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2192
 msgid "Periodic RAW start offset"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2221
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2228
 msgid "Periodic period must be greater than start offset"
 msgstr ""
 
@@ -9855,7 +9918,7 @@ msgstr "ພອດ"
 msgid "Potential negation of: %s"
 msgstr "ການປະຕິເສດທີ່ອາດເປັນໄປໄດ້ຂອງ: %s"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1532
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1539
 msgid "Power Save"
 msgstr ""
 
@@ -9879,7 +9942,7 @@ msgstr ""
 "ການຄວບຄຸມ Power over Ethernet (IEEE 802.3af/at/bt) ສຳລັບພອດນີ້. "
 "ຕ້ອງມີການຮອງຮັບຮາດແວ PSE."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2077
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2084
 msgid "Power save can not be enabled in multi-interface mode"
 msgstr ""
 
@@ -9936,12 +9999,12 @@ msgid ""
 msgstr ""
 "ສັນນິຖານວ່າເພຍຕາຍແລ້ວຫຼັງຈາກຈຳນວນ LCP echo failures ທີ່ກຳນົດ, ໃຊ້ 0 ເພື່ອລະເລີຍຄວາມຜິດພາດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1709
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1817
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1716
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1824
 msgid "Prevents client-to-client communication"
 msgstr "ປ້ອງກັນການສື່ສານລະຫວ່າງໄຄລ໌ເອນທ໌ (client-to-client)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1720
 msgid ""
 "Prevents communication only with targets on isolated bridge ports (while "
 "allowing it with targets on non-isolated ones). This also prevents client-to-"
@@ -9968,24 +10031,24 @@ msgstr ""
 "ປ້ອງກັນການພິຈາລະນາເສັ້ນທາງທີ່ກວ້າງເກີນໄປ. ການຕັ້ງຄ່າ 16 ຈະພິຈາລະນາເສັ້ນທາງ /17, /24, /28 ຫຼື "
 "ສະເພາະເຈາະຈົງກວ່າ ແຕ່ຈະລະເລີຍເສັ້ນທາງ /16, /8, /0 (ຄ່າເລີ່ມຕົ້ນ)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:660
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:701
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:258
 msgid "Prim Index"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:647
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:688
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:253
 msgid "Prim Width"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:659
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:700
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:259
 msgid ""
 "Primary 1MHz Channel Index; available options will vary depending on the "
 "main channel"
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:646
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:687
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:254
 msgid ""
 "Primary Channel Width; available options will vary depending on the main "
@@ -10033,6 +10096,14 @@ msgstr "ສ່ວນຕົວ (ປ້ອງກັນການສື່ສານ�
 msgid "Private Key"
 msgstr "ຄີສ່ວນຕົວ (Private Key)"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2678
+msgid ""
+"Private Pre-Shared Key (PPSK) allows the use of different Pre-Shared Key for "
+"each STA MAC address. Private MAC PSKs are stored on the RADIUS server."
+msgstr ""
+"Private Pre-Shared Key (PPSK) ອະນຸຍາດໃຫ້ໃຊ້ Pre-Shared Key ທີ່ແຕກຕ່າງກັນສຳລັບແຕ່ລະທີ່ຢູ່ "
+"STA MAC. Private MAC PSKs ຈະຖືກເກັບໄວ້ໃນເຊີເວີ RADIUS."
+
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:230
 msgid "Private key"
 msgstr "Private key"
@@ -10050,7 +10121,7 @@ msgstr "ການຕັ້ງຄ່າ PrivateKey ຫາຍໄປ ຫຼື ບ�
 msgid "Processes"
 msgstr "ໂປຣເຊສ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1370
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1377
 msgid ""
 "Proportion of airtime the radio may transmit for. Leave blank to disable and "
 "apply no limit."
@@ -10060,9 +10131,9 @@ msgstr ""
 msgid "Prot."
 msgstr "Prot."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:548
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:589
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:677
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:558
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:599
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:687
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:91
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:592
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1387
@@ -10107,11 +10178,11 @@ msgstr "ພຣັອກຊີ"
 msgid "Proxy Server"
 msgstr "ພຣັອກຊີເຊີເວີ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2978
 msgid "ProxyARP"
 msgstr "ProxyARP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1632
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1639
 msgid "Pseudo Ad-Hoc (ahdemo)"
 msgstr "Pseudo Ad-Hoc (ahdemo)"
 
@@ -10160,11 +10231,11 @@ msgstr "ການຕັ້ງຄ່າ PublicKey ບໍ່ຖືກຕ້ອງ"
 msgid "QMI Cellular"
 msgstr "QMI Cellular"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2459
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2476
 msgid "QR Code"
 msgstr "QR Code"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2565
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2582
 msgid "QR Error Correction Code Level"
 msgstr "ລະດັບ QR Error Correction Code"
 
@@ -10182,7 +10253,7 @@ msgstr ""
 "ປະລິມານຄ່າໃຊ້ຈ່າຍ ຫຼື ໄລຍະທາງໄປຍັງປາຍທາງ ໃນວິທີທີ່ຊ່ວຍໃຫ້ເຣົາເຕີສາມາດຕັດສິນໃຈຢ່າງມີຂໍ້ມູນ "
 "ກ່ຽວກັບເສັ້ນທາງທີ່ດີທີ່ສຸດເພື່ອສົ່ງຕໍ່ແພັກເກັດຂໍ້ມູນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2568
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2585
 msgid "Quartile"
 msgstr "Quartile"
 
@@ -10202,11 +10273,11 @@ msgstr "ຊ່ວງເວລາຕອບກັບ Query"
 msgid "Query upstream resolvers in the order they appear in the resolv file."
 msgstr "Query ຕົວແກ້ໄຂອັບສະຕຣີມຕາມລຳດັບທີ່ປາກົດໃນໄຟລ໌ resolv."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
 msgid "R0 Key Lifetime"
 msgstr "R0 Key Lifetime"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2848
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2916
 msgid "R1 Key Holder"
 msgstr "R1 Key Holder"
 
@@ -10214,55 +10285,63 @@ msgstr "R1 Key Holder"
 msgid "RA <abbr title=\"Prefix Information Option\">PIO</abbr> Flags"
 msgstr "RA <abbr title=\"Prefix Information Option\">PIO</abbr> Flags"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2682
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2733
+msgid "RADIUS Access-Request attributes"
+msgstr "ຄຸນລັກສະນະ RADIUS Access-Request"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2707
 msgid "RADIUS Accounting Port"
 msgstr "ພອດ RADIUS Accounting"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2688
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2713
 msgid "RADIUS Accounting Secret"
 msgstr "ລະຫັດລັບ RADIUS Accounting"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2677
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2702
 msgid "RADIUS Accounting Server"
 msgstr "ເຊີເວີ RADIUS Accounting"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2665
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2740
+msgid "RADIUS Accounting-Request attributes"
+msgstr "ຄຸນລັກສະນະ RADIUS Accounting-Request"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2688
 msgid "RADIUS Authentication Port"
 msgstr "ພອດ RADIUS Authentication"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2671
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2695
 msgid "RADIUS Authentication Secret"
 msgstr "ລະຫັດລັບ RADIUS Authentication"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2660
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2682
 msgid "RADIUS Authentication Server"
 msgstr "ເຊີເວີ RADIUS Authentication"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2694
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2747
 msgid "RADIUS Dynamic VLAN Assignment"
 msgstr "ການມອບໝາຍ VLAN ແບບໄດນາມິກ (RADIUS Dynamic VLAN Assignment)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2703
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2757
 msgid "RADIUS Per STA VLAN"
 msgstr "RADIUS Per STA VLAN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2723
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2780
 msgid "RADIUS VLAN Bridge Naming Scheme"
 msgstr "ຮູບແບບການຕັ້ງຊື່ RADIUS VLAN Bridge"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2707
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2762
 msgid "RADIUS VLAN Naming"
 msgstr "ການຕັ້ງຊື່ RADIUS VLAN"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2713
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2769
 msgid "RADIUS VLAN Tagged Interface"
 msgstr "ອິນເຕີເຟສ RADIUS VLAN Tagged"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1534
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1541
 msgid "RAW Settings"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2116
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2123
 msgid "RAW priority"
 msgstr ""
 
@@ -10270,12 +10349,16 @@ msgstr ""
 msgid "RFC3947 NAT-T mode"
 msgstr "โໝດ RFC3947 NAT-T"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2053
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2803
+msgid "RSN Preauth"
+msgstr "RSN Preauth"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2060
 msgid "RSSI margin"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1763
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1770
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
 msgid "RSSI threshold for joining"
 msgstr ""
 
@@ -10283,7 +10366,7 @@ msgstr ""
 msgid "RTS/CTS Threshold"
 msgstr "ຂີດຈຳກັດ RTS/CTS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:617
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:627
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:57
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:96
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:144
@@ -10294,7 +10377,7 @@ msgstr "RX"
 msgid "RX Rate"
 msgstr "ອັດຕາ RX"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3657
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3746
 msgid "RX Rate / TX Rate"
 msgstr "ອັດຕາ RX / ອັດຕາ TX"
 
@@ -10302,7 +10385,7 @@ msgstr "ອັດຕາ RX / ອັດຕາ TX"
 msgid "RX bitrate"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2871
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2939
 msgid ""
 "Radio Resource Measurement - Sends beacons to assist roaming. Not all "
 "clients support this."
@@ -10339,7 +10422,7 @@ msgstr "ຕ້ອງການປ່ຽນໂປຣໂຕຄອນແທ້ບໍ
 msgid "Realtime Graphs"
 msgstr "ກຣາຟແບບ Realtime"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2825
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2893
 msgid "Reassociation Deadline"
 msgstr "ກຳນົດເວລາ Reassociation"
 
@@ -10434,7 +10517,7 @@ msgstr ""
 msgid "References"
 msgstr "ການອ້າງອີງ"
 
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:453
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:477
 msgid "Refresh Channels"
 msgstr "ຣີເຟຣຊຊ່ອງສັນຍານ"
 
@@ -10442,7 +10525,7 @@ msgstr "ຣີເຟຣຊຊ່ອງສັນຍານ"
 msgid "Refreshing"
 msgstr "ກຳລັງຣີເຟຣຊ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1335
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1342
 msgid "Regdoms"
 msgstr ""
 
@@ -10522,7 +10605,7 @@ msgctxt "daemon reload action"
 msgid "Reload"
 msgstr "ຣີໂຫຼດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1384
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1391
 msgid "Remaining Airtime"
 msgstr ""
 
@@ -10624,7 +10707,7 @@ msgstr "ລຶບທີ່ຢູ່ຊັບເນັດອອກກ່ອນສ
 msgid "Removes records of the specified type(s) from answers."
 msgstr "ລຶບຣີຄອດຂອງປະເພດທີ່ລະບຸອອກຈາກຄຳຕອບ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3497
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3586
 msgid "Replace wireless configuration"
 msgstr "ປ່ຽນການຕັ້ງຄ່າໄຮໄຣ້"
 
@@ -10641,7 +10724,7 @@ msgstr "ພັບບລິກຄີຂອງ Repo"
 msgid "Repository Public Keys"
 msgstr "ພັບບລິກຄີຂອງ Repository"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2106
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2113
 msgid "Request"
 msgstr ""
 
@@ -10675,9 +10758,9 @@ msgstr "ຕ້ອງການເຊັກຊຳຂາເຂົ້າ (ທາງ�
 msgid "Require incoming packets serialization (optional)."
 msgstr "ຕ້ອງການການຈັດລຳດັບແພັກເກັດຂາເຂົ້າ (ທາງເລືອກ)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2698
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3033
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3157
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2752
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3101
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3246
 msgid "Required"
 msgstr "ຈຳເປັນ"
 
@@ -10701,68 +10784,76 @@ msgstr "ຈຳເປັນ. ພັບບລິກຄີຂອງເພຍ WireGu
 msgid "Required. XFRM interface ID to be used for SA."
 msgstr "ຈຳເປັນ. ID ອິນເຕີເຟສ XFRM ທີ່ຈະໃຊ້ສຳລັບ SA."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2694
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2747
 msgid ""
 "Required: Rejects auth if RADIUS server does not provide appropriate VLAN "
 "attributes."
 msgstr "ຈຳເປັນ: ປະຕິເສດການຢືນຢັນຕົວຕົນຖ້າເຊີເວີ RADIUS ບໍ່ໃຫ້ຄຸນລັກສະນະ VLAN ທີ່ເໝາະສົມ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2373
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2374
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2375
-msgid "Requires hostapd"
-msgstr "ຕ້ອງການ hostapd"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2379
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2380
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2381
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2382
-msgid "Requires hostapd with EAP support"
-msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ EAP"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2383
-msgid "Requires hostapd with OWE support"
-msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ OWE"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2376
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2377
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2378
-msgid "Requires hostapd with SAE support"
-msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ SAE"
-
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2371
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2372
-msgid "Requires hostapd with WEP support"
-msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ WEP"
-
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2388
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2389
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2390
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2402
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2403
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2404
-msgid "Requires wpa-supplicant"
-msgstr "ຕ້ອງການ wpa-supplicant"
+msgid "Requires hostapd"
+msgstr "ຕ້ອງການ hostapd"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2393
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2398
+msgid "Requires hostapd with EAP Suite-B support"
+msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ EAP Suite-B"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2394
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2395
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2396
-msgid "Requires wpa-supplicant with EAP support"
-msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ EAP"
-
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2397
-msgid "Requires wpa-supplicant with OWE support"
-msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ OWE"
+msgid "Requires hostapd with EAP support"
+msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ EAP"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2399
+msgid "Requires hostapd with OWE support"
+msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ OWE"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2391
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2392
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2407
-msgid "Requires wpa-supplicant with SAE support"
-msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ SAE"
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2393
+msgid "Requires hostapd with SAE support"
+msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ SAE"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2386
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2387
+msgid "Requires hostapd with WEP support"
+msgstr "ຕ້ອງການ hostapd ທີ່ມີການຮອງຮັບ WEP"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2404
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2405
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2406
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2419
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2420
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2421
+msgid "Requires wpa-supplicant"
+msgstr "ຕ້ອງການ wpa-supplicant"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2413
+msgid "Requires wpa-supplicant with EAP Suite-B support"
+msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ EAP Suite-B"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2409
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2410
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2411
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2412
+msgid "Requires wpa-supplicant with EAP support"
+msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ EAP"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2414
+msgid "Requires wpa-supplicant with OWE support"
+msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ OWE"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2407
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2408
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2424
+msgid "Requires wpa-supplicant with SAE support"
+msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ SAE"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2402
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2403
 msgid "Requires wpa-supplicant with WEP support"
 msgstr "ຕ້ອງການ wpa-supplicant ທີ່ຮອງຮັບ WEP"
 
@@ -10960,6 +11051,16 @@ msgstr "ຂຽນຕົ້ນທາງໃໝ່ເປັນ <strong>%h</strong>,
 msgid "Rewrite to egress device address"
 msgstr "ຂຽນໃໝ່ເປັນທີ່ໃຊ້ອຸປະກອນທາງອອກ"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2803
+msgid ""
+"Robust Security Network (RSN): Allow roaming preauth for WPA2-EAP networks "
+"(and advertise it in WLAN beacons). Only works if the specified network "
+"interface is a bridge. Shortens the time-critical reassociation process."
+msgstr ""
+"Robust Security Network (RSN): ອະນຸຍາດໃຫ້ roaming preauth ສຳລັບເຄືອຂ່າຍ WPA2-EAP "
+"(ແລະປະກາດໃນ WLAN beacons). ເຮັດວຽກໄດ້ກໍຕໍ່ເມື່ອອິນເຕີເຟດເຄືອຂ່າຍທີ່ລະບຸເປັນບຣິດ. "
+"ເຮັດໃຫ້ຂະບວນການ reassociation ທີ່ສຳຄັນດ້ານເວລາກະຊັບຂຶ້ນ."
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1061
 msgid "Robustness"
 msgstr "ຄວາມທົນທານ"
@@ -10974,15 +11075,15 @@ msgstr ""
 "server root</em> ເພື່ອເປີດ TFTP server ແລະໃຫ້ບໍລິການໄຟລ໌ຈາກ <em>TFTP server root</"
 "em>."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1936
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1943
 msgid "Root mode with PREP = 0"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1937
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1944
 msgid "Root mode with PREP = 1"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1938
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1945
 msgid "Root mode with RANN"
 msgstr ""
 
@@ -10990,7 +11091,7 @@ msgstr ""
 msgid "Root preparation"
 msgstr "ການກະກຽມຮາກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1283
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1290
 msgid "Round interval (s)"
 msgstr ""
 
@@ -11003,7 +11104,7 @@ msgctxt "footstrap"
 msgid "Rounding"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1271
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid "Rounds"
 msgstr ""
 
@@ -11114,7 +11215,7 @@ msgid ""
 msgstr ""
 "ກົດຈະກຳນົດວ່າຕາຕະລາງການຈັດເສັ້ນທາງໃດທີ່ຈະໃຊ້ ໂດຍອີງຕາມເງື່ອນໄຂເຊັ່ນທີ່ຢູ່ຕົ້ນທາງ ຫຼື ອິນເຕີເຟດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:541
 msgid "Run"
 msgstr ""
 
@@ -11122,7 +11223,11 @@ msgstr ""
 msgid "Runtime error"
 msgstr "ຂໍ້ຜິດພາດໃນເວລາປະມວນຜົນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3070
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1215
+msgid "Rx LDPC"
+msgstr "Rx LDPC"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3159
 msgid "SAE-EXT-KEY (SAE-GDH)"
 msgstr "SAE-EXT-KEY (SAE-GDH)"
 
@@ -11172,13 +11277,13 @@ msgstr "SSH-Keys"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:649
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:676
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3213
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:498
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3302
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:522
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:160
 msgid "SSID"
 msgstr "SSID"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2460
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2477
 msgid "SSID and passwords with URIencoded sequences (e.g. %20) may not work."
 msgstr "SSID ແລະລະຫັດຜ່ານທີ່ມີລຳດັບ URIencoded (ເຊັ່ນ: %20) ອາດຈະບໍ່ເຮັດວຽກ."
 
@@ -11198,7 +11303,7 @@ msgstr "SSTP Server"
 msgid "SWAP"
 msgstr "SWAP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1263
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1270
 msgid "Sample and Hold"
 msgstr ""
 
@@ -11218,7 +11323,7 @@ msgstr "ບັນທຶກ"
 msgid "Save & Apply"
 msgstr "ບັນທຶກ ແລະ ນຳໃຊ້"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:672
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:713
 msgid "Save and apply the new country before changing the operating frequency."
 msgstr ""
 
@@ -11265,11 +11370,11 @@ msgstr ""
 msgid "Scan"
 msgstr "ສະແກນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1279
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1286
 msgid "Scan interval (s)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2547
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2564
 msgid "Scan this QR code with the client device."
 msgstr "ສະແກນ QR code ນີ້ດ້ວຍອຸປະກອນລູກຂ່າຍ."
 
@@ -11313,7 +11418,7 @@ msgctxt "footstrap"
 msgid "Search pages…"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:633
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:643
 msgid "Seconds"
 msgstr ""
 
@@ -11466,7 +11571,7 @@ msgstr "ຕັ້ງນາມແຝງສຳລັບຊື່ໂຮສ."
 msgid "Set an arbitrary resource record (RR) type."
 msgstr "ຕັ້ງປະເພດ resource record (RR) ຕາມໃຈມັກ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1394
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1401
 msgid "Set channel by"
 msgstr ""
 
@@ -11543,7 +11648,7 @@ msgstr "ການຕັ້ງຄ່າເທັກໂນໂລຢີເຄືອ
 msgid "Settings"
 msgstr "ການຕັ້ງຄ່າ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1538
 msgid ""
 "Settings for assisting wireless clients in roaming between multiple APs: "
 "802.11r, 802.11k and 802.11v"
@@ -11551,7 +11656,7 @@ msgstr ""
 "ການຕັ້ງຄ່າເພື່ອຊ່ວຍລູກຂ່າຍໄຮ້ສາຍໃນການ roaming ລະຫວ່າງ AP ຫຼາຍຈຸດ: 802.11r, 802.11k ແລະ "
 "802.11v"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2105
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2112
 msgid "Setup command"
 msgstr ""
 
@@ -11562,11 +11667,11 @@ msgstr ""
 msgid "Short GI"
 msgstr "Short GI"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1435
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
 msgid "Short Guard Interval"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1728
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1735
 msgid "Short Preamble"
 msgstr "Short Preamble"
 
@@ -11609,9 +11714,9 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:549
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:555
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:681
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3212
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3301
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:42
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:497
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:521
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:159
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:256
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/60_wifi.js:299
@@ -11619,7 +11724,7 @@ msgstr ""
 msgid "Signal"
 msgstr "ສັນຍານ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3656
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3745
 msgid "Signal / Noise"
 msgstr "ສັນຍານ / ສຽງລົບກວນ"
 
@@ -11631,7 +11736,7 @@ msgstr "ຄຸນນະພາບສັນຍານ"
 msgid "Signal Refresh Rate"
 msgstr "ອັດຕາການໂຫຼດສັນຍານໃໝ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3074
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3163
 msgid ""
 "Signal Transition Disable (WPA3 Specification v3.5 section 13) so that a "
 "client which has connected once no longer downgrades to a weaker security "
@@ -11691,6 +11796,14 @@ msgstr "ຊ້າ (ທຸກໆ 30 ວິນາທີ)"
 #: modules/luci-compat/luasrc/model/network.lua:1428
 msgid "Software VLAN"
 msgstr "Software VLAN"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1174
+msgid ""
+"Some channels may be restricted to Indoor Only use by your Regulatory "
+"Domain. Make sure to follow this advice if a channel is reported as such."
+msgstr ""
+"ບາງຊ່ອງທາງອາດຖືກຈຳກັດໃຫ້ໃຊ້ສະເພາະພາຍໃນອາຄານໂດຍ Regulatory Domain ຂອງທ່ານ. "
+"ໃຫ້ແນ່ໃຈວ່າໄດ້ປະຕິບັດຕາມຄຳແນະນຳນີ້ຫາກມີການລາຍງານຊ່ອງທາງດັ່ງກ່າວ."
 
 #: modules/luci-compat/luasrc/view/cbi/header.htm:5
 msgid "Some fields are invalid, cannot save values!"
@@ -11806,7 +11919,7 @@ msgstr ""
 "ລະບຸຄວາມຖີ່ (ເປັນວິນາທີ) ທີ່ລູກຂ່າຍຄວນກວດສອບວ່າໂໝດ IPv6-only ຍັງເປັນທີ່ຕ້ອງການຢູ່ຫຼືບໍ່ (ເບິ່ງ %s, "
 "ສະເພາະ odhcpd)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2053
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2060
 msgid ""
 "Specifies the RSSI margin used to determine when to replace weak peer links "
 "(Range: -3 to 30)"
@@ -11869,7 +11982,7 @@ msgid ""
 msgstr "ລະບຸຈຳນວນວິນາທີສູງສຸດຫຼັງຈາກທີ່ໂຮສຈະຖືກສັນນິຖານວ່າຕາຍແລ້ວ"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1182
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1225
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1232
 msgid ""
 "Specifies the maximum transmit power the wireless radio may use. Depending "
 "on regulatory requirements and wireless usage, the actual transmit power may "
@@ -11907,13 +12020,13 @@ msgstr "ລະບຸປະເພດເສັ້ນທາງທີ່ຈະສ້
 msgid "Specifies the rule target routing action"
 msgstr "ລະບຸການດຳເນີນການຈັດເສັ້ນທາງເປົ້າໝາຍຂອງກົດ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2061
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2068
 msgid ""
 "Specifies the time in sec during which a removed peer is not allowed "
 "conection (Range: 10 to 600)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1927
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1934
 msgid "Specifies the value of Mesh TTL subfield (Range: 1 to 255)"
 msgstr ""
 
@@ -11998,7 +12111,7 @@ msgid ""
 "Specify the number of peer notifications to be issued after a failover event."
 msgstr "ລະບຸຈຳນວນການແຈ້ງເຕືອນເພື່ອນທີ່ຈະອອກຫຼັງຈາກເຫດການ failover."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3516
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3605
 msgid "Specify the secret encryption key here."
 msgstr "ລະບຸລະຫັດການເຂົ້າລະຫັດລັບທີ່ນີ້."
 
@@ -12045,7 +12158,7 @@ msgstr "ເລີ່ມຕົ້ນ"
 msgid "Start WPS"
 msgstr "ເລີ່ມ WPS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2200
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2207
 msgid "Start offset must be less than period"
 msgstr ""
 
@@ -12053,11 +12166,11 @@ msgstr ""
 msgid "Start priority"
 msgstr "ຄວາມສຳຄັນໃນການເລີ່ມຕົ້ນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3405
 msgid "Start refresh"
 msgstr "ເລີ່ມການໂຫຼດໃໝ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2140
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2147
 msgid "Start time (µs)"
 msgstr ""
 
@@ -12070,8 +12183,8 @@ msgstr ""
 msgid "Starting configuration apply…"
 msgstr "ກຳລັງເລີ່ມນຳໃຊ້ການຕັ້ງຄ່າ…"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3229
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:523
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3318
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:547
 msgid "Starting wireless scan..."
 msgstr "ກຳລັງເລີ່ມສະແກນໄຮ້ສາຍ..."
 
@@ -12114,8 +12227,8 @@ msgstr ""
 "ຍັງຈຳເປັນສຳລັບການຕັ້ງຄ່າອິນເຕີເຟດທີ່ບໍ່ແມ່ນແບບ dynamic "
 "ເຊິ່ງຈະໃຫ້ບໍລິການສະເພາະໂຮສທີ່ມີການຈອງທີ່ກ່ຽວຂ້ອງເທົ່ານັ້ນ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1745
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1752
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1844
 msgid "Station inactivity limit"
 msgstr "ຂີດຈຳກັດການບໍ່ເຄື່ອນໄຫວຂອງສະຖານີ"
 
@@ -12143,8 +12256,8 @@ msgstr "ຢຸດ"
 msgid "Stop WPS"
 msgstr "ຢຸດ WPS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3227
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3321
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3316
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3410
 msgid "Stop refresh"
 msgstr "ຢຸດການໂຫຼດໃໝ່"
 
@@ -12176,11 +12289,11 @@ msgid "Submenus"
 msgstr ""
 
 #: modules/luci-compat/luasrc/view/cbi/simpleform.htm:61
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3541
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3630
 msgid "Submit"
 msgstr "ສົ່ງ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2107
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2114
 msgid "Suggest"
 msgstr ""
 
@@ -12326,7 +12439,7 @@ msgstr "ຂະໜາດ buffer ຂອງບັນທຶກລະບົບ"
 msgid "System running in recovery (initramfs) mode."
 msgstr "ລະບົບກຳລັງເຮັດວຽກໃນໂໝດກູ້ຄືນ (initramfs)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:606
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:616
 msgid "TCP"
 msgstr ""
 
@@ -12362,7 +12475,7 @@ msgstr "TCP:"
 msgid "TFTP server root"
 msgstr "ຮາກ TFTP server"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:616
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:626
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:58
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:97
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:145
@@ -12448,15 +12561,15 @@ msgstr "ພື້ນທີ່ຊົ່ວຄາວ"
 msgid "Terminate"
 msgstr "ຢຸດການເຮັດວຽກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1405
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1412
 msgid "Test channel"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1410
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1417
 msgid "Test channel frequency (kHz)"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1388
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1395
 msgid "Test channel width"
 msgstr ""
 
@@ -12667,7 +12780,7 @@ msgstr "ທີ່ຢູ່ທີ່ %s ນີ້ສາມາດເຂົ້າ�
 msgid "The algorithm that is used to discover mesh routes"
 msgstr "ອະລະກໍຣິດທີ່ໃຊ້ເພື່ອຄົ້ນຫາເສັ້ນທາງ mesh"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3501
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3590
 msgid ""
 "The allowed characters are: <code>A-Z</code>, <code>a-z</code>, <code>0-9</"
 "code> and <code>_</code>"
@@ -12675,7 +12788,7 @@ msgstr ""
 "ຕົວອັກສອນທີ່ອະນຸຍາດແມ່ນ: <code>A-Z</code>, <code>a-z</code>, <code>0-9</code> ແລະ "
 "<code>_</code>"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1913
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1920
 msgid "The allowed maximum number of peer links that may be established."
 msgstr ""
 
@@ -12699,7 +12812,7 @@ msgstr "ບໍ່ສາມາດປັບແຕ່ງຊ່ອງໝາຍໄດ
 msgid "The configuration file could not be loaded due to the following error:"
 msgstr "ບໍ່ສາມາດໂຫຼດໄຟລ໌ການຕັ້ງຄ່າໄດ້ເນື່ອງຈາກຂໍ້ຜິດພາດຕໍ່ໄປນີ້:"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3493
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3582
 msgid ""
 "The correct SSID must be manually specified when joining a hidden wireless "
 "network"
@@ -12718,7 +12831,7 @@ msgstr ""
 "<abbr title=\"DHCP Unique Identifier\">DUID</abbr> ເລີ່ມຕົ້ນສຳລັບອຸປະກອນນີ້, "
 "ໃຊ້ເມື່ອເຮັດໜ້າທີ່ເປັນເຊີເວີ ຫຼື ລູກຂ່າຍ DHCP. ຕົວລະບຸລູກຂ່າຍສາມາດຖືກປ່ຽນແທນໃນແຕ່ລະອິນເຕີເຟດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1319
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1326
 msgid ""
 "The default BCF is bcf_boardtype_xxxx.bin, where xxxx is the board type in "
 "OTP, or bcf_default.bin if no OTP bits are set."
@@ -12919,7 +13032,7 @@ msgstr ""
 msgid "The netfilter components below are only regarded when running fw4."
 msgstr "ສ່ວນປະກອບ netfilter ດ້ານລຸ່ມນີ້ຈະຖືກພິຈາລະນາກໍຕໍ່ເມື່ອເຮັດວຽກຢູ່ເທິງ fw4 ເທົ່ານັ້ນ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3507
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3596
 msgid "The network name is already used"
 msgstr "ຊື່ເຄືອຂ່າຍນີ້ຖືກໃຊ້ງານແລ້ວ"
 
@@ -13006,7 +13119,7 @@ msgstr ""
 "code> ຫຼື <code>DUID%IAID</code> ທີ່ລະບຸໄວ້ຂ້າງເທິງ. "
 "ຄາດວ່າຈະມີພຽງໜຶ່ງອັນເທົ່ານັ້ນທີ່ໃຊ້ງານຢູ່ໃນເຄືອຂ່າຍໃນເວລາໃດເວລາໜຶ່ງ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2432
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2449
 msgid "The selected %s mode is incompatible with %s encryption"
 msgstr "ໂໝດ %s ທີ່ເລືອກເຂົ້າກັນບໍ່ໄດ້ກັບການເຂົ້າລະຫັດ %s"
 
@@ -13149,8 +13262,8 @@ msgstr "ພວກມັນຖືກເຊື່ອມຕໍ່ກັບລູກ
 msgid "This IPv4 address of the relay"
 msgstr "ທີ່ຢູ່ IPv4 ຂອງຣີເລນີ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2978
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3128
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3046
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3217
 msgid "This authentication type is not applicable to the selected EAP method."
 msgstr "ປະເພດການຢັ້ງຢືນຕົວຕົນນີ້ບໍ່ສາມາດໃຊ້ໄດ້ກັບວິທີການ EAP ທີ່ເລືອກ."
 
@@ -13162,7 +13275,7 @@ msgid ""
 "every browser."
 msgstr ""
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:855
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:896
 msgid "This device is locked to this country."
 msgstr ""
 
@@ -13186,7 +13299,7 @@ msgstr ""
 "sysupgrade. ໄຟລ໌ທີ່ຖືກແກ້ໄຂໃນ /etc/config/ "
 "ແລະການຕັ້ງຄ່າອື່ນໆບາງຢ່າງຈະຖືກຮັກສາໄວ້ໂດຍອັດຕະໂນມັດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1294
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1301
 msgid "This is dangerous; most options here won't make sense for your module."
 msgstr ""
 
@@ -13293,8 +13406,8 @@ msgstr "ລາຍການນີ້ໃຫ້ພາບລວມຂອງຂະບ
 msgid "This option adds additional record types to the cache."
 msgstr "ທາງເລືອກນີ້ເພີ່ມປະເພດ record ເພີ່ມເຕີມເຂົ້າໃນແຄດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2933
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2990
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3001
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3058
 msgid ""
 "This option cannot be used because the ca-bundle package is not installed."
 msgstr "ທາງເລືອກນີ້ບໍ່ສາມາດໃຊ້ໄດ້ເນື່ອງຈາກບໍ່ໄດ້ຕິດຕັ້ງແພັກເກັດ ca-bundle."
@@ -13339,7 +13452,7 @@ msgstr ""
 "ນີ້ລະບຸທີ່ຢູ່ mac ສຳລັບຜູ້ສະແດງໃນການແລກປ່ຽນແພັກເກັດໂປຣໂຕຄໍ (LACPDUs). ຄ່າບໍ່ສາມາດເປັນ NULL ຫຼື "
 "multicast."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1385
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1392
 msgid "This statistic is only available in burst mode."
 msgstr ""
 
@@ -13348,7 +13461,7 @@ msgctxt "footstrap"
 msgid "This theme is not translated on this router yet."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1275
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1282
 msgid "Threshold"
 msgstr ""
 
@@ -13360,7 +13473,7 @@ msgstr "ຮູບແບບເວລາ"
 msgid "Time Synchronization"
 msgstr "ການຊິ້ງເວລາ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2886
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2954
 msgid "Time advertisement"
 msgstr "ການປະກາດເວລາ"
 
@@ -13372,11 +13485,11 @@ msgstr "ເວລາເປັນມິນລີວິນາທີ"
 msgid "Time in seconds to spend in listening and learning states"
 msgstr "ເວລາເປັນວິນາທີທີ່ຈະໃຊ້ໃນສະຖານະຟັງ ແລະ ຮຽນຮູ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1736
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1743
 msgid "Time interval for rekeying GTK"
 msgstr "ໄລຍະເວລາສຳລັບການປ່ຽນລະຫັດ GTK"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2895
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2963
 msgid "Time zone"
 msgstr "ເຂດເວລາ"
 
@@ -13498,7 +13611,7 @@ msgid ""
 "{nxdomain} responses."
 msgstr "ປ່ຽນຄຳຕອບທີ່ມີທີ່ຢູ່ ຫຼື ເຄືອຂ່າຍຍ່ອຍທີ່ລະບຸ ໃຫ້ເປັນການຕອບກັບແບບ {nxdomain}."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3074
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3163
 msgid "Transition Disable"
 msgstr "ປິດໃຊ້ງານ Transition"
 
@@ -13582,6 +13695,10 @@ msgstr "ການເຊື່ອມຕໍ່ທັນເນວ"
 msgid "Tunnel device"
 msgstr "ອຸປະກອນທັນເນວ"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1218
+msgid "Tx LDPC"
+msgstr "Tx LDPC"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:680
 msgid "Tx-Power"
 msgstr "ກຳລັງສົ່ງ Tx"
@@ -13601,7 +13718,7 @@ msgstr "ປະເພດການບໍລິການ"
 msgid "UC"
 msgstr "UC"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:607
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/diagnostics.js:617
 msgid "UDP"
 msgstr ""
 
@@ -13668,7 +13785,7 @@ msgstr "UUCP"
 msgid "UUID"
 msgstr "UUID"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1327
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1334
 msgid "Unable to determine BCF info:"
 msgstr ""
 
@@ -13987,7 +14104,7 @@ msgstr "ໃຊ້ DHCPv6"
 msgid "Use DNS servers advertised by peer"
 msgstr "ໃຊ້ເຊີບເວີ DNS ທີ່ປະກາດໂດຍເພື່ອນ (peer)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:898
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:939
 msgid "Use ISO/IEC 3166 alpha2 country codes."
 msgstr "ໃຊ້ລະຫັດປະເທດ ISO/IEC 3166 alpha2."
 
@@ -14068,15 +14185,15 @@ msgctxt "nft nat flag persistent"
 msgid "Use same source and destination for each connection"
 msgstr "ໃຊ້ຕົ້ນທາງ ແລະ ປາຍທາງດຽວກັນສຳລັບການເຊື່ອມຕໍ່ແຕ່ລະອັນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1219
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1226
 msgid "Use standard duty cycle"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2926
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2994
 msgid "Use system certificates"
 msgstr "ໃຊ້ໃບຢັ້ງຢືນຂອງລະບົບ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2983
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3051
 msgid "Use system certificates for inner-tunnel"
 msgstr "ໃຊ້ໃບຢັ້ງຢືນຂອງລະບົບສຳລັບອຸໂມງພາຍໃນ (inner-tunnel)"
 
@@ -14111,11 +14228,11 @@ msgstr ""
 msgid "Used"
 msgstr "ໃຊ້ໄປແລ້ວ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2771
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2839
 msgid "Used Key Slot"
 msgstr "ຊ່ອງຄີທີ່ໃຊ້"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2814
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2882
 msgid ""
 "Used for two different purposes: RADIUS NAS ID and 802.11r R0KH-ID. Not "
 "needed with normal WPA(2)-PSK."
@@ -14284,8 +14401,8 @@ msgid ""
 msgstr ""
 "ກວດສອບຄຳຕອບ DNS ແລະ ແຄຊຂໍ້ມູນ DNSSEC, ຕ້ອງການໃຫ້ຕົ້ນທາງ (upstream) ຮອງຮັບ DNSSEC."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2926
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2983
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2994
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3051
 msgid ""
 "Validate server certificate using built-in system CA bundle,<br />requires "
 "the \"ca-bundle\" package"
@@ -14311,7 +14428,7 @@ msgstr "ກວດສອບວ່າການຕອບກັບໂດເມນທ
 msgid "Verifying the uploaded image file."
 msgstr "ກຳລັງກວດສອບໄຟລ໌ອິເມຈທີ່ອັບໂຫຼດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1331
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1338
 msgid "Version"
 msgstr ""
 
@@ -14344,52 +14461,52 @@ msgid "Virtual dynamic interface"
 msgstr "ອິນເຕີເຟສໄດນາມິກສະເໝືອນ"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3984
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1661
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1662
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1778
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1779
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1668
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1669
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1785
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1786
 msgid "WDS"
 msgstr "WDS"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2346
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2441
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2359
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2458
 msgid "WEP Open System"
 msgstr "WEP Open System"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2347
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2442
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2360
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2459
 msgid "WEP Shared Key"
 msgstr "WEP Shared Key"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3516
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3605
 msgid "WEP passphrase"
 msgstr "ລະຫັດຜ່ານ WEP"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1531
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1538
 msgid "WLAN roaming"
 msgstr "WLAN roaming"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1699
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
 msgid "WMM Mode"
 msgstr "ໂໝດ WMM"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2899
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2967
 msgid "WNM Sleep Mode"
 msgstr "WNM Sleep Mode"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2903
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2971
 msgid "WNM Sleep Mode Fixes"
 msgstr "WNM Sleep Mode Fixes"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2111
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2118
 msgid "WNM-Sleep Mode"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3516
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3605
 msgid "WPA passphrase"
 msgstr "ລະຫັດຜ່ານ WPA"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2332
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2345
 msgid ""
 "WPA-Encryption requires wpa_supplicant (for client mode) or hostapd (for AP "
 "and ad-hoc mode) to be installed."
@@ -14405,7 +14522,7 @@ msgstr "ສະຖານະ WPS"
 msgid "Waiting for device..."
 msgstr "ກຳລັງລໍຖ້າອຸປະກອນ..."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2088
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2095
 msgid "Wake interval (µs)"
 msgstr ""
 
@@ -14443,7 +14560,7 @@ msgstr "ອ່ອນ"
 msgid "Weight"
 msgstr "ນ້ຳໜັກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1266
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1273
 msgid "Weight factor for the exponential moving average algorithm"
 msgstr ""
 
@@ -14493,7 +14610,7 @@ msgstr ""
 "ເມື່ອເປີດໃຊ້, ລາຍການຕາຕະລາງ ARP ໃໝ່ຈະຖືກເພີ່ມຈາກຄຳຮ້ອງຂໍ ຫຼື ຄຳຕອບ Gratuitous ARP ທີ່ໄດ້ຮັບ, "
 "ຖ້າບໍ່ດັ່ງນັ້ນພຽງແຕ່ລາຍການທີ່ມີຢູ່ກ່ອນແລ້ວຈະຖືກອັບເດດ, ແຕ່ຈະບໍ່ມີການຮຽນຮູ້ໂຮສໃໝ່."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2658
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2675
 msgid ""
 "When enabling WPA3-EAP, you must specify the RADIUS server details, "
 "including its port and secret."
@@ -14515,7 +14632,7 @@ msgstr ""
 "ເມື່ອຮັນ mesh ຜ່ານຫຼາຍອິນເຕີເຟສ WiFi ຕໍ່ໂນດ, batman-adv "
 "ສາມາດເພີ່ມປະສິດທິພາບການໄຫຼຂອງການສັນຈອນເພື່ອໃຫ້ໄດ້ປະສິດທິພາບສູງສຸດ."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2837
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2905
 msgid ""
 "When using a PSK, the PMK can be automatically generated. When enabled, the "
 "R0/R1 key options below are not applied. Disable this to use the R0 and R1 "
@@ -14524,14 +14641,14 @@ msgstr ""
 "ເມື່ອໃຊ້ PSK, PMK ສາມາດຖືກສ້າງໂດຍອັດຕະໂນມັດ. ເມື່ອເປີດໃຊ້, ຕົວເລືອກຄີ R0/R1 "
 "ດ້ານລຸ່ມຈະບໍ່ຖືກນຳໃຊ້. ປິດການໃຊ້ງານນີ້ເພື່ອໃຊ້ຕົວເລືອກຄີ R0 ແລະ R1."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1699
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1706
 msgid ""
 "Where Wi-Fi Multimedia (WMM) Mode QoS is disabled, clients may be limited to "
 "802.11a/802.11g rates."
 msgstr ""
 "ບ່ອນທີ່ໂໝດ Wi-Fi Multimedia (WMM) QoS ຖືກປິດ, ລູກຄ້າອາດຖືກຈຳກັດຢູ່ທີ່ອັດຕາ 802.11a/802.11g."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1695
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1702
 msgid ""
 "Where the ESSID is hidden, clients may fail to roam and airtime efficiency "
 "may be significantly reduced."
@@ -14544,8 +14661,8 @@ msgstr ""
 msgid "Which is used to access this %s"
 msgstr "ເຊິ່ງໃຊ້ເພື່ອເຂົ້າເຖິງ %s ນີ້"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:610
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:628
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:651
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:669
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:194
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:249
 msgid "Width"
@@ -14596,7 +14713,7 @@ msgstr "ເຄືອຂ່າຍໄຮ້ສາຍ"
 msgid "Wireless Overview"
 msgstr "ພາບລວມໄຮ້ສາຍ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1528
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1535
 msgid "Wireless Security"
 msgstr "ຄວາມປອດໄພໄຮ້ສາຍ"
 
@@ -14623,6 +14740,10 @@ msgstr "ເຄືອຂ່າຍໄຮ້ສາຍຖືກປິດ"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1168
 msgid "Wireless network is enabled"
 msgstr "ເຄືອຂ່າຍໄຮ້ສາຍຖືກເປີດ"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3145
+msgid "Workaround mode can only be used when acting as an access point."
+msgstr "ໂໝດ Workaround ສາມາດໃຊ້ໄດ້ເມື່ອເຮັດໜ້າທີ່ເປັນຈຸດເຂົ້າເຖິງ (access point) ເທົ່ານັ້ນ."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:758
 msgid "Write received DNS queries to syslog."
@@ -14730,7 +14851,7 @@ msgstr "ໃດກໍໄດ້"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:88
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:103
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/routes.js:141
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2272
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2280
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:231
 #: protocols/luci-proto-ncm/htdocs/luci-static/resources/protocol/ncm.js:83
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:48
@@ -14753,11 +14874,11 @@ msgstr "ອັດຕະໂນມັດ (ປິດ)"
 msgid "automatic (enabled)"
 msgstr "ອັດຕະໂນມັດ (ເປີດ)"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2850
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2918
 msgid "automatically derived from Mobility Domain and PSK"
 msgstr "ໄດ້ຮັບໂດຍອັດຕະໂນມັດຈາກ Mobility Domain ແລະ PSK"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2821
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2889
 msgid "automatically derived from SSID"
 msgstr "ໄດ້ຮັບໂດຍອັດຕະໂນມັດຈາກ SSID"
 
@@ -14773,8 +14894,8 @@ msgstr "ລະຫວ່າງ:"
 msgid "bridged"
 msgstr "ບຣິດ (bridged)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1042
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1409
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1083
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1450
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:35
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:99
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:31
@@ -14838,7 +14959,7 @@ msgstr "ວັນ"
 msgid "default: Use the configuration options above (APN, IP Type, ...)."
 msgstr "ເລີ່ມຕົ້ນ: ໃຊ້ຕົວເລືອກການຕັ້ງຄ່າດ້ານເທິງ (APN, ປະເພດ IP, ...)."
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1642
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1649
 msgid "disable"
 msgstr "ປິດ"
 
@@ -14867,12 +14988,12 @@ msgstr "ກະຈາຍການສັນຈອນຕາມໂຫຼດຂອງ
 msgid "dnsmasq"
 msgstr "dnsmasq"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:815
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:884
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:856
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:925
 msgid "driver default"
 msgstr "ຄ່າເລີ່ມຕົ້ນຂອງໄດເວີ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1724
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
 msgid "driver default (%s)"
 msgstr "ຄ່າເລີ່ມຕົ້ນຂອງໄດເວີ (%s)"
 
@@ -14922,8 +15043,8 @@ msgstr "ບັງຄັບ"
 msgid "forced"
 msgstr "ບັງຄັບ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:981
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1092
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1022
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1133
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:61
 msgid "forward"
 msgstr "ສົ່ງຕໍ່"
@@ -14946,8 +15067,8 @@ msgstr "half-duplex"
 msgid "hexadecimal encoded value"
 msgstr "ຄ່າທີ່ເຂົ້າລະຫັດແບບເລກຖານສິບຫົກ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3289
-#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:392
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:3378
+#: modules/luci-mod-status/htdocs/luci-static/resources/view/status/channel_analysis.js:416
 msgid "hidden"
 msgstr "ເຊື່ອງໄວ້"
 
@@ -14981,11 +15102,15 @@ msgstr "ລວມທັງ:"
 msgid "infinite (lease does not expire)"
 msgstr "ບໍ່ຈຳກັດ (ການເຊົ່າບໍ່ໝົດອາຍຸ)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:965
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1088
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1006
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1129
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "input"
 msgstr "ຂາເຂົ້າ"
+
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2730
+msgid "integer"
+msgstr "ຈຳນວນເຕັມ"
 
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:956
 msgid "key between 8 and 63 characters"
@@ -15021,7 +15146,7 @@ msgstr "ການຕັ້ງຄ່າແບບຈັດການ (M)"
 msgid "maximum one \"%\""
 msgstr "ສູງສຸດໜຶ່ງ \"%\""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2452
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2469
 msgid "medium security"
 msgstr "ຄວາມປອດໄພປານກາງ"
 
@@ -15034,7 +15159,7 @@ msgctxt "nft unit"
 msgid "minute"
 msgstr "ນາທີ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2842
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2910
 msgid "minutes"
 msgstr "ນາທີ"
 
@@ -15046,7 +15171,7 @@ msgstr "ໂມບາຍໂຮມເອເຈນ (H)"
 msgid "no"
 msgstr "ບໍ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1373
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1380
 msgid "no limit"
 msgstr ""
 
@@ -15056,7 +15181,7 @@ msgstr ""
 msgid "no link"
 msgstr "ບໍ່ມີການເຊື່ອມຕໍ່"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1724
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1731
 msgid "no override"
 msgstr "ບໍ່ມີການຍົກເວັ້ນ (override)"
 
@@ -15086,6 +15211,10 @@ msgstr "ບໍ່ມີ: ບໍ່ຕ້ອງຕັ້ງຄ່າ EPS bearer �
 msgid "not present"
 msgstr "ບໍ່ມີຢູ່"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2730
+msgid "octet string"
+msgstr "ຊຸດ octet"
+
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:814
 msgid "odhcpd"
 msgstr "odhcpd"
@@ -15094,7 +15223,7 @@ msgstr "odhcpd"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch.js:347
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1206
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1210
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1442
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1449
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:283
 msgid "off"
 msgstr "ປິດ"
@@ -15118,7 +15247,7 @@ msgctxt "footstrap"
 msgid "on the canvas"
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2453
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2470
 msgid "open network"
 msgstr "ເຄືອຂ່າຍເປີດ"
 
@@ -15130,7 +15259,7 @@ msgstr "ຫຼື"
 msgid "other config (O)"
 msgstr "ການຕັ້ງຄ່າອື່ນໆ (O)"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:965
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1006
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:46
 msgid "output"
 msgstr "ຂາອອກ"
@@ -15171,7 +15300,7 @@ msgstr "ມັກໃຊ້ prefix delegation (PD) (P)"
 msgid "random"
 msgstr "ສຸ່ມ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1725
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1732
 msgid "randomly generated"
 msgstr "ສ້າງແບບສຸ່ມ"
 
@@ -15196,7 +15325,7 @@ msgstr "ຈັດເສັ້ນທາງແລ້ວ (routed)"
 msgid "searching"
 msgstr "ກຳລັງຄົ້ນຫາ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1736
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1743
 msgid "sec"
 msgstr "ວິນາທີ"
 
@@ -15218,11 +15347,15 @@ msgstr "ລະດັບ Log ຂອງ sstpc"
 msgid "stderr"
 msgstr "stderr"
 
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2730
+msgid "string (UTF-8)"
+msgstr "ສະຕຣິງ (UTF-8)"
+
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:1308
 msgid "string: \"%s\""
 msgstr "ສະຕຣິງ: \"%s\""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2451
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2468
 msgid "strong security"
 msgstr "ຄວາມປອດໄພສູງ"
 
@@ -15257,7 +15390,7 @@ msgid ""
 "the uploaded file could not be removed either; it is still on the router."
 msgstr ""
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2825
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2893
 msgid "time units (TUs / 1.024 ms) [1000-65535]"
 msgstr "ໜ່ວຍເວລາ (TUs / 1.024 ms) [1000-65535]"
 
@@ -15279,7 +15412,7 @@ msgstr ""
 msgid "unique value"
 msgstr "ຄ່າທີ່ບໍ່ຊ້ຳກັນ"
 
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:830
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:871
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/29_ports.js:312
 msgid "unknown"
 msgstr "ບໍ່ຮູ້ຈັກ"
@@ -15296,16 +15429,16 @@ msgid "unlimited"
 msgstr "ບໍ່ຈຳກັດ"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:4542
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:972
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1033
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1263
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1292
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1322
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1374
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1400
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1435
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1472
-#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1580
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1013
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1074
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1304
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1333
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1363
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1415
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1441
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1476
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1513
+#: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:1621
 #: modules/luci-compat/luasrc/view/cbi/firewall_zonelist.htm:53
 #: modules/luci-compat/luasrc/view/cbi/network_netlist.htm:38
 msgid "unspecified"
@@ -15534,7 +15667,7 @@ msgstr "ຄ່າທີ່ມີຢ່າງໜ້ອຍ %d ຕົວອັກ�
 msgid "value with at most %d characters"
 msgstr "ຄ່າທີ່ມີສູງສຸດ %d ຕົວອັກສອນ"
 
-#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2453
+#: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2470
 msgid "weak security"
 msgstr "ຄວາມປອດໄພອ່ອນ"
 
