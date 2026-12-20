@@ -260,18 +260,24 @@ return view.extend({
 
 				scanCache[local_wifi.bssid].data = local_wifi;
 
-				if (chan_analysis.offset_tbl[local_wifi.channel] != null && local_wifi.center_chan1) {
+				if (chan_analysis.offset_tbl[local_wifi.channel] != null && local_wifi.center_chan1 &&
+				    (local_wifi.hwmode != "ah" || local_wifi.center_width > 0)) {
 					const center_channels = [local_wifi.center_chan1];
-					const chan_width_text = local_wifi.htmode.replace(/[EV]*H[TE]/,''); /* Handle HT VHT HE EHT */
-					let chan_width = parseInt(chan_width_text)/10;
-
-					if (local_wifi.center_chan2) {
-						center_channels.push(local_wifi.center_chan2);
-						chan_width = 8;
-					}
+					let chan_width_text, chan_width;
 
 					if (local_wifi.hwmode == "ah") {
-						chan_width = chan_width_text;
+						/* HaLow: rpcd sends no htmode; center_width is the channel width in MHz */
+						chan_width = local_wifi.center_width;
+						chan_width_text = String(chan_width);
+					}
+					else {
+						chan_width_text = local_wifi.htmode.replace(/[EV]*H[TE]/,''); /* Handle HT VHT HE EHT */
+						chan_width = parseInt(chan_width_text)/10;
+
+						if (local_wifi.center_chan2) {
+							center_channels.push(local_wifi.center_chan2);
+							chan_width = 8;
+						}
 					}
 
 					local_wifi.signal = -10;
