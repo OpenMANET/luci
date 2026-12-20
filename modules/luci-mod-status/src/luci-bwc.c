@@ -280,14 +280,17 @@ static void * iw_open(void)
  */
 static void mcs_update(struct iwinfo_ops *backend, const char *ifname, int8_t *max_rx_mcs, int8_t *max_tx_mcs) {
 	int len;
-	struct iwinfo_assoclist_entry *assoclist = malloc(IWINFO_ASSOCLIST_BUFSIZE);
+	struct iwinfo_assoclist_entry *assoclist;
+
+	/* Set before any early exit, so callers never store uninitialised values. */
+	*max_rx_mcs = *max_tx_mcs = -1;
+
+	assoclist = malloc(IWINFO_ASSOCLIST_BUFSIZE);
 	if (!assoclist)
 	{
 		fprintf(stderr, "Failed to allocate memory for assoclist\n");
 		goto exit;
 	}
-
-	*max_rx_mcs = *max_tx_mcs = -1;
 
 	if (NULL == backend->assoclist)
 	{
