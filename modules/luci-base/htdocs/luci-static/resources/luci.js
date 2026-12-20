@@ -2565,7 +2565,24 @@
 			};
 
 			/* Request class file */
-			classes[name] = Request.get(url, { cache: true }).then(compileClass);
+
+			function loadClass() {
+				return Request.get(url, { cache: true });
+			};
+
+			classes[name] = loadClass().catch(function () {
+				// Sometimes on initial load a request can fail, most likely because the device
+				// is being reconfigured (so possibility of transient ethernet drop).
+				// Ideally, this would be handled by luci.apply.hold_off, but on slow
+				// devices complex reconfigurations can be very slow (i.e. >10secs),
+				// and we wouldn't want to slow the device down all the time for this.
+				// Note that this can't be done with an interceptor on Request, because
+				// the usual failure mode is an aborted request which doesn't get passed to the
+				// interceptors.
+				// We wait 3 secs to try to avoid whatever transient connectivity issue happened.
+				console.log('Retrying GET of ', url);
+				return new Promise(resolve => setTimeout(resolve, 3000)).then(loadClass);
+			}).then(compileClass);
 
 			return classes[name];
 		},
@@ -2897,7 +2914,34 @@
 		},
 
 		/**
-		 * Construct a URL path relative to the media resource path of the
+		 * Construct an URL path relative to the global static resource path
+		 * of the LuCI ui (usually `/luci-static/resources`) with a
+		 * cache-busting parameter.
+		 *
+		 * This is the same as .resource(), except with cache busting.
+		 *
+		 * The resulting URL is guaranteed to only contain the characters
+		 * `a-z`, `A-Z`, `0-9`, `_`, `.`, `%`, `,`, `;`, and `-` as well
+		 * as `/` for the path separator.
+		 *
+		 * @instance
+		 * @memberof LuCI
+		 *
+		 * @param {string[]} [parts]
+		 * An array of parts to join into an URL path. Parts may contain
+		 * slashes and any of the other characters mentioned above.
+		 *
+		 * @return {string}
+		 * Returns the resulting URL path.
+		 */
+		resourceCacheBusted: function() {
+			const url = this.path(env.resource, arguments);
+
+			return env.resource_version ? url + '?v=' + env.resource_version : url;
+		},
+
+		/**
+		 * Construct an URL path relative to the media resource path of the
 		 * LuCI ui (usually `/luci-static/$theme_name`).
 		 *
 		 * The resulting URL is guaranteed to contain only the characters

@@ -450,7 +450,7 @@ const CBIMap = CBIAbstractElement.extend(/** @lends LuCI.form.Map.prototype */ {
 		else
 			L.error('InternalError', 'Expecting one or two arguments to findElements()');
 
-		return this.root.querySelectorAll(q);
+		return this.root ? this.root.querySelectorAll(q) : [];
 	},
 
 	/**
@@ -1144,6 +1144,8 @@ const CBIAbstractSection = CBIAbstractElement.extend(/** @lends LuCI.form.Abstra
 	 * If both the section ID and an option name are supplied, this function
 	 * returns the widget input value of the specified option only.
 	 *
+	 * If the formvalue is not currently rendered, it falls back to cfgvalue.
+	 *
 	 * @param {string} section_id
 	 * The configuration section ID
 	 *
@@ -1158,13 +1160,18 @@ const CBIAbstractSection = CBIAbstractElement.extend(/** @lends LuCI.form.Abstra
 	formvalue(section_id, option) {
 		const rv = (arguments.length == 1) ? {} : null;
 
-		for (let i = 0, o; (o = this.children[i]) != null; i++) {
-			const func = this.map.root ? this.children[i].formvalue : this.children[i].cfgvalue;
+		const getValue = (o, section_id) => {
+			// Find if it's actually rendered (might be too early,
+			// or behind max_cols in a table).
+			var elem = this.map.root && this.map.children.length > 0 && o.getUIElement(section_id);
+			return elem ? o.formvalue(section_id) : o.cfgvalue(section_id);
+		}
 
+		for (var i = 0, o; (o = this.children[i]) != null; i++) {
 			if (rv)
-				rv[o.option] = func.call(o, section_id);
+				rv[o.option] = getValue(o, section_id);
 			else if (o.option == option)
-				return func.call(o, section_id);
+				return getValue(o, section_id);
 		}
 
 		return rv;
@@ -1497,6 +1504,19 @@ const CBIAbstractValue = CBIAbstractElement.extend(/** @lends LuCI.form.Abstract
 	 *
 	 * @member {function()} validate
 	 * @memberof LuCI.form.AbstractValue.prototype
+	 * @default null
+	 */
+
+	/**
+	 * Name to use for errors etc.
+	 *
+	 * By default, the option.title (or if this doesn't exist, the uci option name)
+	 * is used for displaying validation messages about this option.
+	 *
+	 * Setting displayname will use this instead.
+	 *
+	 * @name LuCI.form.AbstractValue.prototype#displayname
+	 * @type string
 	 * @default null
 	 */
 
@@ -1948,9 +1968,9 @@ const CBIAbstractValue = CBIAbstractElement.extend(/** @lends LuCI.form.Abstract
 	 * @returns {*}
 	 * Returns the current input value.
 	 */
-	formvalue(section_id) {
-		const elem = this.getUIElement(section_id);
-		return elem ? elem.getValue() : null;
+	formvalue: function(section_id) {
+		var elem = this.getUIElement(section_id);
+		return elem ? elem.getValue() : this.cfgvalue(section_id);
 	},
 
 	/**
@@ -2138,7 +2158,7 @@ const CBIAbstractValue = CBIAbstractElement.extend(/** @lends LuCI.form.Abstract
 		const active = this.isActive(section_id);
 
 		if (active && !this.isValid(section_id)) {
-			const title = this.stripTags(this.title).trim();
+			const title = this.stripTags(this.displayname || this.title).trim();
 			const error = this.getValidationError(section_id);
 
 			return Promise.reject(new TypeError(
@@ -2154,7 +2174,7 @@ const CBIAbstractValue = CBIAbstractElement.extend(/** @lends LuCI.form.Abstract
 					return Promise.resolve(this.remove(section_id));
 				}
 				else {
-					const title = this.stripTags(this.title).trim();
+					const title = this.stripTags(this.displayname || this.title).trim();
 
 					return Promise.reject(new TypeError(
 						_('Option "%s" must not be empty.').format(title || this.option)));
@@ -4387,10 +4407,10 @@ const CBIValue = CBIAbstractValue.extend(/** @lends LuCI.form.Value.prototype */
 	},
 
 	/** @override */
-	render(option_index, section_id, in_table) {
-		return Promise.resolve(this.cfgvalue(section_id))
-			.then(this.renderWidget.bind(this, section_id, option_index))
-			.then(this.renderFrame.bind(this, section_id, in_table, option_index));
+	render: async function(option_index, section_id, in_table) {
+		const cfg_value = await this.cfgvalue(section_id);
+		const nodes = await this.renderWidget(section_id, option_index, cfg_value);
+		return await this.renderFrame(section_id, in_table, option_index, nodes, cfg_value);
 	},
 
 	/**
@@ -4404,13 +4424,14 @@ const CBIValue = CBIAbstractValue.extend(/** @lends LuCI.form.Value.prototype */
 		if (typeof(this.onchange) != 'function')
 			return;
 
-		const value = this.formvalue(section_id);
+		var value = this.formvalue(section_id);
+		var previousValue = state.previousValue;
 
-		if (isEqual(value, state.previousValue))
+		if (isEqual(value, previousValue))
 			return;
 
 		state.previousValue = value;
-		this.onchange.call(this, ev, section_id, value);
+		this.onchange.call(this, ev, section_id, value, previousValue);
 	},
 
 	/**
@@ -4419,9 +4440,10 @@ const CBIValue = CBIAbstractValue.extend(/** @lends LuCI.form.Value.prototype */
 	 * @param {string} in_table
 	 * @param {number} option_index
 	 * @param {Node[]} nodes
+	 * @param {*} [old_value]
 	 * @returns {Node}
 	 */
-	renderFrame(section_id, in_table, option_index, nodes) {
+	renderFrame(section_id, in_table, option_index, nodes, old_value) {
 		const config_name = this.uciconfig ?? this.section.uciconfig ?? this.map.config;
 		const depend_list = this.transformDepList(section_id);
 		let optionEl;
@@ -4496,7 +4518,7 @@ const CBIValue = CBIAbstractValue.extend(/** @lends LuCI.form.Value.prototype */
 			L.bind(this.map.checkDepends, this.map));
 
 		optionEl.addEventListener('widget-change',
-			L.bind(this.handleValueChange, this, section_id, {}));
+			L.bind(this.handleValueChange, this, section_id, { previousValue: old_value }));
 
 		dom.bindClassInstance(optionEl, this);
 
@@ -4542,7 +4564,66 @@ const CBIValue = CBIAbstractValue.extend(/** @lends LuCI.form.Value.prototype */
 		}
 
 		return widget.render();
-	}
+	},
+
+	/**
+	 * Clear current form data. .renderUpdate() should be called after new .value() elements are added.
+	 *
+	 * For a justification for this, see .renderUpdate().
+	 */
+	clear: function() {
+		this.keylist = this.vallist = null;
+	},
+
+	/**
+	 * Re-render widget with current value() data.
+	 *
+	 * This has been added because:
+	 *  - LuCI only supports rerendering the entire map, which can cause
+	 *    a 'flash' on the screen and is an unpleasant amount of work for a minor change
+	 *  - it's dangerous to try to reach into the UIElements to change their underlying
+	 *    data, as this can mess up the stateful interactions (incl caching) between
+	 *    the form.Value and the UIElement
+	 *  - it's annoying to completely bypass the UIElement logic (cf CBIWifiFrequencyValue)
+	 *    and handle your own rendering entirely, as you end up reimplementing
+	 *    (or half-implementing) the underlying widgets
+	 *
+	 * @param {string} section_id
+	 * @param {string} new_value optionally set a new value
+	 */
+	renderUpdate: async function(section_id, new_value) {
+		// As far as I can determine, there's no nice way to get the original optionEl
+		// generated by renderFrame which we want to replace, so we do an id lookup.
+		const cbid = this.cbid(section_id);
+		let oldOptionEl = this.map.findElement('data-field', cbid);
+		const in_table = oldOptionEl.parentElement?.matches('td.cbi-value-field') ?? false;
+		const option_index = oldOptionEl.dataset.index;
+
+		const old_value = this.formvalue(section_id);
+		const nodes = await this.renderWidget(section_id, option_index, new_value ?? old_value);
+		// We pass old value to render frame so the event dispatch works (see widget-change below).
+		const optionEl = await this.renderFrame(section_id, in_table, option_index, nodes, old_value);
+
+		// We need to re-request the optionEl because multiple changes
+		// might be trying to trigger a change to this element, in which
+		// case oldOptionEl might be deleted before we get here
+		// (since we're in a promise). But it's fine to pick up the new one
+		// and replace it).
+		oldOptionEl = this.map.findElement('data-field', this.cbid(section_id));
+
+		if (in_table) {
+			oldOptionEl = oldOptionEl.parentElement;
+		}
+
+		// Any custom classes that have been added by some other process are kept.
+		optionEl.className = oldOptionEl.className;
+		oldOptionEl.parentNode.replaceChild(optionEl, oldOptionEl);
+
+		// Even if a new value wasn't set, we should trigger widget change in case
+		// the old value is no longer a valid option (e.g. <select> has changed).
+		optionEl.dispatchEvent(new CustomEvent('widget-change', { bubble: true }));
+	},
+
 });
 
 /**
@@ -5697,6 +5778,7 @@ const CBIFileUpload = CBIValue.extend(/** @lends LuCI.form.FileUpload.prototype 
 		this.enable_upload = true;
 		this.enable_remove = true;
 		this.enable_download = false;
+		this.filter_info = null;
 		this.root_directory = '/etc/luci-uploads';
 	},
 
@@ -5816,6 +5898,24 @@ const CBIFileUpload = CBIValue.extend(/** @lends LuCI.form.FileUpload.prototype 
 	 */
 
 	/**
+	 * Specify filter_info for file browsing.
+	 *
+	 * This property is an object where the keys are the full path to the
+	 * files that can be shown, and the values are another object containing
+	 * a set of k/v pairs to be shown in a tooltip. This lets the FileUpload
+	 * dialog restrict the user to a particular set of files. For instance:
+	 * { '/lib/firmware/myfirmware.bin': { 'version': 27, 'chip': 'a123' } }
+	 * Usually you would set enable_upload to false with this option.
+	 *
+	 * If null, no filtering will be applied.
+	 *
+	 * @memberof LuCI.form.FileUpload.prototype
+	 * @member filter_info
+	 * @type {object}
+	 * @default null
+	 */
+
+	/**
 	 * @private
 	 * @param {string} section_id
 	 * @param {number} option_index
@@ -5834,6 +5934,7 @@ const CBIFileUpload = CBIValue.extend(/** @lends LuCI.form.FileUpload.prototype 
 			enable_remove: this.enable_remove,
 			enable_download: this.enable_download,
 			root_directory: this.root_directory,
+			filter_info: this.filter_info,
 			disabled: (this.readonly != null) ? this.readonly : this.map.readonly
 		});
 

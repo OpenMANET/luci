@@ -243,6 +243,15 @@ const methods = {
 				vrf:        access('/sys/module/vrf/refcnt') == true, // vrf.ko is loaded
 				netifd_vrf: false,
 				mptcp:      access('/proc/sys/net/mptcp/enabled'),
+				morsefwtlm: access('/lib/firmware/morse/mm6108-tlm.bin') == true || access('/lib/firmware/morse/mm8108b2-tlm-rl.bin') == true,
+				morsefwflm: access('/lib/firmware/morse/mm8108b2-flm-rl.bin') == true,
+				morsesmartmanager: access('/sbin/smart_manager') == true,
+				morsedppd:  access('/usr/bin/dppd') == true,
+				morsectrl:  access('/sbin/morsectrl') == true,
+				mesh11sd:   access('/usr/sbin/mesh11sd') == true,
+				morse_native_s1g: access('/lib/firmware/morsemicro') == true,
+				morsetestmode: access('/sys/module/morse/parameters/chan_test_mode') == true,
+				morse_test_driver: access(`/lib/modules/${uname().release}/morse_test_mode.ko`) == true,
 			};
 
 			const wifi_features = [ 
@@ -261,18 +270,16 @@ const methods = {
 				'wps',
 			];
 
-			if (access('/usr/sbin/hostapd')) {
-				result.hostapd = { cli: access('/usr/sbin/hostapd_cli') == true };
+			for (let hostap_binary in ['hostapd', 'wpa_supplicant']) {
+				for (let suffix in ['', '_s1g']) {
+					if (access(`/usr/sbin/${hostap_binary}${suffix}`)) {
+						const feature_group = replace(hostap_binary, '_', '') + suffix;
+						result[feature_group] = { cli: access(`${hostap_binary}_cli{$suffix}`) == true };
 
-				for (let feature in wifi_features)
-					result.hostapd[feature] = system(`/usr/sbin/hostapd -v${feature} >/dev/null 2>/dev/null`) == 0;
-			}
-
-			if (access('/usr/sbin/wpa_supplicant')) {
-				result.wpasupplicant = { cli: access('/usr/sbin/wpa_cli') == true };
-
-				for (let feature in wifi_features)
-					result.wpasupplicant[feature] = system(`/usr/sbin/wpa_supplicant -v${feature} >/dev/null 2>/dev/null`) == 0;
+						for (let feature in wifi_features)
+							result[feature_group][feature] = system(`${hostap_binary}${suffix} -v${feature} >/dev/null 2>/dev/null`) == 0;
+					}
+				}
 			}
 
 			let fd = popen('dnsmasq --version 2>/dev/null');
@@ -312,6 +319,19 @@ const methods = {
 			// This check can be removed after v25 release
 			result.netifd_vrf = match(callPackageVersionCheck('netifd'), /^20[0-9][0-9]/s)?.[0] >= 2025;
 
+			const persistent = {
+				mm_region: '',
+				mm_region_unlocked: '',
+			};
+			for (let key in ['mm_region', 'mm_region_unlocked']) {
+				fd = popen(`persistent_vars_storage.sh READ '${key}' 2>/dev/null`);
+				if (fd) {
+					persistent[key] = trim(fd.read('all'));
+					fd.close();
+				}
+			}
+			result.morseregionlock = persistent.mm_region && persistent.mm_region_unlocked !== '1';
+
 			fd = popen('ipset --help 2>/dev/null');
 
 			if (fd) {
@@ -330,6 +350,14 @@ const methods = {
 				}
 
 				fd.close();
+			}
+
+			// APP-4910: 802.11s mesh is considered beta for MM8108 firmware as of rel_1_16_4_2025_Sep_18
+			if (result.mesh11sd) {
+				const MESH11S_BETA_BOARDS = ['morse,halowlink1', 'morse,halowlink2'];
+				result.mesh11sd = {
+					beta: trim(readfile('/tmp/sysinfo/board_name')) in MESH11S_BETA_BOARDS,
+				};
 			}
 
 			return result;

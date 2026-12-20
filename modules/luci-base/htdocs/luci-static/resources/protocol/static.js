@@ -13,32 +13,33 @@ function isCIDR(value) {
 }
 
 /**
- * Calculate the broadcast IP for a given IP.
- * @param {Node} s the ui element to test.
- * @param {boolean} use_cfgvalue whether to use the config or form value.
- * @returns {string}
+ * Collect a section's IPv4 subnet details: its addresses, netmask, configured
+ * and default broadcast address, and network identifier.
+ * @param {Node} s the form section.
+ * @param {string} section_id
+ * @returns {object} the details, or an empty object if no subnet can be formed.
  */
-function calculateBroadcast(s, use_cfgvalue) {
-	const readfn = use_cfgvalue ? 'cfgvalue' : 'formvalue';
-	const addropt = s.children.find(o => o.option == 'ipaddr');
-	const addrvals = addropt ? L.toArray(addropt[readfn](s.section)) : [];
-	const maskopt = s.children.find(o => o.option == 'netmask');
-	const maskval = maskopt ? maskopt[readfn](s.section) : null;
+function getIPv4SubnetInfo(s, section_id) {
+	// Fall back to cfgvalue if formvalue not available in case
+	const ipaddr = s.formvalue(section_id, 'ipaddr') ?? s.cfgvalue(section_id, 'ipaddr');
+	const ipaddrs = ipaddr ? L.toArray(ipaddr) : [];
+	const netmask = s.formvalue(section_id, 'netmask') ?? s.cfgvalue(section_id, 'netmask');
+	const broadcast = s.formvalue(section_id, 'broadcast') ?? s.cfgvalue(section_id, 'broadcast');
 	let firstsubnet = null;
 
 	/* only form a subnet if both parts exist */
-	if (addrvals.length && addrvals[0] && maskval)
-		firstsubnet = addrvals[0] + '/' + maskval;
-	else if (addrvals.length)
-		firstsubnet = addrvals.find(a => a.indexOf('/') > 0);
+	if (ipaddrs.length && ipaddrs[0] && netmask)
+		firstsubnet = ipaddrs[0] + '/' + netmask;
+	else if (ipaddrs.length)
+		firstsubnet = ipaddrs.find(a => a.includes('/'));
 
 	if (!firstsubnet)
-		return null;
+		return {};
 
 	const [addr_str, mask_str] = firstsubnet.split('/');
 	const addr = validation.parseIPv4(addr_str);
 	if (!addr)
-		return null;
+		return {};
 
 	let mask = mask_str;
 
@@ -48,34 +49,66 @@ function calculateBroadcast(s, use_cfgvalue) {
 		mask = validation.parseIPv4(mask);
 
 	if (!mask)
-		return null;
+		return {};
 
-	const bc = [
+	const broadcast_default = [
 		addr[0] | (~mask[0] >>> 0 & 255),
 		addr[1] | (~mask[1] >>> 0 & 255),
 		addr[2] | (~mask[2] >>> 0 & 255),
 		addr[3] | (~mask[3] >>> 0 & 255)
-	];
+	].join('.');
 
-	return bc.join('.');
+	var networkid = [
+		addr[0] & mask[0],
+		addr[1] & mask[1],
+		addr[2] & mask[2],
+		addr[3] & mask[3]
+	].join('.');
+
+	return {
+		ipaddrs: ipaddrs.map(a => a.split('/')[0]),
+		netmask: mask.join('.'),
+		broadcast, broadcast_default, networkid
+	};
 }
 
 /**
- * Validate a broadcast IP for a section value.
+ * Validate a section's IPv4 address, netmask and broadcast values: update the
+ * broadcast placeholder, refuse a broadcast address on a /31 or /32 subnet,
+ * and refuse an address equal to the broadcast address or the network
+ * identifier.
  * @param {string} section_id
  * @param {string} value
- * @returns {boolean}
+ * @returns {boolean|string}
  */
-function validateBroadcast(section_id, value) {
+function validateIPv4SubnetInfo(section_id, value) {
 	const opt = this.map.lookupOption('broadcast', section_id);
 	const node = opt ? this.map.findElement('id', opt[0].cbid(section_id)) : null;
-	const addr = node ? calculateBroadcast(this.section, false) : null;
+	const {ipaddrs, netmask, broadcast, broadcast_default, networkid} = getIPv4SubnetInfo(this.section, section_id);
 
-	if (node != null) {
-		if (addr != null)
-			node.querySelector('input').setAttribute('placeholder', addr);
-		else
+	if (['255.255.255.254', '255.255.255.255'].includes(netmask)) {
+		if (node != null)
 			node.querySelector('input').removeAttribute('placeholder');
+
+		if (broadcast != null)
+			return _('Should not define broadcast address for /31 or /32 subnet');
+		else
+			return true;
+	}
+
+	var bc_input = node?.querySelector('input');
+	if (bc_input != null) {
+		if (broadcast_default != null)
+			bc_input.setAttribute('placeholder', broadcast_default);
+		else
+			bc_input.removeAttribute('placeholder');
+	}
+
+	if (ipaddrs != null) {
+		if (ipaddrs.includes(broadcast && broadcast !== '' ? broadcast : broadcast_default))
+			return _('IP shouldn\'t be the same as broadcast address');
+		if (ipaddrs.includes(networkid))
+			return _('IP shouldn\'t be the same as network identifier (first address in subnet)');
 	}
 
 	return true;
@@ -136,7 +169,7 @@ return network.registerProtocol('static', {
 			return node;
 		},
 
-		validate: validateBroadcast
+		validate: validateIPv4SubnetInfo
 	}),
 
 	CBINetmaskValue: form.Value.extend({
@@ -155,7 +188,7 @@ return network.registerProtocol('static', {
 		},
 
 		datatype: 'ip4addr("true")',
-		validate: validateBroadcast
+		validate: validateIPv4SubnetInfo
 	}),
 
 	CBIGatewayValue: form.Value.extend({
@@ -192,9 +225,12 @@ return network.registerProtocol('static', {
 		datatype: 'ip4addr("nomask")',
 
 		render(option_index, section_id, in_table) {
-			this.placeholder = calculateBroadcast(this.section, true);
+			const {broadcast_default} = getIPv4SubnetInfo(this.section, section_id);
+			this.placeholder = broadcast_default;
 			return form.Value.prototype.render.apply(this, [ option_index, section_id, in_table ]);
-		}
+		},
+
+		validate: validateIPv4SubnetInfo
 	}),
 
 	getI18n() {

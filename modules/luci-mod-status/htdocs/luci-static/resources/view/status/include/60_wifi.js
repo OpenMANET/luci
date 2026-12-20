@@ -28,6 +28,12 @@ return baseclass.extend({
 	wifirate(rate) {
 		let s = `${rate.rate / 1000}\xa0${_('Mbit/s')}, ${rate.mhz}\xa0${_('MHz')}`;
 
+		if (rate?.s1g) s += [
+			`, S1G-MCS\xa0${rate?.mcs}`,
+			rate?.nss      && `, S1G-NSS\xa0${rate?.nss}`,
+			rate?.short_gi && ', ' + _('Short GI').replace(/ /g, '\xa0')
+		].filter(Boolean).join('');
+
 		if (rate?.ht || rate?.vht) s += [
 			rate?.vht && `, VHT-MCS\xa0${rate?.mcs}`,
 			rate?.nss && `, VHT-NSS\xa0${rate?.nss}`,
@@ -107,6 +113,7 @@ return baseclass.extend({
 		let chan = null;
 		let freq = null;
 		let rate = null;
+		let frequencyUnit = null;
 		let coco = null;
 		let noise = null;
 		let tx_power = null;
@@ -168,6 +175,7 @@ return baseclass.extend({
 			rate = (rate != null) ? rate : net.getBitRate();
 			noise = (noise != null) ? noise : net.getNoise();
 			tx_power = (tx_power != null) ? tx_power : net.getTXPower();
+			frequencyUnit = (frequencyUnit != null) ? frequencyUnit : net.getFrequencyUnit();
 		}
 
 		return E('div', { class: 'ifacebox' }, [
@@ -176,8 +184,8 @@ return baseclass.extend({
 			E('div', { class: 'ifacebox-body left' }, [
 				L.itemlist(E('span'), [
 					_('Type'), radio.getI18n().replace(/^Generic | Wireless Controller .+$/g, ''),
-					_('Bitrate'), rate ? '%d %s'.format(rate, _('Mbit/s')) : null,
-					_('Channel'), chan ? '%d (%.3f %s)'.format(chan, freq, _('GHz')) : null,
+					_('Bitrate'), rate ? '%f %s'.format(rate, _('Mbit/s')) : null,
+					_('Channel'), chan ? '%d (%s %s)'.format(chan, freq, frequencyUnit) : null,
 					_('Country Code'), coco ? '%s'.format(coco) : null,
 					_('Noise'), noise ? '%.2f %s'.format(noise, _('dBm')) : null,
 					_('TX Power'), tx_power ? '%.2f %s'.format(tx_power, _('dBm')): null,

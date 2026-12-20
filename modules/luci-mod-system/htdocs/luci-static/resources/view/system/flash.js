@@ -6,6 +6,8 @@
 'require fs';
 'require ui';
 
+const reconnectTargets = [window.location.host, '10.42.0.1', '192.168.12.1', '192.168.8.1', '192.168.1.1', 'openwrt.lan'];
+
 const isReadonlyView = !L.hasViewPermission();
 
 const callSystemValidateFirmwareImage = rpc.declare({
@@ -13,6 +15,19 @@ const callSystemValidateFirmwareImage = rpc.declare({
 	method: 'validate_firmware_image',
 	params: [ 'path' ],
 	expect: { '': { valid: false, forcable: true } }
+});
+
+var callGetLocaltime = rpc.declare({
+	object: 'luci',
+	method: 'getLocaltime',
+	params: [],
+});
+
+var callSetLocaltime = rpc.declare({
+	object: 'luci',
+	method: 'setLocaltime',
+	params: [ 'localtime' ],
+	expect: { result: 0 }
 });
 
 function findStorageSize(procmtd, procpart) {
@@ -61,6 +76,18 @@ function findStorageSize(procmtd, procpart) {
 	return wholesize;
 }
 
+function synchroniseDeviceTimeWithBrowser () {
+	return callGetLocaltime()
+		.then((res) => {
+			const deviceTime = res.result;
+			const browserTime = Math.floor(Date.now() / 1000);
+			if (Math.abs(browserTime - deviceTime) > 300) {
+				return callSetLocaltime(browserTime).then(() => true)
+			}
+			return false;
+		})
+		.catch(() => false)
+}
 
 const mapdata = { actions: {}, config: {} };
 
@@ -101,7 +128,7 @@ return view.extend({
 		/* Currently the sysupgrade rpc call will not return, hence no promise handling */
 		fs.exec('/sbin/firstboot', [ '-r', '-y' ]);
 
-		ui.awaitReconnect('192.168.1.1', 'openwrt.lan');
+		ui.awaitReconnect(...reconnectTargets);
 	},
 
 	handleRestore(ev) {
@@ -133,7 +160,7 @@ return view.extend({
 					])
 				]);
 			}, this, ev.target))
-			.catch(function(e) { ui.addNotification(null, E('p', e.message)) })
+			.catch(function(e) { ui.addTimeLimitedNotification(null, E('p', e.message), 5000) })
 			.finally(L.bind(function(btn, input) {
 				btn.firstChild.data = _('Upload archive...');
 			}, this, ev.target));
@@ -163,7 +190,7 @@ return view.extend({
 					E('p', { 'class': 'spinning' }, _('The system is rebooting now. If the restored configuration changed the current LAN IP address, you might need to reconnect manually.'))
 				]);
 
-				ui.awaitReconnect(window.location.host, '192.168.1.1', 'openwrt.lan');
+				ui.awaitReconnect(...reconnectTargets);
 			}, this))
 			.catch(function(e) { ui.addNotification(null, E('p', e.message)) })
 			.finally(function() { btn.firstChild.data = _('Upload archive...') });
@@ -198,8 +225,11 @@ return view.extend({
 					E('span', { 'class': 'spinning' }, _('Verifying the uploaded image file.'))
 				]);
 
-				return callSystemValidateFirmwareImage('/tmp/firmware.bin')
-					.then(function(res) { return [ reply, res ]; });
+				/* Silently synchronise device time with browser time before validating firmware to reduce cert expiry errors */
+				return synchroniseDeviceTimeWithBrowser().then(() => {
+					return callSystemValidateFirmwareImage('/tmp/firmware.bin')
+						.then(function(res) { return [ reply, res ]; });
+				});
 			}, this, ev.target))
 			.then(L.bind(function(btn, reply) {
 				return fs.exec('/sbin/sysupgrade', [ '--test', '/tmp/firmware.bin' ])
@@ -243,7 +273,7 @@ return view.extend({
 						res[2].stderr ? res[2].stderr : '',
 						res[2].stderr ? E('br') : '',
 						res[2].stderr ? E('br') : '',
-						_('The uploaded image file does not contain a supported format. Make sure that you choose the generic image format for your platform.')
+						_('The uploaded image file does not contain a supported format. Make sure that you choose the generic image format for your platform and haven\'t decompressed the image before uploading.')
 					]));
 
 				if (!allow_backup) {
@@ -309,7 +339,7 @@ return view.extend({
 
 				ui.showModal(_('Flash image?'), body);
 			}, this, ev.target))
-			.catch(function(e) { ui.addNotification(null, E('p', e.message)) })
+			.catch(function(e) { ui.addTimeLimitedNotification(null, E('p', e.message), 5000) })
 			.finally(L.bind(function(btn) {
 				btn.firstChild.data = _('Flash image...');
 			}, this, ev.target));
@@ -337,7 +367,7 @@ return view.extend({
 		if (opts['keep'][0].checked)
 			ui.awaitReconnect(window.location.host);
 		else
-			ui.awaitReconnect('192.168.1.1', 'openwrt.lan');
+			ui.awaitReconnect(...reconnectTargets);
 	},
 
 	handleBackupList(ev) {

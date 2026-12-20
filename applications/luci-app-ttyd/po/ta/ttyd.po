@@ -34,6 +34,10 @@ msgstr "ஐபி போர்ட்டுக்கு பதிலாக யு
 msgid "Check origin"
 msgstr "சரிபார்ப்பு தோற்றம்"
 
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:43
+msgid "Click to start HTTP session"
+msgstr ""
+
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:53
 msgid "Client option"
 msgstr "வாங்கி விருப்பம்"
@@ -46,6 +50,10 @@ msgstr "கட்டளை"
 msgid "Config"
 msgstr "கட்டமைப்பு"
 
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:27
+msgid "Configure ttyd."
+msgstr ""
+
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:37
 msgid "Credential"
 msgstr "நற்சான்றிதழ்"
@@ -53,6 +61,10 @@ msgstr "நற்சான்றிதழ்"
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:37
 msgid "Credential for Basic Authentication"
 msgstr "அடிப்படை அங்கீகாரத்திற்கான நற்சான்றிதழ்"
+
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:48
+msgid "Current terminal configuration is not allowed over HTTPS."
+msgstr ""
 
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:67
 msgid "Custom index.html path"
@@ -97,6 +109,15 @@ msgstr "குழு ஐடி"
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:43
 msgid "Group id to run with"
 msgstr "குழு ஐடி உடன் இயக்க"
+
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:40
+msgid ""
+"HTTP is not encrypted. Your password and data can be read on the network."
+msgstr ""
+
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:53
+msgid "HTTP(s) Access"
+msgstr ""
 
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:69
 msgid "IPv6"
@@ -156,7 +177,7 @@ msgstr "துறைமுகம்"
 msgid "Port to listen (default: 7681, use `0` for random port)"
 msgstr "கேட்க துறைமுகம் (இயல்புநிலை: 7681, சீரற்ற போர்ட்டுக்கு `0` ஐப் பயன்படுத்தவும்)"
 
-#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:15
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:20
 msgid ""
 "Random ttyd port (port=0) is not supported.<br />Change to a fixed port and "
 "try again."
@@ -196,6 +217,10 @@ msgstr "SSL விசை"
 msgid "SSL key file path"
 msgstr "SSL விசை கோப்பு பாதை"
 
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:39
+msgid "Security Warning:"
+msgstr ""
+
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:53
 msgid "Send option to client"
 msgstr "கிளையண்டிற்கு விருப்பத்தை அனுப்பவும்"
@@ -225,6 +250,10 @@ msgstr "முனைய வகை"
 msgid "Terminal type to report (default: xterm-256color)"
 msgstr "அறிக்கைக்கு முனைய வகை (இயல்புநிலை: எக்ச்டெர்எம் -256color)"
 
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:50
+msgid "Turn off HTTPS redirect in"
+msgstr ""
+
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:32
 msgid "UNIX domain socket path (eg: /var/run/ttyd.sock)"
 msgstr "யூனிக்ச் டொமைன் சாக்கெட் பாதை (எ.கா.: /var/run/ttyd.sock)"
@@ -253,6 +282,16 @@ msgstr "உடன் இயங்க பயனர் ஐடி"
 msgid "Warning"
 msgstr "எச்சரிக்கை"
 
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:54
+msgid "settings."
+msgstr ""
+
 #: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/config.js:12
 msgid "ttyd Instance"
 msgstr "ttyd நிகழ்வு"
+
+#: applications/luci-app-ttyd/htdocs/luci-static/resources/view/ttyd/term.js:24
+msgid ""
+"ttyd is disabled. Note that ttyd runs a separate web server that allows "
+"unencrypted terminal/console access over HTTP."
+msgstr ""

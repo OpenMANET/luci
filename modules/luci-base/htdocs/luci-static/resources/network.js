@@ -352,8 +352,6 @@ function maskToPrefix(mask, v6) {
 
 function initNetworkState(refresh) {
 	if (_state == null || refresh) {
-		const hasWifi = L.hasSystemFeature('wifi');
-
 		if (refresh || !_init) {
 			_init = Promise.all([
 			L.resolveDefault(callNetworkInterfaceDump(), []),
@@ -363,7 +361,7 @@ function initNetworkState(refresh) {
 			L.resolveDefault(callLuciHostHints(), {}),
 			getProtocolHandlers(),
 			L.resolveDefault(uci.load('network')),
-			hasWifi ? L.resolveDefault(uci.load('wireless')) : L.resolveDefault(),
+			L.resolveDefault(uci.load('wireless')),
 			L.resolveDefault(uci.load('luci'))
 		]).then(function([netifd_ifaces, board_json, luci_devs, radios, hosts]) {
 
@@ -4266,14 +4264,43 @@ WifiNetwork = baseclass.extend(/** @lends LuCI.network.WifiNetwork.prototype */ 
 	 *
 	 * @returns {null|string}
 	 * Returns the current operating frequency of the network from `ubus`
-	 * runtime information in GHz or `null` if the information is not
+	 * runtime information in MHz (for <1GHz) / GHz or `null` if the information is not
 	 * available.
 	 */
 	getFrequency() {
 		const freq = this.ubus('net', 'iwinfo', 'frequency');
 
 		if (freq != null && freq > 0)
-			return '%.03f'.format(freq / 1000);
+			// > 1GHz
+			if (freq > 1_000_000)
+				/* For values in GHz, a 1 MHz resolution is used, so show only the
+				 * first 3 fractional digits */
+				return '%.03f'.format(freq / 1_000_000);
+			// <= 1GHz
+			else
+				/* For values in MHz, a 0.5MHz resolution is used, so show only the
+				 * first fractional digit */
+				return '%.01f'.format(freq / 1_000);
+
+		return null;
+	},
+
+	/**
+	 * Query the unit (MHz or GHz) for the current operating frequency of the wireless network.
+	 *
+	 * @returns {null|string}
+	 * Returns the frequency unit for the current operating frequency of the network. Returns null if not available.
+	 */
+	getFrequencyUnit: function() {
+		var freq = this.getFrequency();
+
+		if (freq != null && freq > 0)
+			/* if the result of getFrequency Function is bigger than 500,
+			 * it means that the frequency is in MHz.*/
+			if (freq > 500)
+				return _('MHz');
+			else
+				return _('GHz');
 
 		return null;
 	},
@@ -4364,6 +4391,17 @@ WifiNetwork = baseclass.extend(/** @lends LuCI.network.WifiNetwork.prototype */ 
 	 */
 	getTXPowerOffset() {
 		return this.ubus('net', 'iwinfo', 'txpower_offset') || 0;
+	},
+
+	/**
+	 * Check whether the 4.3V FEM feature is supported by the device.
+	 *
+	 * @returns {boolean}
+	 * Returns true if the mm_4v3_fem attribute is present in the radio's UBus data,
+	 * otherwise returns false.
+	 */
+	is4v3FemSupported: function() {
+		return this.ubus('dev', 'mm_4v3_fem') !== undefined;
 	},
 
 	/**

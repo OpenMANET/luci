@@ -308,6 +308,7 @@ return baseclass.extend({
 				const is_assoc = (net.getBSSID() != '00:00:00:00:00:00' && net.getChannel() && !net.isDisabled());
 				const chan = net.getChannel();
 				const freq = net.getFrequency();
+				const frequnit = net.getFrequencyUnit();
 				const rate = net.getBitRate();
 
 				this.params.wifi.radios.push(
@@ -327,7 +328,7 @@ return baseclass.extend({
 						chan : {
 							title: _('Channel'),
 							visible: true,
-							value: chan ? '%d (%.3f %s)'.format(chan, freq, _('GHz')) : '-'
+							value: chan ? '%d (%.3f %s)'.format(chan, freq, frequnit) : '-'
 						},
 
 						rate : {

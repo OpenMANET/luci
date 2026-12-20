@@ -112,12 +112,32 @@ return view.extend({
 		})
 	},
 
-	create_channel_graph(chan_analysis, freq_tbl, band) {
-		const columns = (band != 2) ? freq_tbl.length * 4 : freq_tbl.length + 3;
-		const chan_graph = chan_analysis.graph;
-		const G = chan_graph.firstElementChild;
-		const step = (chan_graph.offsetWidth - 2) / columns;
-		let curr_offset = step;
+	create_channel_graph: function(chan_analysis, freq_tbl, freq) {
+		// Determine the smallest gap between frequencies, and use this to indicate the lines.
+		const channels_by_mhz = freq_tbl.reduce((acc, freq) => {
+			var mhz = freq.mhz;
+			if (freq.band == '900')
+				mhz += (freq.offset/1000);
+			(acc[mhz] ??= []).push(freq.channel);
+			return acc;
+		}, {});
+		const frequencies = freq_tbl.map(f => {
+			var mhz = f.mhz;
+			if (f.band == '900')
+				mhz += (f.offset/1000);
+			return mhz;
+		}).filter(m => isFinite(m)).sort((a, b) => a - b);
+		const frequency_start = frequencies[0];
+		const frequency_end = frequencies[frequencies.length - 1];
+		const frequency_gap = Math.min(...frequencies.map((f, i) => i > 0 ? f - frequencies[i-1] : Infinity).filter(gap => gap > 0));
+		const frequency_length = (frequency_end - frequency_start) / frequency_gap;
+
+		var is5GHz = freq == '5GHz',
+			columns = is5GHz ? freq_tbl.length * 4 : frequency_length + 3,
+		    chan_graph = chan_analysis.graph,
+		    G = chan_graph.firstElementChild,
+		    step = (chan_graph.offsetWidth - 2) / columns,
+		    curr_offset = step;
 
 		function createGraphHLine(graph, pos, width, dash) {
 			const elem = document.createElementNS('http://www.w3.org/2000/svg', 'line');
@@ -141,27 +161,39 @@ return view.extend({
 		chan_analysis.col_width = step;
 
 		createGraphHLine(G,curr_offset, 0.1, 1);
-		for (let i=0; i< freq_tbl.length;i++) {
-			const channel = freq_tbl[i]
-			chan_analysis.offset_tbl[channel] = curr_offset+step;
-
-			if (band != 2) {
-				createGraphHLine(G,curr_offset+step, 0.1, 3);
-				if (channel < 100)
-					createGraphText(G,curr_offset-(step/2), channel);
-				else
-					createGraphText(G,curr_offset-step, channel);
-			} else {
-				createGraphHLine(G,curr_offset+step, 0.1, 0);
-				createGraphText(G,curr_offset+step, channel);
+		for (var frequency = frequency_start; frequency <= frequency_end; frequency += frequency_gap) {
+			var channels = (channels_by_mhz[frequency] ?? []).toSorted();
+			var channel = channels[0];
+			var channel_text = channels.join('/');
+			for (var c of channels) {
+				// It's currently possible to have multiple channels mapping to the
+				// same frequency for Morse S1G devices (i.e. iwinfo freqlist returns
+				// all channels regardless of bandwidth).
+				chan_analysis.offset_tbl[c] = curr_offset+step;
 			}
-			curr_offset += step;
 
-			if ((band != 2) && freq_tbl[i+1]) {
-				const next_channel = freq_tbl[i+1];
-				/* Check if we are transitioning to another 5/6Ghz band range */
-				if ((next_channel - channel) == 4) {
-					for (let j=1; j < 4; j++) {
+			if (!is5GHz) {
+				createGraphHLine(G,curr_offset+step, 0.1, 0);
+				if (channel) {
+					createGraphText(G,curr_offset+step, channel_text);
+				}
+				curr_offset += step;
+			} else if (is5GHz && channel) {
+				// 5GHz skips channels and uses bars to indicate discontinuities.
+				createGraphHLine(G,curr_offset+step, 0.1, 3);
+				if (channel) {
+					if (channel < 100)
+						createGraphText(G,curr_offset-(step/2), channel_text);
+					else
+						createGraphText(G,curr_offset-step, channel_text);
+				}
+				curr_offset += step;
+
+				var next_channel = channels_by_mhz[frequency + frequency_gap]?.[0];
+
+				/* Check if we are transitioning to another 5Ghz band range */
+				if (next_channel) {
+					for (var j=1; j < 4; j++) {
 						chan_analysis.offset_tbl[channel+j] = curr_offset+step;
 						if (j == 2)
 							createGraphHLine(G,curr_offset+step, 0.1, 0);
@@ -170,17 +202,19 @@ return view.extend({
 						curr_offset += step;
 					}
 				} else {
-					chan_analysis.offset_tbl[channel+1] = curr_offset+step;
 					createGraphHLine(G,curr_offset+step, 0.1, 1);
 					curr_offset += step;
 
-					chan_analysis.offset_tbl[next_channel-2] = curr_offset+step;
 					createGraphHLine(G,curr_offset+step, 0.5, 0);
 					curr_offset += step;
 
-					chan_analysis.offset_tbl[next_channel-1] = curr_offset+step;
 					createGraphHLine(G,curr_offset+step, 0.1, 1);
 					curr_offset += step;
+				}
+
+				// Nasty hack to jump from ch 144 to 149.
+				if (channel == 144) {
+					frequency += 5;
 				}
 			}
 		}
@@ -235,6 +269,10 @@ return view.extend({
 						chan_width = 8;
 					}
 
+					if (local_wifi.hwmode == "ah") {
+						chan_width = chan_width_text;
+					}
+
 					local_wifi.signal = -10;
 					local_wifi.ssid = 'Local Interface';
 
@@ -281,7 +319,7 @@ return view.extend({
 				let chan_width = 2;
 
 				/* Skip WiFi not supported by the current band */
-				if (band != res.band)
+				if (band != "900" && band != res.band)
 					continue;
 				if (chan_analysis.offset_tbl[res.channel] == null)
 					continue;
@@ -340,27 +378,9 @@ return view.extend({
 					}
 				}
 
-				if (res.he_operation?.channel_width > 20) {
-					center_channels[0] = res.he_operation.center_freq_1;
-					chan_width = res.he_operation.channel_width / 10;
-					switch (res.he_operation.channel_width) {
-						case 40:
-							res.channel_width = "40 MHz";
-							break;
-						case 80:
-							res.channel_width = "80 MHz";
-							break;
-						case 160:
-							res.channel_width = "160 MHz";
-							center_channels.push(res.he_operation.center_freq_2);
-							break;
-					}
-				}
-
-				if (res.eht_operation?.channel_width == 320) {
-					chan_width = 32;
-					res.channel_width = "320 MHz";
-					center_channels.push(res.eht_operation.center_freq_2);
+				if (res.s1g_operation != null) {
+					chan_width = res.s1g_operation.channel_width;
+					res.channel_width = `${chan_width} MHz`;
 				}
 
 				this.add_wifi_to_graph(chan_analysis, res, scanCache, center_channels, chan_width);
@@ -437,16 +457,35 @@ return view.extend({
 
 		for (let ifname in wifiDevs) {
 			const bands = {
+				[900] : { title: '900MHz', channels: [] },
 				[2] : { title: '2.4GHz', channels: [] },
 				[5] : { title: '5GHz', channels: [] },
 				[6] : { title: '6GHz', channels: [] },
 			};
 
+			var freq_tbl = {
+				['900MHz'] : [],
+				['2.4GHz'] : [],
+				['5GHz'] : [],
+				['6GHz'] : [],
+			};
 			/* Split FrequencyList in Bands */
 			wifiDevs[ifname].freq.forEach(function(freq) {
-				if (bands[freq.band])
-					bands[freq.band].channels.push(freq.channel);
+				if (freq.mhz >= 5925) {
+					freq_tbl['6GHz'].push(freq);
+				} else if (freq.mhz >= 5000) {
+					freq_tbl['5GHz'].push(freq);
+				} else if (freq.mhz >= 2000) {
+					freq_tbl['2.4GHz'].push(freq);
+				} else if (freq.mhz >= 860) {
+					freq_tbl['900MHz'].push(freq);
+				}
 			});
+
+			bands[900].channels = freq_tbl['900MHz'];
+			bands[2].channels = freq_tbl['2.4GHz'];
+			bands[5].channels = freq_tbl['5GHz'];
+			bands[6].channels = freq_tbl['6GHz'];
 
 			for (let band in bands) {
 				if (bands[band].channels.length == 0)
@@ -485,7 +524,7 @@ return view.extend({
 
 				tabs.firstElementChild.appendChild(tab)
 
-				requestAnimationFrame(L.bind(this.create_channel_graph, this, graph_data, bands[band].channels, band));
+				requestAnimationFrame(L.bind(this.create_channel_graph, this, graph_data, bands[band].channels, bands[band].title));
 			}
 		}
 

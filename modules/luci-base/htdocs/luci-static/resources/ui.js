@@ -389,6 +389,7 @@ const UITextfield = UIElement.extend(/** @lends LuCI.ui.Textfield.prototype */ {
 					'class': 'cbi-button cbi-button-neutral',
 					'title': _('Reveal/hide password'),
 					'aria-label': _('Reveal/hide password'),
+					'tabIndex': '-1',
 					'click': function(ev) {
 						// DOM manipulation (e.g. by password managers) may have inserted other
 						// elements between the reveal button and the input. This searches for
@@ -397,7 +398,7 @@ const UITextfield = UIElement.extend(/** @lends LuCI.ui.Textfield.prototype */ {
 						if (e) {
 							e.type = (e.type === 'password') ? 'text' : 'password';
 						} else {
-							console.error('unable to find input corresponding to reveal/hide button');
+							console.error("unable to find input corresponding to reveal/hide button");
 						}
 						ev.preventDefault();
 					}
@@ -3109,7 +3110,16 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 	 * prevented by the widget. Note that this is not a security feature.
 	 * Whether remote directories are browsable or not solely depends on the
 	 * ACL setup for the current session.
+	 *
+	 * @property {object} [filter_info=null]
+	 * This property is an object where the keys are the full path to the
+	 * files that can be shown, and the values are another object containing
+	 * a set of k/v pairs to be shown in a tooltip. This lets the FileUpload
+	 * dialog restrict the user to a particular set of files. For instance:
+	 * { '/lib/firmware/myfirmware.bin': { 'version': 27, 'chip': 'a123' } }
+	 * Usually you would set enable_upload to false with this option.
 	 */
+
 	__init__(value, options) {
 		this.value = value;
 		this.options = Object.assign({
@@ -3118,6 +3128,7 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 			directory_select: false,
 			show_hidden: false,
 			enable_upload: true,
+			filter_info: null,
 			enable_remove: true,
 			enable_download: false,
 			root_directory: '/etc/luci-uploads'
@@ -3358,7 +3369,16 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 			if (L.isObject(reply) && reply.failure)
 				alert(_('Upload request failed: %s').format(reply.message));
 
-			return this.handleSelect(path, null, ev);
+			/** Select the file uploaded recently by default **/
+			var uploadedFilePath = this.canonicalizePath(path + '/' + filename);
+
+			return this.selectDirectory(path, ev)
+				.then(fileList => {
+				const fileStat = fileList.find(file => file.name === filename);
+				if(fileStat) {
+					this.selectFile(uploadedFilePath, fileStat, ev)
+				}
+			});
 		}, this, path, ev));
 	},
 
@@ -3390,9 +3410,9 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 				hidden.value = '';
 			}
 
-			return fs.remove(path).then(L.bind((parent, ev) => {
-				return this.handleSelect(parent, null, ev);
-			}, this, parent, ev)).catch(err => {
+			return fs.remove(path).then(L.bind(function(parent, ev) {
+				this.handleSelect(parent, null, ev);
+			}, this, parent, ev)).catch(function(err) {
 				alert(_('Delete request failed: %s').format(err.message));
 			});
 		}
@@ -3469,9 +3489,14 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 			if (!this.options.show_hidden && list[i].name.charAt(0) == '.')
 				continue;
 
-			const entrypath = this.canonicalizePath(`${path}/${list[i].name}`);
-			const selected = (entrypath == this.node.lastElementChild.value);
-			const mtime = new Date(list[i].mtime * 1000);
+			var entrypath = this.canonicalizePath(path + '/' + list[i].name),
+			    selected = (entrypath == this.node.lastElementChild.value),
+			    info = this.options.filter_info && this.options.filter_info[entrypath],
+			    mtime = new Date(list[i].mtime * 1000);
+
+			if (this.options.filter_info && !info) {
+				continue;
+			}
 
 			rows.appendChild(E('li', [
 				E('div', { 'class': 'name' }, [
@@ -3482,8 +3507,9 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 					E('a', {
 						'href': '#',
 						'style': selected ? 'font-weight:bold' : null,
+						'data-tooltip': info ? Object.entries(info).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n') : null,
 						'click': UI.prototype.createHandlerFn(this, 'handleSelect',
-							entrypath, list[i].type != 'directory' ? list[i] : null)
+							entrypath, list[i])
 					}, '%h'.format(list[i].name))
 				]),
 				E('div', { 'class': 'mtime hide-xs' }, [
@@ -3604,37 +3630,51 @@ const UIFileUpload = UIElement.extend(/** @lends LuCI.ui.FileUpload.prototype */
 		});
 	},
 
+	/** @private */
+	selectDirectory: function(path, ev) {
+		var browser = dom.parent(ev.target, '.cbi-filebrowser'),
+			ul = browser.querySelector('ul');
+		dom.content(ul, E('em', { 'class': 'spinning' }, _('Loading directory contents…')));
+		return L.resolveDefault(fs.list(path), []).then(L.bind(function (fileList) {
+			// Render the directory listing
+			this.renderListing(browser, path, fileList);
+			return fileList;
+		}, this));
+	},
+
+	/** @private */
+	selectFile: function (path, fileStat) {
+		var button = this.node.firstElementChild,
+			hidden = this.node.lastElementChild;
+
+		path = this.canonicalizePath(path);
+
+		dom.content(button, [
+			this.iconForType(fileStat.type),
+			' %s (%1000mB)'.format(this.truncatePath(path), fileStat.size)
+		]);
+
+		var browser = button.nextElementSibling;
+		browser.classList.remove('open');
+		button.style.display = '';
+		hidden.value = path;
+
+		this.stat = Object.assign({ path: path }, fileStat);
+		this.node.dispatchEvent(new CustomEvent('cbi-fileupload-select', { detail: this.stat }));
+	},
+
 	/**
 	 * @private
 	 * @param {string} path
 	 * @param {object} fileStat
 	 * @param {Event} ev
 	 */
-	handleSelect(path, fileStat, ev) {
-		const browser = dom.parent(ev.target, '.cbi-filebrowser');
-		const ul = browser.querySelector('ul');
-
-		if (fileStat == null) {
-			dom.content(ul, E('em', { 'class': 'spinning' }, _('Loading directory contents…')));
-			L.resolveDefault(fs.list(path), []).then(L.bind(this.renderListing, this, browser, path));
+	handleSelect: function(path, fileStat, ev) {
+		if (fileStat == null || fileStat.type == "directory") {
+			return this.selectDirectory(path, ev);
 		}
-		else if (!this.options.browser) {
-			const button = this.node.firstElementChild;
-			const hidden = this.node.lastElementChild;
-
-			path = this.canonicalizePath(path);
-
-			dom.content(button, [
-				this.iconForType(fileStat.type),
-				' %s (%1000mB)'.format(this.truncatePath(path), fileStat.size)
-			]);
-
-			browser.classList.remove('open');
-			button.style.display = '';
-			hidden.value = path;
-
-			this.stat = Object.assign({ path: path }, fileStat);
-			this.node.dispatchEvent(new CustomEvent('cbi-fileupload-select', { detail: this.stat }));
+		else {
+			this.selectFile(path, fileStat);
 		}
 	},
 
@@ -4147,6 +4187,10 @@ const UITable = baseclass.extend(/** @lends LuCI.ui.table.prototype */ {
 	}
 });
 
+// Because the menu can depend on uci values, we need to flush the cache
+// after uci mutations.
+document.addEventListener('uci-applied', () => UIMenu.flushCache());
+
 /**
  * @class ui
  * @memberof LuCI
@@ -4258,7 +4302,7 @@ const UI = baseclass.extend(/** @lends LuCI.ui.prototype */ {
 	 */
 	cancelModal(ev) {
 		if (ev.key == 'Escape') {
-			const btn = modalDiv.querySelector('.right > button, .right > .btn, .button-row > .btn');
+			var btn = modalDiv.querySelector('.modal > .right:last-of-type :is(button, .btn)');
 
 			if (btn)
 				btn.click();
@@ -5097,7 +5141,7 @@ const UI = baseclass.extend(/** @lends LuCI.ui.prototype */ {
 					}
 				});
 			}, this));
-		}, this), 5000);
+		}, this), 15000);
 	},
 
 	/**
@@ -5678,6 +5722,84 @@ const UI = baseclass.extend(/** @lends LuCI.ui.prototype */ {
 			});
 		}, ctx, ...args);
 	},
+
+	/**
+	 * Create a pre-bound event handler function with a cancel option.
+	 *
+	 * This is very similar to createHandlerFn, but allows one to interact
+	 * with the target after clicking in order to trigger a cancel.
+	 *
+	 * To do this, a 'cancelPromise' is passed as the second argument
+	 * to fn, and this is resolved with the result 'ui.CANCEL'. That is,
+	 * it can be used like:
+	 *
+	 *     async handleAction(ev, cancelPromise, ...) {
+	 *         const result = await Promise.race([cancelPromise, myNormalAction])
+	 *         if (result === ui.CANCEL) ...
+	 *     }
+	 *
+	 * @param {*} ctx
+	 * The `this` context to use for the wrapped function.
+	 *
+	 * @param {function|string} fn
+	 * Specifies the function to wrap. In case of a function value, the
+	 * function is used as-is. If a string is specified instead, it is looked
+	 * up in `ctx` to obtain the function to wrap. In both cases the bound
+	 * function will be invoked with `ctx` as `this` context
+	 *
+	 * @param {string} newText
+	 * Change the button to this text while the event is in process.
+	 * Usually this would be 'Cancel', 'Stop', or similar.
+	 *
+	 * @param {...*} extra_args
+	 * Any further parameter as passed as-is to the bound event handler
+	 * function in the same order as passed to `createHandlerFn()`.
+	 *
+	 * @returns {function|null}
+	 * Returns the pre-bound handler function which is suitable to be passed
+	 * to `addEventListener()`. Returns `null` if the given `fn` argument is
+	 * a string which could not be found in `ctx` or if `ctx[fn]` is not a
+	 * valid function value.
+	 */
+	createCancellableHandlerFn: function(ctx, fn, newText, ...args) {
+		if (typeof(fn) == 'string')
+			fn = ctx[fn];
+
+		if (typeof(fn) != 'function')
+			return null;
+
+		fn = fn.bind(ctx);
+
+		var cancel = this.CANCEL;
+		var cancelPromiseResolve = null;
+
+		return function(ev) {
+			if (!cancelPromiseResolve) {
+				var cancelPromise = new Promise((resolve, reject) => cancelPromiseResolve = resolve);
+				var t = ev.currentTarget;
+				var origTextContent = t.textContent;
+
+				t.textContent = newText;
+				t.classList.add('spinning');
+
+				Promise.resolve(fn(ev, cancelPromise, ...args)).finally(function() {
+					t.classList.remove('spinning');
+					t.textContent = origTextContent;
+					cancelPromiseResolve = null;
+				});
+			} else {
+				// Clicked on when there's a cancel promise;
+				// i.e. we're already in stop mode, so do that.
+				cancelPromiseResolve(cancel);
+			}
+		}
+	},
+
+	/**
+	 * Symbol which the cancelPromise passed to createCancellableFunction
+	 * resolves to if the action is cancelled.
+	 */
+	CANCEL: Symbol('CANCEL'),
 
 	/**
 	 * Load specified view class path and set it up.

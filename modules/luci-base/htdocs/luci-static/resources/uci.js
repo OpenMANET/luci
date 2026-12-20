@@ -156,12 +156,12 @@ return baseclass.extend(/** @lends LuCI.uci.prototype */ {
 	},
 
 	/* private */
-	reorderSections() {
-		const v = this.state.values;
-		const n = this.state.creates;
-		const d = this.state.deletes;
-		const r = this.state.reorder;
-		const tasks = [];
+	reorderSections: function() {
+		var v = this.state.values,
+		    n = this.state.creates,
+		    d = this.state.deletes,
+		    r = this.state.reorder,
+		    tasks = [];
 
 		if (Object.keys(r).length === 0)
 			return Promise.resolve();
@@ -183,7 +183,7 @@ return baseclass.extend(/** @lends LuCI.uci.prototype */ {
 					o.push(n[c][s]);
 
 			// push values
-			for (const s in v[c])
+			for (var s in v[c])
 				o.push(v[c][s]);
 
 			if (o.length > 0) {
@@ -465,12 +465,12 @@ return baseclass.extend(/** @lends LuCI.uci.prototype */ {
 		for (const s in v)
 			if (!d || d[s] !== true)
 				if (!type || v[s]['.type'] == type)
-					sa.push(Object.assign({ }, v[s], c ? c[s] : null));
+					sa.push(Object.assign({ }, this.get(conf, s)));
 
 		if (n)
 			for (const s in n)
 				if (!type || n[s]['.type'] == type)
-					sa.push(Object.assign({ }, n[s]));
+					sa.push(Object.assign({ }, this.get(conf, s)));
 
 		sa.sort((a, b) => {
 			return a['.index'] - b['.index'];
@@ -554,20 +554,21 @@ return baseclass.extend(/** @lends LuCI.uci.prototype */ {
 			if (d[conf]?.[sid] === true)
 				return null;
 
-			const s = v[conf][sid] || null;
+			if (!v[conf][sid])
+				return null;
 
-			if (s) {
-				/* merge changes */
-				if (c[conf]?.[sid])
-					for (const opt in c[conf][sid])
-						if (c[conf][sid][opt] != null)
-							s[opt] = c[conf][sid][opt];
+			var s = Object.assign({ }, v[conf][sid]);
 
-				/* merge deletions */
-				if (d[conf]?.[sid])
-					for (const opt in d[conf][sid])
-						delete s[opt];
-			}
+			/* merge changes */
+			if (c[conf] && c[conf][sid])
+				for (var opt in c[conf][sid])
+					if (c[conf][sid][opt] != null)
+						s[opt] = c[conf][sid][opt];
+
+			/* merge deletions */
+			if (d[conf] && d[conf][sid])
+				for (var opt in d[conf][sid])
+					delete s[opt];
 
 			return s;
 		}
@@ -1007,6 +1008,8 @@ return baseclass.extend(/** @lends LuCI.uci.prototype */ {
 							window.setTimeout(try_confirm, 250);
 						else
 							return Promise.reject(rv);
+					} else {
+						document.dispatchEvent(new CustomEvent('uci-applied'));
 					}
 
 					return rv;
