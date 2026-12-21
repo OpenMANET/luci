@@ -39,15 +39,19 @@ return network.registerProtocol('dhcp', {
 			_('<em>Automatic</em> uses the client ID configured below, else the default DUID of this device, else the MAC address of this interface.') + '<br />' +
 			_('<em>Default DUID</em> always uses the default DUID of this device, even if a client ID is configured below.') + '<br />' +
 			_('<em>Hardware address</em> always uses the MAC address of this interface.') + '<br />' +
-			_('<em>None</em> sends no client identifier at all.'));
+			_('<em>None</em> sends no client identifier at all.') + '<br />' +
+			_('If not set, the client ID configured below is used, else no client identifier is sent.'));
 		o.value('auto', _('Automatic'));
 		o.value('global', _('Default DUID'));
 		o.value('hardware', _('Hardware address'));
 		o.value('none', _('None'));
-		o.default = 'auto';
+		// OpenMANET (D-S7): left unset, the interface keeps its OpenWrt 24.10 client identity
+		o.optional = true;
+		o.placeholder = _('-- Not set --');
 
 		o = s.taboption('advanced', form.Value, 'clientid', _('Client ID to send when requesting DHCP'));
 		o.datatype  = 'hexstring';
+		o.depends('sendclientid', '');
 		o.depends('sendclientid', 'auto');
 
 		s.taboption('advanced', form.Value, 'vendorid', _('Vendor Class to send when requesting DHCP'));

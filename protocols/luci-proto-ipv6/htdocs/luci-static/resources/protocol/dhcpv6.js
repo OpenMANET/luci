@@ -42,14 +42,18 @@ return network.registerProtocol('dhcpv6', {
 			_('Selects the <abbr title="DHCP Unique Identifier">DUID</abbr> to send when requesting DHCPv6.') + '<br />' +
 			_('<em>Automatic</em> uses the client ID configured below, else the default DUID of this device, else a DUID-LL derived from the MAC address of this interface.') + '<br />' +
 			_('<em>Default DUID</em> always uses the default DUID of this device, even if a client ID is configured below.') + '<br />' +
-			_('<em>Hardware address</em> always uses a DUID-LL derived from the MAC address of this interface.'));
+			_('<em>Hardware address</em> always uses a DUID-LL derived from the MAC address of this interface.') + '<br />' +
+			_('If not set, the client ID configured below is used, else a DUID-LL derived from the MAC address of this interface.'));
 		o.value('auto', _('Automatic'));
 		o.value('global', _('Default DUID'));
 		o.value('hardware', _('Hardware address'));
-		o.default = 'auto';
+		// OpenMANET (D-S7): left unset, the interface keeps its OpenWrt 24.10 client identity
+		o.optional = true;
+		o.placeholder = _('-- Not set --');
 
 		o = s.taboption('advanced', form.Value, 'clientid', _('Client ID to send when requesting DHCP'));
 		o.datatype  = 'hexstring';
+		o.depends('sendclientid', '');
 		o.depends('sendclientid', 'auto');
 	}
 });
