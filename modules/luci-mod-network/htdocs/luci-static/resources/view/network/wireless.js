@@ -868,6 +868,7 @@ return view.extend({
 
 		var table = document.querySelector('#wifi_assoclist_table'),
 			hosts = data[0],
+			zones = data[4],
 			trows = [];
 
 		for (var i = 0; i < data[3].length; i++) {
@@ -910,6 +911,24 @@ return view.extend({
 				])
 			];
 
+			if (bss.vlan) {
+				var desc = bss.vlan.getI18n(),
+					vlan_network = bss.vlan.getNetwork(),
+					vlan_zone;
+
+				if (vlan_network && zones)
+					for (var zone of zones)
+						if (zone.getNetworks().includes(vlan_network))
+							vlan_zone = zone;
+
+				row[0].insertBefore(
+					E('div', {
+						'class': 'zonebadge',
+						'title': desc,
+						'style': firewall.getZoneColorStyle(vlan_zone)
+					}, [desc]), row[0].firstChild);
+			}
+
 			if (bss.network.isClientDisconnectSupported()) {
 				if (table.firstElementChild.childNodes.length < 6)
 					table.firstElementChild.appendChild(E('th', { 'class': 'th cbi-section-actions' }));
@@ -950,7 +969,8 @@ return view.extend({
 			uci.changes(),
 			uci.load('wireless'),
 			uci.load('system'),
-			uci.load("mesh11sd").catch(e => null)
+			uci.load("mesh11sd").catch(e => null),
+			firewall.getZones()
 		]);
 	},
 
@@ -1026,6 +1046,7 @@ return view.extend({
 	renderOverview: function (data) {
 		var m, s, o;
 		var bcfInfo = this.loadBcfInfo(data[0]);
+		var zones = data[5];
 
 		m = new form.Map('wireless');
 		m.chain('network');
@@ -3738,6 +3759,10 @@ return view.extend({
 							return hosts_radios_wifis;
 						});
 					}, network))
+					.then(function (data) {
+						data.push(zones);
+						return data;
+					})
 					.then(L.bind(this.poll_status, this, nodes));
 			}, this), 5);
 
