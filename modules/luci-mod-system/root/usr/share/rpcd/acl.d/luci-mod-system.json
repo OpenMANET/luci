@@ -159,7 +159,7 @@
 			},
 			"ubus": {
 				"file": [ "exec", "read", "stat" ],
-				"luci": [ "getLocaltime" ]
+				"luci": [ "getUnixtime" ]
 			}
 		},
 		"write": {

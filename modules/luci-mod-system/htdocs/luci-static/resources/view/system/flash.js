@@ -19,7 +19,7 @@ const callSystemValidateFirmwareImage = rpc.declare({
 
 var callGetLocaltime = rpc.declare({
 	object: 'luci',
-	method: 'getLocaltime',
+	method: 'getUnixtime',
 	params: [],
 });
 
