@@ -4302,7 +4302,7 @@ const UI = baseclass.extend(/** @lends LuCI.ui.prototype */ {
 	 */
 	cancelModal(ev) {
 		if (ev.key == 'Escape') {
-			var btn = modalDiv.querySelector('.modal > .right:last-of-type :is(button, .btn)');
+			var btn = modalDiv.querySelector('.modal > :is(.right, .button-row):last-of-type :is(button, .btn)');
 
 			if (btn)
 				btn.click();
